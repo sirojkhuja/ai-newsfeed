@@ -30,7 +30,9 @@ jobs:
           path: data
 
       - name: Claude Code
-        run: npm install -g @anthropic-ai/claude-code@2.1.332
+        run: |
+          npm install -g --allow-scripts=@anthropic-ai/claude-code @anthropic-ai/claude-code@2.1.332
+          claude --version
 
       # The subscription token is visible to this step only. Claude runs with no tools, MCP servers or hooks.
       - name: Run
