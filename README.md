@@ -43,3 +43,14 @@ Edit `sources.json`: `kind` is `feed` (RSS/Atom), `releases` (a GitHub releases 
 2. Run the `hourly` workflow by hand once (Actions → hourly → Run workflow) and read the digest it commits.
 
 See [SECURITY.md](SECURITY.md) for how the public repository is kept safe.
+
+## The Signal app (Android)
+
+`app/` is a Flutter app that reads `latest.json`, keeps 30 days on the phone, checks about once an hour in the
+background (Android WorkManager) and sends one notification per check that found new items. Filters: unread, topic,
+Russian. Tapping a card opens the article in the browser (only `http(s)` links are ever opened).
+
+```bash
+cd app && flutter test && flutter build apk --release --split-per-abi --target-platform android-arm64
+adb install -r build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
+```
