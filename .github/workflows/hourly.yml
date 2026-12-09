@@ -1,0 +1,52 @@
+name: hourly
+
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: hourly
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: Code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Data branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: data
+          path: data
+
+      - name: Claude Code
+        run: npm install -g @anthropic-ai/claude-code@2.1.332
+
+      # The subscription token is visible to this step only. Claude runs with no tools, MCP servers or hooks.
+      - name: Run
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          NEWSFEED_DATA: data
+        run: python3 -m newsfeed run
+
+      # The data branch is kept as a single commit so the repository does not grow by one commit an hour.
+      - name: Publish
+        if: success() || failure()
+        working-directory: data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan next
+          git add -A
+          git commit -q -m "digest $(date -u +%Y-%m-%dT%H:00Z)"
+          git push -q --force origin next:data

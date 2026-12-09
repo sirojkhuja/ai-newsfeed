@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {"id": "anthropic", "name": "Anthropic", "kind": "anthropic_page", "url": "https://www.anthropic.com/news", "official": true},
+    {"id": "claude-code", "name": "Claude Code", "kind": "releases", "url": "https://github.com/anthropics/claude-code/releases.atom", "official": true},
+    {"id": "anthropic-eng", "name": "Anthropic Engineering", "kind": "feed", "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml", "official": true},
+    {"id": "thenewstack", "name": "The New Stack", "kind": "feed", "url": "https://thenewstack.io/feed/"},
+    {"id": "devby", "name": "dev.by", "kind": "feed", "url": "https://devby.io/rss", "lang": "ru"},
+    {"id": "simonwillison", "name": "Simon Willison", "kind": "feed", "url": "https://simonwillison.net/atom/everything/"},
+    {"id": "latentspace", "name": "Latent Space", "kind": "feed", "url": "https://www.latent.space/feed"},
+    {"id": "hn", "name": "Hacker News", "kind": "feed", "url": "https://hnrss.org/newest?q=Claude+OR+Anthropic+OR+Karpathy&points=50"},
+    {"id": "github-blog", "name": "GitHub Blog", "kind": "feed", "url": "https://github.blog/ai-and-ml/feed/"},
+    {"id": "openai", "name": "OpenAI", "kind": "feed", "url": "https://openai.com/news/rss.xml"},
+    {"id": "huggingface", "name": "Hugging Face", "kind": "feed", "url": "https://huggingface.co/blog/feed.xml"},
+    {"id": "pragmatic", "name": "The Pragmatic Engineer", "kind": "feed", "url": "https://newsletter.pragmaticengineer.com/feed"},
+    {"id": "karpathy", "name": "Andrej Karpathy", "kind": "feed", "url": "https://karpathy.bearblog.dev/feed/"},
+    {"id": "karpathy-old", "name": "Andrej Karpathy", "kind": "feed", "url": "https://karpathy.github.io/feed.xml"},
+    {"id": "karpathy-yt", "name": "Andrej Karpathy (YouTube)", "kind": "feed", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ"},
+    {"id": "ronacher", "name": "Armin Ronacher", "kind": "feed", "url": "https://lucumr.pocoo.org/feed.atom"},
+    {"id": "thorstenball", "name": "Thorsten Ball", "kind": "feed", "url": "https://registerspill.thorstenball.com/feed"},
+    {"id": "yegge", "name": "Steve Yegge", "kind": "feed", "url": "https://steve-yegge.medium.com/feed"},
+    {"id": "fowler", "name": "Martin Fowler", "kind": "feed", "url": "https://martinfowler.com/feed.atom"},
+    {"id": "hamel", "name": "Hamel Husain", "kind": "feed", "url": "https://hamel.dev/index.xml"},
+    {"id": "eugeneyan", "name": "Eugene Yan", "kind": "feed", "url": "https://eugeneyan.com/rss/"},
+    {"id": "raschka", "name": "Sebastian Raschka", "kind": "feed", "url": "https://magazine.sebastianraschka.com/feed"},
+    {"id": "mitchellh", "name": "Mitchell Hashimoto", "kind": "feed", "url": "https://mitchellh.com/feed.xml"},
+    {"id": "harper", "name": "Harper Reed", "kind": "feed", "url": "https://harper.blog/index.xml"},
+    {"id": "lilianweng", "name": "Lilian Weng", "kind": "feed", "url": "https://lilianweng.github.io/index.xml"}
+  ]
+}
