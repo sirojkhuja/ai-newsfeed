@@ -17,6 +17,26 @@ String ago(DateTime t) {
   return DateFormat('d MMM').format(t.toLocal());
 }
 
+/// "Source · Topic · 3h", leaving the topic out when it only repeats the source (Claude Code · Claude Code).
+String _meta(News n) {
+  final topic = S.topics[n.topic] ?? n.topic;
+  return [n.sourceName, if (topic != n.sourceName) topic, ago(n.published ?? n.added)].join(' · ');
+}
+
+/// Plain text with `code` spans shown in a monospace face instead of raw backticks.
+TextSpan inlineCode(String s, TextStyle base) {
+  final parts = s.split('`');
+  return TextSpan(style: base, children: [
+    for (var i = 0; i < parts.length; i++)
+      if (parts[i].isNotEmpty)
+        TextSpan(
+            text: parts[i],
+            style: i.isOdd && i < parts.length - 1
+                ? const TextStyle(fontFamily: 'monospace', fontSize: 13.5, backgroundColor: S.surface2)
+                : null),
+  ]);
+}
+
 class NewsCard extends StatelessWidget {
   const NewsCard({super.key, required this.news, required this.unread, required this.onOpen});
   final News news;
@@ -40,7 +60,7 @@ class NewsCard extends StatelessWidget {
                 const SizedBox(width: 8),
               ],
               Expanded(
-                child: Text('${n.sourceName} · ${S.topics[n.topic] ?? n.topic} · ${ago(n.published ?? n.added)}',
+                child: Text(_meta(n),
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: const TextStyle(fontSize: 12.5, color: S.muted, fontWeight: FontWeight.w500)),
@@ -93,7 +113,8 @@ class _Points extends StatelessWidget {
                 const Padding(
                     padding: EdgeInsets.only(top: 7, right: 8),
                     child: CircleAvatar(radius: 2.5, backgroundColor: S.faint)),
-                Expanded(child: Text(p, style: const TextStyle(fontSize: 14.5, height: 1.4, color: S.text))),
+                Expanded(
+                    child: Text.rich(inlineCode(p, const TextStyle(fontSize: 14.5, height: 1.4, color: S.text)))),
               ]),
             ),
         ],
