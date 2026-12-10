@@ -3,6 +3,8 @@
 An hourly digest of practitioner AI news — Claude Code, Anthropic, agentic workflows, tools, practices and examples —
 summarised by Claude and published as JSON for a phone app and a desktop dashboard.
 
+**See it live:** https://sirojkhuja.github.io/ai-newsfeed/ (a static page in `docs/` that reads `latest.json`).
+
 ```
 GitHub Actions, every hour at :07
   fetch ~25 sources ─▶ new items only ─▶ claude -p (Haiku, no tools): keep or drop, score, 1–3 points
@@ -54,3 +56,7 @@ Russian. Tapping a card opens the article in the browser (only `http(s)` links a
 cd app && flutter test && flutter build apk --release --split-per-abi --target-platform android-arm64
 adb install -r build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).

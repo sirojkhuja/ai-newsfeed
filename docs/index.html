@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ai-newsfeed</title>
+<meta name="description" content="An hourly digest of practitioner AI news, summarised by Claude. Live view of latest.json.">
+<style>
+/* Signal palette (app/lib/theme.dart), with a dark variant. */
+:root {
+  --bg: #f5f5fa; --surface: #fff; --surface2: #efeef7; --line: #e3e2ee;
+  --text: #15131f; --muted: #5d5a70; --faint: #908da3; --accent: #6d4aff; --release: #d9772b;
+  --chip-on: rgba(109, 74, 255, .15);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121019; --surface: #1b1824; --surface2: #25212f; --line: #2f2a3b;
+    --text: #ecebf3; --muted: #aaa6bd; --faint: #7d7990; --accent: #9b85ff; --release: #f0a25e;
+    --chip-on: rgba(155, 133, 255, .2);
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 15px/1.5 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+header h1 { margin: 0; font-size: 26px; letter-spacing: -.01em; }
+header p { margin: 4px 0 0; color: var(--muted); }
+header a { color: var(--accent); }
+#status { margin: 12px 0 0; font-size: 13px; color: var(--faint); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+.chips button { font: inherit; font-size: 13px; color: var(--text); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; cursor: pointer; }
+.chips button[aria-pressed="true"] { background: var(--chip-on); border-color: var(--accent); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px;
+  margin: 0 0 12px; }
+.card.release { border-left: 4px solid var(--release); }
+.meta { font-size: 13px; color: var(--faint); display: flex; justify-content: space-between; gap: 12px; }
+.score { color: var(--accent); letter-spacing: 2px; white-space: nowrap; }
+.card h2 { font-size: 16px; line-height: 1.35; margin: 4px 0 6px; }
+.card h2 a { color: var(--text); text-decoration: none; }
+.card h2 a:hover { color: var(--accent); }
+.card h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--release); margin: 10px 0 2px; }
+.card ul { margin: 0; padding-left: 18px; color: var(--muted); }
+.card li { margin: 2px 0; }
+.also { font-size: 13px; color: var(--faint); margin-top: 6px; }
+.also a { color: var(--muted); }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; background: var(--surface2);
+  padding: 1px 5px; border-radius: 4px; }
+.empty { color: var(--muted); text-align: center; padding: 32px 0; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>ai-newsfeed</h1>
+  <p>Practitioner AI news, judged and summarised by Claude every hour.
+    <a href="https://github.com/sirojkhuja/ai-newsfeed">Source on GitHub</a></p>
+  <p id="status">Loading the latest digest…</p>
+</header>
+<div class="chips" id="filters" role="toolbar" aria-label="Filter"></div>
+<div id="feed"></div>
+</main>
+<script>
+// Reads the same latest.json as the Signal app. Every value is untrusted text: it goes in with
+// textContent only, and only http(s) links are ever made clickable.
+const FEED = "https://raw.githubusercontent.com/sirojkhuja/ai-newsfeed/data/latest.json";
+const TOPICS = {"claude-code": "Claude Code", anthropic: "Anthropic", agents: "Agents", tools: "Tools",
+  models: "Models", practices: "Practices", research: "Research", other: "Other"};
+const FILTERS = [
+  ["All", n => true],
+  ["Claude & Anthropic", n => n.topic === "claude-code" || n.topic === "anthropic"],
+  ["Agents", n => n.topic === "agents"],
+  ["Tools", n => n.topic === "tools"],
+  ["Models", n => n.topic === "models"],
+  ["Practices", n => n.topic === "practices"],
+  ["Research", n => n.topic === "research"],
+  ["Russian", n => n.lang === "ru"],
+];
+let items = [], current = 0;
+
+function el(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  Object.assign(e, attrs || {});
+  for (const k of kids) if (k != null) e.append(k);
+  return e;
+}
+
+function safeUrl(u) {
+  try { const p = new URL(u); return p.protocol === "https:" || p.protocol === "http:" ? p.href : null; }
+  catch (e) { return null; }
+}
+
+// `code` spans become <code>, the rest stays plain text.
+function rich(text) {
+  const span = el("span");
+  String(text).split(/(`[^`]+`)/).forEach(part => {
+    span.append(part.startsWith("`") && part.endsWith("`") && part.length > 2 ? el("code", {textContent: part.slice(1, -1)}) : part);
+  });
+  return span;
+}
+
+function ago(iso) {
+  const m = Math.max(0, (Date.now() - Date.parse(iso)) / 60000);
+  if (!isFinite(m)) return "";
+  if (m < 60) return Math.round(m) + "m";
+  if (m < 48 * 60) return Math.round(m / 60) + "h";
+  return Math.round(m / 1440) + "d";
+}
+
+function list(points) {
+  return el("ul", null, ...(points || []).map(p => el("li", null, rich(p))));
+}
+
+function card(n) {
+  const topic = TOPICS[n.topic] || n.topic;
+  const meta = [n.source_name, topic !== n.source_name ? topic : null, ago(n.published || n.added)].filter(Boolean).join(" · ");
+  const score = Math.max(0, Math.min(5, Number(n.score) || 0));
+  const url = safeUrl(n.url);
+  const title = url ? el("a", {href: url, target: "_blank", rel: "noopener noreferrer", textContent: n.title}) : n.title;
+  const c = el("article", {className: "card" + (n.kind === "release" ? " release" : "")},
+    el("div", {className: "meta"}, el("span", {textContent: meta}),
+      el("span", {className: "score", title: "Score " + score + " of 5", textContent: "●".repeat(score) + "○".repeat(5 - score)})),
+    el("h2", null, title));
+  const r = n.release;
+  if (r) {
+    for (const [label, key] of [["New", "new"], ["Changed", "changed"], ["Fixes", "fixes"]]) {
+      if (r[key] && r[key].length) c.append(el("h3", {textContent: label}), list(r[key]));
+    }
+  } else {
+    c.append(list(n.points));
+  }
+  const also = (n.also || []).map(a => ({name: a.source_name, url: safeUrl(a.url)})).filter(a => a.url);
+  if (also.length) {
+    const p = el("p", {className: "also"}, "Also on ");
+    also.forEach((a, i) => p.append(i ? ", " : "", el("a", {href: a.url, target: "_blank", rel: "noopener noreferrer", textContent: a.name})));
+    c.append(p);
+  }
+  return c;
+}
+
+function render() {
+  const shown = items.filter(FILTERS[current][1]);
+  const feed = document.getElementById("feed");
+  feed.replaceChildren(...(shown.length ? shown.map(card) : [el("p", {className: "empty", textContent: "Nothing here in the last 72 hours."})]));
+  document.querySelectorAll("#filters button").forEach((b, i) => b.setAttribute("aria-pressed", String(i === current)));
+}
+
+document.getElementById("filters").append(...FILTERS.map(([label], i) =>
+  el("button", {type: "button", textContent: label, onclick: () => { current = i; render(); }})));
+
+fetch(FEED, {cache: "no-store"})
+  .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+  .then(d => {
+    items = (d.items || []).slice().sort((a, b) => Date.parse(b.published || b.added) - Date.parse(a.published || a.added));
+    document.getElementById("status").textContent =
+      items.length + " items from the last 72 hours · updated " + ago(d.updated) + " ago";
+    render();
+  })
+  .catch(e => { document.getElementById("status").textContent = "Could not load the feed (" + e.message + "). Try again in a minute."; });
+</script>
+</body>
+</html>
