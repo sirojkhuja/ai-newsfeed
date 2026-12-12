@@ -1,0 +1,181 @@
+{
+ "cost_usd": 0.0063,
+ "dropped": [
+  {
+   "reason": "Microsoft layoffs and voluntary-departure numbers; not practitioner news.",
+   "source": "dev.by",
+   "title": "Microsoft предложила 60 000 сотрудников уволиться до 9 декабря. Сколько согласились?",
+   "url": "https://devby.io/news/microsoft-predlozhila-60-000-sotrudnikov-uvolitsya-do-9-dekabrya-skolko-soglasilis"
+  },
+  {
+   "reason": "Executive pay and investor risk disclosures; finance news, not practitioner.",
+   "source": "dev.by",
+   "title": "Nvidia урезала зарплату Хуанга до $1 и раскрыла целый ряд проблем в бизнесе",
+   "url": "https://devby.io/news/nvidia-urezala-zarplatu-huanga-do-1-i-raskryla-tselyi-ryad-problem-v-biznese"
+  },
+  {
+   "reason": "Quoted misalignment research fragment; no concrete developer takeaway.",
+   "source": "Simon Willison",
+   "title": "Quoting Claude Model 4",
+   "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
+  },
+  {
+   "reason": "Career opinion about IT courses; no AI practitioner content.",
+   "source": "dev.by",
+   "title": "«Я пессимист». Автор когда-то популярных QA-курсов — о переменах для всех",
+   "url": "https://devby.io/news/ya-pessimist"
+  },
+  {
+   "reason": "Consumer app user metrics for Meta's Muse; not developer-usable.",
+   "source": "Latent Space",
+   "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+   "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/"
+  },
+  {
+   "reason": "Python Software Foundation fundraiser campaign; not AI news.",
+   "source": "Simon Willison",
+   "title": "PSF Fundraiser campaign for 2026",
+   "url": "https://simonwillison.net/2026/Dec/10/donate/"
+  },
+  {
+   "reason": "GitHub platform uptime report; no AI tool or practice.",
+   "source": "GitHub Blog",
+   "title": "GitHub availability report: November 2026",
+   "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"
+  },
+  {
+   "reason": "Offensive cyber capability evaluation of open-weight models; policy-oriented.",
+   "source": "Hacker News",
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+  },
+  {
+   "reason": "Coverage of Anthropic cryptography safeguards and government reaction; policy.",
+   "source": "Hacker News",
+   "title": "Anthropic tries to block Claude from being used to crack security systems",
+   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o"
+  },
+  {
+   "reason": "Energy and water estimates for ChatGPT queries; no practitioner takeaway.",
+   "source": "OpenAI",
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+   "reason": "Usage policy change on cryptography research; policy, not practitioner news.",
+   "source": "Hacker News",
+   "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+   "url": "https://www.anthropic.com/legal/aup"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 3091,
+ "generated": "2026-12-10T09:28:43Z",
+ "hour": "2026-12-10T09:00Z",
+ "kept": [
+  {
+   "added": "2026-12-10T09:28:43Z",
+   "also": [
+    {
+     "source_name": "Hacker News",
+     "url": "https://claude.com/resources/articles/explore-artifacts"
+    }
+   ],
+   "id": "955b2a40ee0b1d73",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "В Claude появился раздел Explore: здесь можно найти приложения, дашборды и другие артефакты, созданные коллегами, и сделать свою копию, описав изменения Claude на естественном языке.",
+    "На планах Team и Enterprise у каждой организации свой закрытый каталог, администраторы могут закреплять полезные артефакты. Раздел доступен в бете на веб и десктопе, публичный каталог пока содержит работы сотрудников Anthropic и приглашенных авторов."
+   ],
+   "published": "2026-12-10T08:35:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "В Claude появился каталог разработок коллег — больше не нужно создавать инструменты с нуля",
+   "topic": "anthropic",
+   "url": "https://devby.io/news/v-claude-poyavilsya-katalog-razrabotok-kolleg-bolshe-ne-nuzhno-sozdavat-instrumenty-s-nulya"
+  },
+  {
+   "added": "2026-12-10T09:28:43Z",
+   "also": [],
+   "id": "2a964702e794a8be",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "QVAC released TranscribePsy2, a multilingual speech recognition model on Hugging Face. The title says it targets deployment from phones to GPUs."
+   ],
+   "published": "2026-12-10T09:18:08Z",
+   "score": 3,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "topic": "models",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+  },
+  {
+   "added": "2026-12-10T09:28:43Z",
+   "also": [],
+   "id": "88bb3f2e19670705",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Simon Willison demonstrates Datasette running local Qwen models through llama-server, with Datasette Agent answering questions about data.",
+    "The demo also builds a custom dashboard with Datasette Apps. Once the models are installed, everything runs offline."
+   ],
+   "published": "2026-12-09T23:56:27Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+  },
+  {
+   "added": "2026-12-10T09:28:43Z",
+   "also": [],
+   "id": "eb05ed311a74e114",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A new release of a Datasette plugin that bundles a macOS build of llama-server from llama.cpp.",
+    "One uvx command starts Datasette with Datasette Agent and a UI for installing and running local models."
+   ],
+   "published": "2026-12-09T22:58:54Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "datasette-llama-server-mac 1.1.1a0",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/"
+  },
+  {
+   "added": "2026-12-10T09:28:43Z",
+   "also": [],
+   "id": "24dfa296ca639314",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A new Datasette plugin runs a llama-server subprocess and adds a page for loading and switching models.",
+    "Models can be installed directly from Hugging Face through the plugin's interface."
+   ],
+   "published": "2026-12-09T22:49:53Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "datasette-llama-server 0.1a0",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
+  }
+ ],
+ "merged": [
+  {
+   "into": "955b2a40ee0b1d73",
+   "source": "Hacker News",
+   "title": "Anthropic announces Explore, a Claude artifacts app store"
+  }
+ ],
+ "new": 17,
+ "skipped_unjudged": 0
+}
