@@ -1,0 +1,536 @@
+{
+ "cost_usd": 0.0183,
+ "dropped": [
+  {
+   "reason": "Safety risk assessment; no developer-usable change or takeaway",
+   "source": "Anthropic",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "reason": "sqlite-utils migrations tutorial; no AI angle",
+   "source": "Simon Willison",
+   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/"
+  },
+  {
+   "reason": "sqlite-utils release; no AI angle",
+   "source": "Simon Willison",
+   "title": "sqlite-utils 4.3",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
+  },
+  {
+   "reason": "Security incident report; not practitioner AI news",
+   "source": "GitHub Blog",
+   "title": "Update on the May 2026 GitHub security incident",
+   "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+  },
+  {
+   "reason": "Only a title and byline; no content to assess",
+   "source": "Hugging Face",
+   "title": "The Open Data Behind Nemotron Models",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+  },
+  {
+   "reason": "Merger and positioning news; no concrete developer change",
+   "source": "The New Stack",
+   "title": "Why Fivetran thinks your AI agents need a dictionary",
+   "url": "https://thenewstack.io/anjan-kundavaram-fivetran-interview/"
+  },
+  {
+   "reason": "GPU infrastructure operations story; no AI practice for developers",
+   "source": "The New Stack",
+   "title": "The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs",
+   "url": "https://thenewstack.io/tensorwave-netbox-gpu-infrastructure/"
+  },
+  {
+   "reason": "Container registry commerce feature; no AI angle",
+   "source": "The New Stack",
+   "title": "Amazon ECR Public: One registry for free and premium container content",
+   "url": "https://thenewstack.io/ecr-public-premium-repositories/"
+  },
+  {
+   "reason": "Regulation, policy and news roundup; not practitioner news",
+   "source": "The Pragmatic Engineer",
+   "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+   "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft"
+  },
+  {
+   "reason": "War-scenario story about agent behaviour; no practical takeaway",
+   "source": "dev.by",
+   "title": "Четырём ИИ устроили Третью мировую. Только один согласился помочь людям",
+   "url": "https://devby.io/news/chetyryom-ii-ustroili-tretu-mirovuu-tolko-odin-soglasilsya-pomoch-ludyam"
+  },
+  {
+   "reason": "Game industry career and pay opinion; no practical AI content",
+   "source": "dev.by",
+   "title": "«Налог на энтузиазм». Беларусский геймдев-разработчик о том, что сейчас происходит с индустрией",
+   "url": "https://devby.io/news/nalog-na-entuziazm"
+  },
+  {
+   "reason": "Energy and water per ChatGPT query; no developer takeaway",
+   "source": "dev.by",
+   "title": "Сколько запросов ChatGPT «стоят» душ и чашка кофе? OpenAI посчитала расходы",
+   "url": "https://devby.io/news/skolko-zaprosov-chatgpt-stoyat-dush-i-chashka-kofe-openai-poschitala-rashody"
+  },
+  {
+   "reason": "Housing loan commitment in San Francisco; policy and investment news",
+   "source": "OpenAI",
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing"
+  },
+  {
+   "reason": "Human rights advocacy resources; not practitioner tooling news",
+   "source": "OpenAI",
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders"
+  },
+  {
+   "reason": "Government visa system vulnerabilities; security news, not AI practice",
+   "source": "dev.by",
+   "title": "В визовых системах 6 стран нашли дыры — данные миллионов под угрозой, CEO OpenAI сменил паспорт",
+   "url": "https://devby.io/news/v-vizovyh-sistemah-6-stran-nashli-dyry-dannye-millionov-pod-ugrozoi-ceo-openai-smenil-pasport"
+  },
+  {
+   "reason": "Privacy policy disclosure for Australian users; not practitioner news",
+   "source": "OpenAI",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information"
+  },
+  {
+   "reason": "Business software spending survey; no developer-usable tool or practice",
+   "source": "dev.by",
+   "title": "Бизнес сокращает расходы на софт из-за ИИ. От каких подписок отказываются в первую очередь",
+   "url": "https://devby.io/news/biznes-sokraschaet-rashody-na-soft-iz-za-ii-ot-kakih-podpisok-otkazyvautsya-v-pervuu-ochered"
+  },
+  {
+   "reason": "Crypto exchange trading contest; not AI",
+   "source": "dev.by",
+   "title": "Биржа OKX запустила финальное трейдинговое соревнование года с призовым фондом $3 млн",
+   "url": "https://devby.io/news/birzha-okx-zapustila-finalnoe-treidingovoe-sorevnovanie-goda-s-prizovym-fondom-3-mln"
+  },
+  {
+   "reason": "Hiring market and job-seeker AI use; not practitioner news",
+   "source": "dev.by",
+   "title": "Соискатели попали в собственную ловушку: ИИ мешает им найти работу",
+   "url": "https://devby.io/news/soiskateli-popali-v-sobstvennuu-lovushku-ii-meshaet-im-naiti-rabotu"
+  },
+  {
+   "reason": "US accounting for businesses; not about AI",
+   "source": "dev.by",
+   "title": "«Вы не можете отдать бухгалтерию и забыть про неё». Основательница SMAR — об учёте в США и ошибках на стыке стран",
+   "url": "https://devby.io/news/smar-uchet-v-ssha"
+  },
+  {
+   "reason": "Life-sciences benchmark for cryo-EM; no developer takeaway",
+   "source": "OpenAI",
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 3078,
+ "generated": "2026-12-11T03:20:53Z",
+ "hour": "2026-12-11T03:00Z",
+ "kept": [
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "3f1000d169e2aa16",
+   "kind": "release",
+   "lang": null,
+   "points": [
+    "Press p in /workflows to resume a failed or stopped workflow; agents that already finished don't rerun.",
+    "Shift-click selects text in fullscreen mode: click the start, then Shift-click the end."
+   ],
+   "published": "2026-12-10T22:04:55Z",
+   "release": {
+    "changed": [
+     "Auto mode no longer auto-approves sandboxed Bash; those commands are now checked like any other.",
+     "`claude login` and `claude logout` now send you to `claude auth login` and `claude auth logout`.",
+     "`/release-notes` is now `/changelog`, which is searchable and shows what's new since your last update."
+    ],
+    "enterprise_count": 30,
+    "fixes": [
+     "Rewind no longer overwrites your own changes to a file after Claude's edit to it was refused.",
+     "Worktree sessions and subagents no longer refuse ordinary Bash commands like loops and `source`.",
+     "Background hooks that fail now show an error instead of failing silently."
+    ],
+    "new": [
+     "Press p in /workflows to resume a failed or stopped workflow; agents that already finished don't rerun.",
+     "Shift-click selects text in fullscreen mode: click the start, then Shift-click the end.",
+     "Hooks now receive the model and context window size, so your scripts can use them."
+    ],
+    "other_count": 75,
+    "versions": [
+     "2.1.345"
+    ]
+   },
+   "score": 5,
+   "source": "claude-code",
+   "source_name": "Claude Code",
+   "title": "Claude Code 2.1.345",
+   "topic": "claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "927ace15762eaa3b",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Cloudflare's Git-compatible Artifacts storage is now generally available, including on the free tier.",
+    "Platforms create over 500,000 repositories a day, often one per agent task, and reuse starter templates through forks.",
+    "Repository files can be read through APIs and Workers bindings without provisioning a sandbox."
+   ],
+   "published": "2026-12-10T20:50:59Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Cloudflare now creates 500,000 Git repositories a day — and AI agents are driving the surge",
+   "topic": "tools",
+   "url": "https://thenewstack.io/cloudflare-artifacts-git-repos/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "cb469e706315348c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Claude Code 2.1.339, released as an opt-in preview, ships binaries compiled ahead of time with Bun's compiler.",
+    "In Anthropic's testing the build used 47% less memory on macOS and started 50% faster on Linux.",
+    "Bun's ahead-of-time compilation is still labelled experimental, and no dates were given for stable release or for all users."
+   ],
+   "published": "2026-12-10T16:00:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Anthropic found a way to speed up Claude Code without a Rust rewrite",
+   "topic": "claude-code",
+   "url": "https://thenewstack.io/claude-code-bun-aot/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "57797b0e9c43705c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Qwen4-35B-A3B matches or beats Qwen3.8-27B on all but one launch benchmark, according to Alibaba.",
+    "On OpenRouter it lists at $0.06/$0.36 per million input/output tokens, against $0.425/$2.55 for Qwen3.8-27B.",
+    "The author's head-to-head test tracks accuracy, speed, token use and cost, and notes the model wrote about 82% more output tokens than its open-weights peers' median."
+   ],
+   "published": "2026-12-10T15:30:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Qwen4-35B-A3B vs. Qwen3.8-27B: Same scores a third of the time, and a 50x smaller bill",
+   "topic": "models",
+   "url": "https://thenewstack.io/qwen4-qwen38-coding-comparison/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "6426c15cebffafeb",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Compares Gemini, Jev and Clef as decision models that allow or block agent tool calls.",
+    "Gemini ranks first on JevBench and holds up on hard cases, but over-blocks when attack text is hidden; Jev is fast and cheap but lets nearly half of attacks through at the default threshold.",
+    "Clef trails on the public benchmarks and costs about 2.5x more on the hard tier."
+   ],
+   "published": "2026-12-10T14:00:00Z",
+   "score": 4,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+   "topic": "tools",
+   "url": "https://latent.space/p/decision-models-security/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "86761cf8babbdff4",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Lovable's CTO explains how the team picks a winner among many parallel coding-agent attempts, using checks such as whether the output compiles and whether customers pay.",
+    "The episode covers why the company's first multi-agent system made the product worse, and how the agent's environment is forked along with the agent."
+   ],
+   "published": "2026-12-10T21:51:50Z",
+   "score": 3,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+   "topic": "agents",
+   "url": "https://latent.space/p/lovable/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "b55dd0cb5bebed31",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A payment outage was worsened by AI-assisted recovery code in which many workers retried lease acquisition on the same schedule.",
+    "The postmortem treats etcd leases as shared resources, so retry behaviour must be designed across all workers, not per worker."
+   ],
+   "published": "2026-12-10T17:30:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "A few lines of Go made a payment outage worse. The clue was in the timing.",
+   "topic": "practices",
+   "url": "https://thenewstack.io/ai-go-payment-outage/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "520b0a092f399dfe",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Grafana released O11y-1 Flash, an open-weight model for observability data under Apache 2.0, which can run on private infrastructure.",
+    "The Gavel-1 family checks whether an agent did what the user asked; the two smaller variants are open weights, the largest is in private preview."
+   ],
+   "published": "2026-12-10T17:23:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Grafana’s new AI model is built to catch agents that quietly fail",
+   "topic": "models",
+   "url": "https://thenewstack.io/grafana-observability-ai-models/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "75fdff6d617dd019",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Agents issue many parallel and reformulated searches, so per-query search benchmarks miss the real cost of an answer.",
+    "The author proposes cost per successful retrieval: engine queries, model tokens spent on bad results, latency and infrastructure, divided by successful retrievals."
+   ],
+   "published": "2026-12-10T17:19:35Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "One question, many searches. It’s the economics of agentic retrieval.",
+   "topic": "practices",
+   "url": "https://thenewstack.io/ai-agent-search-economics/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "dd95ce1388ba04da",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Mintlify's Autopilot, an always-on agent that maintains documentation as software changes, is now generally available.",
+    "Mintlify reports that agents make up 80% of traffic to the docs sites it hosts, up from 12% a year earlier.",
+    "For agent readers, the article recommends clean markdown, complete runnable examples, stable URLs and up-to-date steps."
+   ],
+   "published": "2026-12-10T17:18:26Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "AI agents now drive 80% of documentation traffic — and it’s changing how developers write",
+   "topic": "tools",
+   "url": "https://thenewstack.io/mintlify-autopilot-docs-agents/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "f7198670247a02a3",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Several open source leaders report floods of low-quality LLM-generated pull requests that authors do not follow up on.",
+    "Some projects now ask contributors to open an issue to agree on the design before any code is submitted."
+   ],
+   "published": "2026-12-10T17:00:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "AI is rewriting the rules of open source. Here’s what 10 tech leaders told us.",
+   "topic": "practices",
+   "url": "https://thenewstack.io/ai-rewriting-open-source/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "66a695541a245e5c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Vespa's CEO argues agents should search over declared fields with described contents rather than a consumer-style search box.",
+    "He warns that naively chunking long documents such as scientific papers into small vectors gives poor retrieval."
+   ],
+   "published": "2026-12-10T16:03:46Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "The Google-style search box is holding your agents back. Here’s what comes next.",
+   "topic": "agents",
+   "url": "https://thenewstack.io/vespa-ai-agent-search/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "cf110853a2fa5f53",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Ai2 and Google Cloud are training the next Olmo, a mixture-of-experts model with 72.6B total and 4.1B active parameters.",
+    "Pretraining used 3,072 Cloud TPU v4 chips over 14 trillion tokens in 17.8 days.",
+    "Preliminary evaluations put it on par with or above Olmo 3 32B."
+   ],
+   "published": "2026-12-10T15:05:52Z",
+   "score": 3,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "topic": "models",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "81d458fd6861396d",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A developer found an agent covered a code path that no real user could trigger, so the fix was unnecessary.",
+    "Agents suit prototypes and throwaway code; production code needs review, deploy practices and ownership.",
+    "Writing a working first version has become cheap, but owning code in production has not."
+   ],
+   "published": "2026-12-10T15:00:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "You still own the code your agent writes",
+   "topic": "practices",
+   "url": "https://thenewstack.io/own-the-code-agents-write/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "42fa442230972366",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Agent-written code arrives faster than tests, so a rising test count says little about coverage.",
+    "Suggests listing proven behaviors (critical flows, revenue rules, silent integration failures, error paths) and comparing them with what tests check.",
+    "A coverage tool can report which requirements have real test evidence and which are still open."
+   ],
+   "published": "2026-12-10T14:30:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Your test suite got outpaced by AI coding agents: Here is how to catch up.",
+   "topic": "practices",
+   "url": "https://thenewstack.io/ai-agents-outpacing-testing/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "23cbb0be953fcebe",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "За год объём токенов на OpenRouter вырос в 25 раз; к ноябрю 2026 года агенты давали 79% токенов против 19% в декабре 2025 года.",
+    "Средний запрос агента содержит 86,2 тыс. токенов против 3,5 тыс. у обычного пользователя, поэтому агенты дают 54% расходов при 21% запросов.",
+    "Доля открытых моделей выросла до 78% токенов, но на закрытые модели по-прежнему приходится почти три четверти расходов."
+   ],
+   "published": "2026-12-10T12:30:00Z",
+   "score": 3,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "ИИ-агенты захватили 79% токенов, а их стоимость рухнула на 84% — итоги года от OpenRouter",
+   "topic": "research",
+   "url": "https://devby.io/news/ii-agenty-zahvatili-79-tokenov-a-ih-stoimost-ruhnula-na-84-itogi-goda-ot-openrouter"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "36e80fd692010bb2",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Proton launched Lumo Code, an open-source coding agent built around keeping proprietary code private.",
+    "It comes with an API for integrating Proton's broader Lumo AI service into other applications."
+   ],
+   "published": "2026-12-10T11:00:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Proton takes on Claude Code with Lumo Code, a “privacy-first” open-source coding agent",
+   "topic": "tools",
+   "url": "https://thenewstack.io/proton-lumo-code-privacy/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "a8bba2a1554eefce",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "The article argues that agents need comprehensive, fresh, accurately recalled data, and that this matters more than model intelligence.",
+    "It frames relevance as the main differentiator for agent systems, beyond vector search alone."
+   ],
+   "published": "2026-12-10T16:30:00Z",
+   "score": 2,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Relevance is your moat. Why limit AI agents to vector search?",
+   "topic": "agents",
+   "url": "https://thenewstack.io/relevance-is-your-moat/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "2e2a871d15d55afa",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Yugabyte combines its serverless Postgres (YugabyteDB AMP), distributed SQL database and agentic context engine Meko on one foundation.",
+    "The aim is to let a project that started on a cheap database move to production without replatforming."
+   ],
+   "published": "2026-12-10T14:00:00Z",
+   "score": 2,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "From AI experiment to enterprise infrastructure: Rethinking the database",
+   "topic": "tools",
+   "url": "https://thenewstack.io/yugabyte-postgres-ai-agents/"
+  },
+  {
+   "added": "2026-12-11T03:20:53Z",
+   "also": [],
+   "id": "349bca1a08ccae47",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Phonon TTS now supports 15 languages."
+   ],
+   "published": "2026-12-10T00:00:00Z",
+   "score": 2,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "Phonon TTS now speaks 15 languages",
+   "topic": "models",
+   "url": "https://huggingface.co/blog/phonon-15-languages"
+  }
+ ],
+ "merged": [],
+ "new": 41,
+ "skipped_unjudged": 2
+}

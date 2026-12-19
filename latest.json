@@ -1,0 +1,1284 @@
+{
+ "items": [
+  {
+   "added": "2026-12-19T10:40:53Z",
+   "also": [],
+   "id": "6ec7d4fe59984e00",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI's GPT-Live-1.2 extends full-duplex audio to video. Its frontend sees, listens and speaks, and hands requests to a backend reasoning model, but has no direct tool access.",
+    "The new speech_eagerness setting controls how readily the model intervenes. The API lets you use OpenAI-managed delegation through Responses or connect an existing agent harness.",
+    "Google's Gemini Live models and Thinking Machines' Inkling Interaction (limited API access) are covered in the same comparison."
+   ],
+   "published": "2026-12-19T06:17:33Z",
+   "score": 3,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+   "topic": "models",
+   "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+  },
+  {
+   "added": "2026-12-19T10:40:53Z",
+   "also": [],
+   "id": "0aac0c93d4c43cad",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Three bugs were found in the grammar of Rattle, Anthropic's new Rust-like language released as a research preview with the AnTT proof assistant.",
+    "The parser is formally verified against the grammar, but the grammar rejects some valid programs. Examples: a hint attribute before a char literal breaks a match, and a supertrait named spec breaks a trait declaration."
+   ],
+   "published": "2026-12-18T23:17:24Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "topic": "anthropic",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+  },
+  {
+   "added": "2026-12-19T04:58:25Z",
+   "also": [],
+   "id": "1e81f7a864f175c4",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic will block pretraining research on its next Opus model and has changed how public models are trained to slow their gains in LLM R&D.",
+    "Blocks are visible to users, and blocked work can continue on an earlier Claude model. Non-LLM ML work such as fraud or recommendation models is not targeted.",
+    "The company says the blocks may flag some LLM-training work by mistake."
+   ],
+   "published": "2026-12-18T00:00:00Z",
+   "score": 3,
+   "source": "anthropic",
+   "source_name": "Anthropic",
+   "title": "Expanding our safeguards on AI research",
+   "topic": "anthropic",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "added": "2026-12-19T04:58:25Z",
+   "also": [],
+   "id": "82e2ef08ecd121b5",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A small wealth firm automated PDF splitting, form filling and client-record packaging with ChatGPT, and builds custom tools with Codex.",
+    "One workflow was refined into a Python script that no longer calls an AI API on each run, cutting recurring model use."
+   ],
+   "published": "2026-12-18T00:00:00Z",
+   "score": 3,
+   "source": "openai",
+   "source_name": "OpenAI",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "topic": "practices",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+  },
+  {
+   "added": "2026-12-19T04:58:25Z",
+   "also": [],
+   "id": "d0c14dbf5a76a849",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "On Qodo's code review benchmark, GPT-5.6 runs 1.5x as fast as GPT-5.5 and uses 50% fewer tokens per review.",
+    "GPT-6 raises the share of bug findings users act on by 20% relative to GPT-5.6, per Qodo.",
+    "In Qodo's tests, GPT-6 Sol had the best bug recall and GPT-6 Luna the best precision and lowest cost."
+   ],
+   "published": "2026-12-18T00:00:00Z",
+   "score": 3,
+   "source": "openai",
+   "source_name": "OpenAI",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "topic": "models",
+   "url": "https://openai.com/business/customer-stories/qodo"
+  },
+  {
+   "added": "2026-12-18T23:37:35Z",
+   "also": [],
+   "id": "673d1ec28202082a",
+   "kind": "release",
+   "lang": null,
+   "points": [
+    "Skills that come from MCP servers are now generally available to everyone.",
+    "Press `ctrl+x d` to deny a blocked site or command and move straight to your next prompt."
+   ],
+   "published": "2026-12-18T20:34:55Z",
+   "release": {
+    "changed": [
+     "Auto mode now sees your `permissions.deny` rules, so it runs into blocked actions less often.",
+     "Some `mcp_tool` hooks now block their action when their server drops; add `\"onFailure\": \"continue\"` to let it go ahead.",
+     "User settings for `disableAllHooks` and `disableSkillShellExecution` now override a project's `.claude/settings.json`, but not `settings.local.json`."
+    ],
+    "enterprise_count": 14,
+    "fixes": [
+     "Claude no longer overwrites your saved edits to a file after you @-mention other lines in it.",
+     "`/rewind` no longer overwrites or deletes files that only an earlier conversation edited, after `/resume`.",
+     "Claude Code now reconnects to HTTP MCP servers that reply 'Invalid session ID' after a restart."
+    ],
+    "new": [
+     "Skills that come from MCP servers are now generally available to everyone.",
+     "Press `ctrl+x d` to deny a blocked site or command and move straight to your next prompt.",
+     "In `claude -p` JSON output, `earlier_results` now holds earlier turns' answers when background work starts a new turn."
+    ],
+    "other_count": 112,
+    "versions": [
+     "2.1.353"
+    ]
+   },
+   "score": 5,
+   "source": "claude-code",
+   "source_name": "Claude Code",
+   "title": "Claude Code 2.1.353",
+   "topic": "claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+  },
+  {
+   "added": "2026-12-18T23:37:35Z",
+   "also": [],
+   "id": "6ee7c6d9390c0362",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Meta released Muse Glimmer 1.5, a 30B dense open-weight model under Apache 2.0 that runs on a single RTX 4090 or a 32GB M4/M5 Mac.",
+    "Meta reports 74.1 on DeepSWE 1.1, up from 4.4 for Glimmer 1.0, and places its coding results near Claude Haiku 5.5 on the benchmarks it published.",
+    "Weights are on Hugging Face in full precision and two 4-bit quantized versions. The model accepts image and video input."
+   ],
+   "published": "2026-12-18T21:00:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
+   "topic": "models",
+   "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/"
+  },
+  {
+   "added": "2026-12-18T23:37:35Z",
+   "also": [],
+   "id": "7937d54a3be5daec",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI measured how often its researchers can identify decisions Codex made when designing experiments. Codex's research design decisions rose 16x from April to November.",
+    "For the decisions researchers rated most important, they identified the agent's actual choice 51% of the time, against a 33% random baseline."
+   ],
+   "published": "2026-12-18T11:30:00Z",
+   "score": 3,
+   "source": "openai",
+   "source_name": "OpenAI",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "topic": "research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research"
+  },
+  {
+   "added": "2026-12-18T23:37:35Z",
+   "also": [],
+   "id": "d89c0cd582d77935",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI models wrote a numerically accurate Kimi-K3 Gated MLA kernel for Etched hardware from documentation alone, optimized to 97% of roofline in 28 hours.",
+    "On an already optimized Kimi-K3 implementation, the models raised prefill throughput per chip by 14.2%."
+   ],
+   "published": "2026-12-18T00:00:00Z",
+   "score": 3,
+   "source": "openai",
+   "source_name": "OpenAI",
+   "title": "From better models to faster inference with Etched",
+   "topic": "practices",
+   "url": "https://openai.com/index/faster-inference-with-etched"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "d9bda5b795b431bc",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "METR had four open source maintainers review 296 AI-generated pull requests; about half were rejected despite passing SWE-bench Verified.",
+    "The article recommends measuring how often each model's code is merged and what it costs, using your own repositories.",
+    "Review rounds, time spent on revisions and adherence to team standards are proposed as the metrics to track."
+   ],
+   "published": "2026-12-18T18:00:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "How to choose the best coding LLM for your team",
+   "topic": "practices",
+   "url": "https://thenewstack.io/choose-best-coding-llm/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "0d6596e9ff6ce57d",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Google launched Gemini Helium at $1.50 per million input and $7.50 per million output tokens, with a 1M-token context window, the same as Hydrogen.",
+    "Google says Helium reaches Hydrogen's best intelligence score with more than 40% fewer output tokens at default thinking.",
+    "It adds back a minimal thinking level for routing and labeling jobs, and is positioned as a sub-agent model under a larger planner model."
+   ],
+   "published": "2026-12-18T16:53:08Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Google’s Gemini Helium arrives 5 weeks after Hydrogen: same price, better benchmarks, fewer tokens",
+   "topic": "models",
+   "url": "https://thenewstack.io/google-gemini-helium-model/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "5f03231128f5608e",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "DeepSeek-V4.1-Flash-1214 replaced 1017 on the DeepSeek API; 1017 remains available as open weights from hosting companies.",
+    "The author wrote new tests on SQLGlot code and ran 1214, 1017 and Haiku 5.5 on them, comparing scores, tokens, cost and time.",
+    "1017 ran through OpenRouter on Fireworks, so its cost and time are not directly comparable with the other two."
+   ],
+   "published": "2026-12-18T16:30:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost",
+   "topic": "models",
+   "url": "https://thenewstack.io/deepseek-v4-1-flash-1214-vs-claude-haiku-5-5/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "c9345b2a966765c4",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI launched GPT-6.3 Astra less than three weeks after GPT-6.2 Astra and says it beats Fable 5.2 on Terminal-Bench 4.1 at about one-tenth of the cost per task.",
+    "The author reused three tests: a 14-stage release pipeline with safeguards, rebuilding eight features under house rules, and fixing 13 bugs in SQLGlot.",
+    "On the release pipeline test, GPT-6.3 Astra scored 87."
+   ],
+   "published": "2026-12-18T15:37:15Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost",
+   "topic": "models",
+   "url": "https://thenewstack.io/gpt-6-3-astra-vs-claude-fable-5-2/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [
+    {
+     "source_name": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    }
+   ],
+   "id": "16a7f88c432703a2",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI released GPT-Live-1.2 with full-duplex audio and video over one WebRTC connection.",
+    "A speech_eagerness parameter controls how quickly the model interjects during a conversation.",
+    "Interrupting the voice model does not stop a backend task, so the application must decide whether to cancel it."
+   ],
+   "published": "2026-12-18T18:10:53Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
+   "topic": "models",
+   "url": "https://thenewstack.io/openai-gpt-live-video/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "b060433a3bc04a57",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Databricks open-sourced an initial implementation of Unity Ontology, a governed context layer formerly called Genie Ontology.",
+    "Genie is connected to product usage data and Slack, and correlates business data with conversations to draft follow-ups."
+   ],
+   "published": "2026-12-18T17:59:00Z",
+   "score": 3,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+   "topic": "tools",
+   "url": "https://latent.space/p/databricks-unity-ontology/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [
+    {
+     "source_name": "OpenAI",
+     "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    }
+   ],
+   "id": "a02d95410808f71d",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI's Intelligent UI lets ChatGPT compose interactive interfaces for each answer, instead of using prebuilt components or slow HTML.",
+    "The article covers the limits of Markdown and HTML for responses and the engineering tradeoffs behind the new response format."
+   ],
+   "published": "2026-12-18T17:00:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI",
+   "topic": "tools",
+   "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "5a77f8cdd42ca010",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Rattle is a Rust-like, dependently typed language where functions carry requires and ensures contracts that are proved over its MIR.",
+    "The compiler lowers MIR to x86 Linux through backends that must prove they preserve program semantics; the frontend is trusted.",
+    "The repository states it is a research preview, not maintained, not accepting contributions, and not security audited."
+   ],
+   "published": "2026-12-18T16:15:01Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Anthropic's Rattle Language",
+   "topic": "research",
+   "url": "https://github.com/anthropics/rattle"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "d31d51b5c60cc32a",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Aiven's AI bill more than doubled over one summer while the price per token fell, because agents ran frontier models for routine work.",
+    "The approach keeps research and planning on frontier models and moves tasks such as reading files and running tests to open-weight models.",
+    "A harder case is a job that looks routine at first but becomes complex quickly."
+   ],
+   "published": "2026-12-18T16:11:27Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "How Aiven’s heaviest AI users cut their spending by 80%",
+   "topic": "practices",
+   "url": "https://thenewstack.io/aiven-ai-token-costs-open-weight-models/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "c367851d429143ec",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "AI costs split into tokens and inference requests, GPU consumption, and surrounding work such as embeddings, retrieval and orchestration.",
+    "A runaway retry loop can multiply token use, and provider reports cannot show which app or agent caused it without tags."
+   ],
+   "published": "2026-12-18T16:00:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Cost observability is the missing link between your AI pipeline and your CFO",
+   "topic": "practices",
+   "url": "https://thenewstack.io/ai-cost-observability-cfo/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "8fff96b7d4825e00",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Atlassian describes how Jira connects specs and team decisions to Claude Code, Codex and Cursor, and how Teamwork Graph selects context for one issue.",
+    "The episode cites DX data showing AI's share of merged code reached 70% in October, and asks how much of that code survived.",
+    "It also covers code review costs and which change types can skip human review."
+   ],
+   "published": "2026-12-18T15:00:00Z",
+   "score": 3,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+   "topic": "practices",
+   "url": "https://latent.space/p/atlassian/"
+  },
+  {
+   "added": "2026-12-18T14:57:59Z",
+   "also": [],
+   "id": "f39ef552d21e644f",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Mistral представила две открытые модели: Nano (95 млрд параметров) и Flash 5 (422 млрд параметров).",
+    "Nano запускается на одном ускорителе H100, а Flash 5 рассчитана на агентное программирование и требует восемь H100 или эквивалент.",
+    "Цена API: Nano — $0,105 за миллион входных токенов и $0,30 за миллион выходных; Flash 5 стоит вдвое дороже."
+   ],
+   "published": "2026-12-18T12:15:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Mistral выпустила сразу две модели с открытыми весами и бросила вызов DeepSeek",
+   "topic": "models",
+   "url": "https://devby.io/news/mistral-vypustila-srazu-dve-modeli-s-otkrytymi-vesami-i-brosila-vyzov-deepseek"
+  },
+  {
+   "added": "2026-12-18T14:57:59Z",
+   "also": [
+    {
+     "source_name": "The New Stack",
+     "url": "https://thenewstack.io/perplexity-engineering-coding-agent/"
+    }
+   ],
+   "id": "cd67d157db7cff57",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Perplexity выпустила Perplexity for Engineering: агент для программирования с приложением для macOS и CLI для macOS и Linux, доступный подписчикам Pro и Max.",
+    "Можно переключать модели разных разработчиков внутри одной задачи без потери контекста, а агенты продолжают работу после закрытия ноутбука.",
+    "По данным Artificial Analysis Coding Agent Index, сервис набрал 60,2 балла против 58,5 у Claude Code и 53,5 у Codex."
+   ],
+   "published": "2026-12-18T10:03:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Perplexity выпустила конкурента Claude Code и Codex: можно менять ИИ-модели прямо во время кодинга",
+   "topic": "agents",
+   "url": "https://devby.io/news/perplexity-vypustila-konkurenta-claude-code-i-codex-mozhno-menyat-ii-modeli-pryamo-vo-vremya-kodinga"
+  },
+  {
+   "added": "2026-12-18T14:57:59Z",
+   "also": [],
+   "id": "99f2b6af95f30316",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Anthropic добавила в десктопное приложение Claude функцию Quick Write: диктовка в любом приложении или на сайте при зажатой клавише.",
+    "Claude также редактирует продиктованный текст, сокращает выделенное и составляет ответы; функция доступна в бета-версии, в том числе на бесплатном тарифе.",
+    "Поддержка диктовки выросла с 23 до 60 языков, голосового общения — с 15 до 50; голосовой ввод не работает в терминалах."
+   ],
+   "published": "2026-12-18T08:13:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Claude научился писать под диктовку и переводить разговоры — в том числе на беларусском",
+   "topic": "anthropic",
+   "url": "https://devby.io/news/claude-nauchilsya-pisat-pod-diktovku-v-prilozheniyah-i-perevodit-razgovory-v-realnom-vremeni"
+  },
+  {
+   "added": "2026-12-18T14:57:59Z",
+   "also": [],
+   "id": "e73420fba4ba7636",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "llm-openai-via-codex 0.1a1 is a plugin for the LLM CLI that accesses OpenAI models through an existing Codex/ChatGPT session.",
+    "Usage is billed to the existing subscription, and the plugin was fixed for compatibility with the latest LLM releases."
+   ],
+   "published": "2026-12-18T07:10:13Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "llm-openai-via-codex 0.1a1",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+  },
+  {
+   "added": "2026-12-18T14:57:59Z",
+   "also": [],
+   "id": "2bce7c1a02278a90",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Hugging Face presents a single LoRA adapter for Qwen4 aimed at agentic coding across reasoning levels."
+   ],
+   "published": "2026-12-18T00:00:00Z",
+   "score": 3,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "topic": "models",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+  },
+  {
+   "added": "2026-12-18T14:57:59Z",
+   "also": [],
+   "id": "251786841d957022",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Пользователи публикуют ролики, где GPT-6.3 Astra якобы читает по губам, угадывает пароли и восстанавливает скрытый текст.",
+    "The Verge воспроизвёл только восстановление рукописного текста по движениям ручки, и то лишь при высоком уровне вычислительных усилий.",
+    "Чтение по губам и подбор PIN-кодов не подтвердились."
+   ],
+   "published": "2026-12-18T11:28:00Z",
+   "score": 2,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "В соцсетях GPT-6.3 Astra уже читает по губам и угадывает пароли. Что из этого правда?",
+   "topic": "models",
+   "url": "https://devby.io/news/v-sotssetyah-gpt-63-astra-uzhe-chitaet-po-gubam-i-ugadyvaet-paroli-chto-iz-etogo-pravda"
+  },
+  {
+   "added": "2026-12-18T08:05:23Z",
+   "also": [],
+   "id": "e86c773126ef292a",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "The post covers Arabic speech-to-text with NVIDIA Nemotron 3.5 Transcribe and focuses on how the prompt language affects transcription results."
+   ],
+   "published": "2026-12-18T05:00:13Z",
+   "score": 3,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "topic": "models",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+  },
+  {
+   "added": "2026-12-18T08:05:23Z",
+   "also": [],
+   "id": "1222a7e2b195d983",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic's Claude Conjectures uses Claude agents to generate 2.3 million research leads from public genomic and protein data, narrowed over an 11-week campaign to 270 curated conjectures.",
+    "Agents checked literature and supporting data, and Claude and scientists ranked leads on impact, likelihood, novelty and quality. Four early examples have experimental evidence; the overall success rate is not yet known."
+   ],
+   "published": "2026-12-18T03:39:31Z",
+   "score": 3,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+   "topic": "anthropic",
+   "url": "https://latent.space/p/ainews-claude-conjectures/"
+  },
+  {
+   "added": "2026-12-18T01:27:04Z",
+   "also": [],
+   "id": "91706a6749a50cd6",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "GitHub Copilot Fusion now picks the model, or combination of models, for each task at the effort level you choose.",
+    "Software factories built with the Copilot SDK (public preview) let agents run team checks and reviews around the clock, with computer use in cloud sessions for running and testing apps.",
+    "GPT-6.3 Astra is generally available in Copilot, and Adaptive and Max review effort for code review is now generally available."
+   ],
+   "published": "2026-12-17T23:34:10Z",
+   "score": 4,
+   "source": "github-blog",
+   "source_name": "GitHub Blog",
+   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "topic": "tools",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+  },
+  {
+   "added": "2026-12-18T01:27:04Z",
+   "also": [],
+   "id": "59f1bf3e6f68d026",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A Hugging Face post by NVIDIA on fine-tuning Nemotron 3.5 to decide model handoffs in agent workflows."
+   ],
+   "published": "2026-12-17T22:51:03Z",
+   "score": 3,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "topic": "models",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+  },
+  {
+   "added": "2026-12-17T21:09:16Z",
+   "also": [],
+   "id": "320a6dba163a802f",
+   "kind": "release",
+   "lang": null,
+   "points": [
+    "`/code-review --stack` reviews a branch plus the branches it's stacked on in one run, grouped by branch.",
+    "`/fast` now works on Opus 5.5 and the newest Fable, falling back to normal speed if refused."
+   ],
+   "published": "2026-12-17T18:35:15Z",
+   "release": {
+    "changed": [
+     "Proxy rules need to match `/v1/messages` paths now for Pro and Max; from January 5, 2027, all paid plans need it.",
+     "PostToolUse hooks now see an empty success for long commands moved to the background; hooks that expect output may need a change.",
+     "`/code-review` in `claude -p` and VS Code hides minor findings on Opus 5.5 and Fable; `--include-nits` shows them."
+    ],
+    "enterprise_count": 23,
+    "fixes": [
+     "`claude -p` could return only the last part of Claude's answer, or nothing; this is fixed.",
+     "Removing a worktree used to delete files in a folder mounted inside it on Linux and WSL.",
+     "Pressing Esc after a command or edit started could make Claude redo the work; fixed."
+    ],
+    "new": [
+     "`/code-review --stack` reviews a branch plus the branches it's stacked on in one run, grouped by branch.",
+     "`/fast` now works on Opus 5.5 and the newest Fable, falling back to normal speed if refused.",
+     "Settings can now deny or ask on one parameter of an MCP tool, like `mcp__github__create_pull_request(repo:acme*)`.",
+     "`/diff` has tabs for every repo in your session, including ones added with `/add-dir`."
+    ],
+    "other_count": 83,
+    "versions": [
+     "2.1.352"
+    ]
+   },
+   "score": 5,
+   "source": "claude-code",
+   "source_name": "Claude Code",
+   "title": "Claude Code 2.1.352",
+   "topic": "claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
+  },
+  {
+   "added": "2026-12-17T21:09:16Z",
+   "also": [],
+   "id": "20e02f70e79a0e7a",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenCode 2.6.0 replaces its Electron desktop shell with a native Rust app that embeds Ghostty's terminal engine. The browser engine loads only when the integrated browser is enabled.",
+    "Its auto-compaction threshold for Claude sessions drops from 850,000 to 367,200 tokens, following Anthropic's cut of Claude Code's working context to 400,000."
+   ],
+   "published": "2026-12-17T21:07:15Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster",
+   "topic": "tools",
+   "url": "https://thenewstack.io/opencode-rust-desktop-rewrite/"
+  },
+  {
+   "added": "2026-12-17T21:09:16Z",
+   "also": [],
+   "id": "038f18022bbb6529",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Letta's experimental harness gives four workers separate context windows, Git branches and a shared memory repository.",
+    "A swarm mixing Claude Opus 5.5 and Gemini 4 Carbon sped vLLM decoding by 11.5% in six hours, versus 7.7% all-Claude and 3.7% for one Opus agent."
+   ],
+   "published": "2026-12-17T19:27:54Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Claude and Gemini worked better together — Letta’s agent swarm shows why",
+   "topic": "research",
+   "url": "https://thenewstack.io/letta-multi-model-swarm/"
+  },
+  {
+   "added": "2026-12-17T21:09:16Z",
+   "also": [],
+   "id": "4f346fcb2e1911dd",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Meta's Muse Realtime Voice is now available through the Meta Model API, LiveKit and Pipecat.",
+    "The model hands complex work to a Muse model or a developer's own agent in the background, and keeps talking while it runs. It scores 87 on Artificial Analysis' Speech-to-Speech Index."
+   ],
+   "published": "2026-12-17T18:00:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Meta makes the voice model that powers Muse available to developers",
+   "topic": "models",
+   "url": "https://thenewstack.io/meta-muse-realtime-voice/"
+  },
+  {
+   "added": "2026-12-17T21:09:16Z",
+   "also": [],
+   "id": "826ff95d406e8277",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Ai2 published a Hugging Face post on adding segmentation and text-free pointing to vLLM for Molmo 3."
+   ],
+   "published": "2026-12-17T19:24:18Z",
+   "score": 2,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "topic": "models",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+  },
+  {
+   "added": "2026-12-17T21:09:16Z",
+   "also": [],
+   "id": "f4110be563fa6a85",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "IBM Granite published Granite Switch 4.1.2, a method for augmenting frontier models."
+   ],
+   "published": "2026-12-17T17:52:43Z",
+   "score": 2,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "topic": "models",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+  },
+  {
+   "added": "2026-12-17T21:09:16Z",
+   "also": [],
+   "id": "c1bf91a2e2fa0d72",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Elastic's nightshift AI SRE agent triages alerts and uses a knowledge graph of the user's systems to investigate problems.",
+    "The agent runs on the reinforcement learning engine of Deductive AI, which Elastic acquired in 2026."
+   ],
+   "published": "2026-12-17T16:30:00Z",
+   "score": 2,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Why Elastic gives its AI a self-learning map before it investigates an alert",
+   "topic": "tools",
+   "url": "https://thenewstack.io/elastic-ai-sre-alerts/"
+  },
+  {
+   "added": "2026-12-17T16:29:03Z",
+   "also": [],
+   "id": "e5a779891157d71a",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "LangChain's team describes running their own internal agents and how Open SWE became the generalist agent Robin.",
+    "They suggest one generalist agent works when a person is present, while separate agents with their own instructions and permissions suit unattended work.",
+    "The discussion also covers deciding whether a correction belongs in memory or in a skill."
+   ],
+   "published": "2026-12-17T14:07:52Z",
+   "score": 4,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+   "topic": "agents",
+   "url": "https://latent.space/p/langchain-agents/"
+  },
+  {
+   "added": "2026-12-17T16:29:03Z",
+   "also": [],
+   "id": "1ac17e5a29e6c465",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A review of public AI benchmarks finds impossible tasks, grader errors and saturation, and shows scores shifting widely with unstated requirements or repeated runs.",
+    "Examples include a Terminal-Bench score moving from 63% to 89% and a LiveMCPBench score swinging from 58% to 77%.",
+    "Useful for judging which benchmark numbers to trust when choosing models or building your own evals."
+   ],
+   "published": "2026-12-17T08:00:00Z",
+   "score": 4,
+   "source": "hamel",
+   "source_name": "Hamel Husain",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "topic": "research",
+   "url": "https://hamel.dev/blog/posts/benchmarks/"
+  },
+  {
+   "added": "2026-12-17T16:29:03Z",
+   "also": [],
+   "id": "606349267fad2b65",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Latent Space reviews 2026 AI development trends, where agent harnesses such as Claude Code and Codex took over much of the background coding work.",
+    "Engineers' focus shifted toward planning, code review and evals, and some teams ran multiple agents at once in software factories.",
+    "Companies began reining in AI costs in the second half of the year while net spend per engineer kept rising."
+   ],
+   "published": "2026-12-17T15:00:00Z",
+   "score": 3,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "Top 5 AI Software Development Trends of 2026",
+   "topic": "practices",
+   "url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+  },
+  {
+   "added": "2026-12-17T16:29:03Z",
+   "also": [],
+   "id": "824bc9422260b81c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Hugging Face presents SmolSwarm, a method for teaching models to collaborate through self-distillation."
+   ],
+   "published": "2026-12-17T00:00:00Z",
+   "score": 2,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "topic": "research",
+   "url": "https://huggingface.co/blog/smolswarm"
+  },
+  {
+   "added": "2026-12-17T09:39:07Z",
+   "also": [],
+   "id": "5a93c467a1ebba04",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Исследователи из Национального университета Сингапура и ETH Zurich создали бенчмарк MemCtrl для проверки управления памятью ИИ-ассистентов.",
+    "В эксперименте ChatGPT после просьбы забыть персональные данные использовал их в новом чате в 16 из 24 полей административных форм.",
+    "Тестировались также Claude и шесть систем памяти для агентов, включая mem0, MemOS и Letta."
+   ],
+   "published": "2026-12-17T09:29:00Z",
+   "score": 3,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "«Забудь это» не работает: ChatGPT и Claude используют данные, которые обещали забыть",
+   "topic": "research",
+   "url": "https://devby.io/news/zabud-eto-ne-rabotaet-chatgpt-i-claude-ispolzuut-dannye-kotorye-obeschali-zabyt"
+  },
+  {
+   "added": "2026-12-17T02:17:31Z",
+   "also": [],
+   "id": "c4b45c593dc28540",
+   "kind": "release",
+   "lang": null,
+   "points": [],
+   "published": "2026-12-16T23:15:14Z",
+   "release": {
+    "changed": [],
+    "enterprise_count": 0,
+    "fixes": [],
+    "new": [],
+    "other_count": 1,
+    "versions": [
+     "2.1.351"
+    ]
+   },
+   "score": 5,
+   "source": "claude-code",
+   "source_name": "Claude Code",
+   "title": "Claude Code 2.1.351",
+   "topic": "claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351"
+  },
+  {
+   "added": "2026-12-17T02:17:31Z",
+   "also": [],
+   "id": "4355db63ce5c03c4",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Datasette Enrichments runs row-by-row transformations on a table, such as geocoding or regex extraction.",
+    "The latest release adds Datasette Agent support, so an agent can suggest and configure enrichments for your data."
+   ],
+   "published": "2026-12-16T23:54:15Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "Datasette Enrichments (Datasette Advent Day 16)",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+  },
+  {
+   "added": "2026-12-17T02:17:31Z",
+   "also": [],
+   "id": "a1a1381e4bb7adaa",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Google launched Gemini Live 1 for production real-time dialogue, with better multilingual task completion and multi-step tool calls.",
+    "Gemini Live Duplex 1 is a full-duplex model that listens, speaks and watches a camera or screen in one stream, and handles interruptions.",
+    "Google reports Duplex 1 first on Artificial Analysis' Speech-to-Speech Index and 88.4% on Full-Duplex-Bench v1.5."
+   ],
+   "published": "2026-12-16T23:01:14Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time",
+   "topic": "models",
+   "url": "https://thenewstack.io/gemini-live-duplex-voice/"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "e8c08f6225102f9d",
+   "kind": "release",
+   "lang": null,
+   "points": [
+    "MCP servers can now send you events during a session; this is an opt-in beta on Pro, Max and Ultra.",
+    "A built-in Claude Platform plugin searches the Claude API docs as you build; turn it off in `/plugin`."
+   ],
+   "published": "2026-12-16T19:45:09Z",
+   "release": {
+    "changed": [
+     "The default limit on subagents running at once rose from 20 to 64 (32 with 4 GB or less); `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` overrides it.",
+     "Sandbox `allowRead` and `allowWrite` paths that end in a space now match only that exact name, so remove stray spaces.",
+     "Claude's git status, diff and log now ask your permission first, except in auto mode."
+    ],
+    "enterprise_count": 9,
+    "fixes": [
+     "Bash commands over 10,000 characters are no longer blocked just because a quoted commit message mentions a denied command.",
+     "Ctrl+C at an idle prompt no longer stops background agents for good; Claude can resume them, even after `claude --resume`.",
+     "A resumed session no longer reruns a command or edit cut off by a crash; Claude is now told it may have already run."
+    ],
+    "new": [
+     "MCP servers can now send you events during a session; this is an opt-in beta on Pro, Max and Ultra.",
+     "A built-in Claude Platform plugin searches the Claude API docs as you build; turn it off in `/plugin`.",
+     "When an MCP server or connector needs sign-in during a tool call, Claude Code now prompts you to sign in.",
+     "`CLAUDE_CODE_WEB_SEARCH_MODEL` chooses which model runs web searches and summarizes the results."
+    ],
+    "other_count": 69,
+    "versions": [
+     "2.1.349",
+     "2.1.350"
+    ]
+   },
+   "score": 5,
+   "source": "claude-code",
+   "source_name": "Claude Code",
+   "title": "Claude Code 2.1.349 – 2.1.350",
+   "topic": "claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "43c0f01b1d2e1843",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "GitHub walks through writing an eval for a Copilot skill: define expected results, run the eval, and fix the skill from failing runs.",
+    "It also shows how to compare the same skill across different models to choose the best one."
+   ],
+   "published": "2026-12-16T17:31:44Z",
+   "score": 4,
+   "source": "github-blog",
+   "source_name": "GitHub Blog",
+   "title": "How to use evals to make GitHub Copilot more effective",
+   "topic": "practices",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "536cad4750415f17",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Angie Jones (Agentic AI Foundation) describes a mental model for agents: the loop, model, tools, context and memory.",
+    "The episode covers when to use skills versus AGENTS.md, how Goose combines unit tests with evals, and red-teaming Goose at Block."
+   ],
+   "published": "2026-12-16T17:06:32Z",
+   "score": 4,
+   "source": "pragmatic",
+   "source_name": "The Pragmatic Engineer",
+   "title": "Building AI agents with Angie Jones",
+   "topic": "agents",
+   "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "5e54f74e68549f25",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Открытый аналог голосового управления компьютером OpenAI Skydive: DeskDive весит 16 МБ и работает в Windows и Linux.",
+    "Поддерживает модели через OpenAI-совместимый API, включая локальные через Ollama, и подключается по MCP к Claude Code, Codex, Cursor и OpenCode.",
+    "Пользователь может перехватить управление движением мыши или клавишей, а потенциально разрушительные действия требуют подтверждения."
+   ],
+   "published": "2026-12-16T15:47:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "OpenAI только выпустила нового ИИ-агента, а разраб уже сделал его бесплатный аналог весом 16 МБ",
+   "topic": "tools",
+   "url": "https://devby.io/news/openai-tolko-vypustila-novogo-ii-agenta-a-razrab-uzhe-sdelal-ego-besplatnyi-analog-vesom-16-mb"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [
+    {
+     "source_name": "The New Stack",
+     "url": "https://thenewstack.io/anthropic-arm-hardware-standard/"
+    }
+   ],
+   "id": "03613f4deef3f163",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic, Arm and HHMI Janelia are extending the Model Hardware Standard (MHS), which lets AI agents operate physical devices with per-device safety limits.",
+    "MHS is in research preview and now covers device fleets and low-power hardware. The partners plan to open-source it."
+   ],
+   "published": "2026-12-16T00:00:00Z",
+   "score": 3,
+   "source": "anthropic",
+   "source_name": "Anthropic",
+   "title": "Advancing the Model Hardware Standard with Arm",
+   "topic": "anthropic",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "086246a1c717dcbe",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Kubernetes 1.38 adds conditional authorization as an alpha feature: an authorizer attaches conditions that are checked after admission, once the object is visible.",
+    "A proof-of-concept built on Cedar partial evaluation can allow an update only if it leaves out privileged containers."
+   ],
+   "published": "2026-12-16T17:00:32Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Kubernetes 1.38 conditional authorization, explained with Cedar",
+   "topic": "tools",
+   "url": "https://thenewstack.io/kubernetes-conditional-authorization-cedar/"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "85ff85f33de83a8d",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Google's hosted Gemini Decision 2 scored 79 on Artificial Analysis's Decision Index, up from 66 for its predecessor, tying for first at the same price.",
+    "Nvidia's open 8B Nemotron 3.5 Decision can run locally and be fine-tuned; it scored 66 and landed mid-table."
+   ],
+   "published": "2026-12-16T16:41:57Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Google’s Gemini Decision 2 model glides to joint first on AI leaderboard. Nvidia’s open rival lands mid-table.",
+   "topic": "models",
+   "url": "https://thenewstack.io/gemini-decision-2-model-leaderboard/"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "8f600f13f3af8da3",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI's GPT-6.3 Astra, a follow-up to GPT-6.2 Astra for coding, reports 25% faster API serving and 67.3% on Terminal-Bench 4.1, up from 62.1%.",
+    "List price is unchanged at $8 per million input tokens and $40 per million output tokens.",
+    "OpenAI also reports the model pushes past stop warnings more often than its predecessor."
+   ],
+   "published": "2026-12-16T15:00:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code",
+   "topic": "models",
+   "url": "https://thenewstack.io/gpt-astra-upgrade-comparison/"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "f258e33b5eb5e3ad",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Hugging Face released tokenizers v1.0.0, its library for fast text tokenization used in model pipelines.",
+    "The release is a 1.0 version, so it marks the first stable release of the library."
+   ],
+   "published": "2026-12-16T00:00:00Z",
+   "score": 3,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "topic": "tools",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "c2d84007833d23a2",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Claude Code was used to run checks on Lean proofs of further theorems from the Alpöge–Anonymous–Claude repository.",
+    "Sixty new statements compile against Mathlib and use only Lean's standard axioms, per the verification report."
+   ],
+   "published": "2026-12-16T19:15:05Z",
+   "score": 2,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+   "topic": "research",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [
+    {
+     "source_name": "Latent Space",
+     "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
+    },
+    {
+     "source_name": "dev.by",
+     "url": "https://devby.io/news/google-vypustila-ii-model-dlya-kiberbezopasnosti-za-48-chasov-ona-nashla-100-uyazvimostei-nulevogo-dnya"
+    }
+   ],
+   "id": "f66b774f47e93ae6",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Google introduced Gemini Titanium, a cybersecurity model; five research groups reported over 100 zero-days during 48 hours of early access.",
+    "Access is limited to Google's Fairwind Beacon tier, and Wiz is integrating it into its agents for launch partners."
+   ],
+   "published": "2026-12-16T17:52:46Z",
+   "score": 2,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days",
+   "topic": "models",
+   "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "d8d442751c0d9bd9",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Eleven tech leaders interviewed at AGNTCon and KubeCon share advice for developers working with agents.",
+    "Recurring points: learn to build agents, focus on output and judgment, and design agents that expect every step to fail."
+   ],
+   "published": "2026-12-16T17:00:00Z",
+   "score": 2,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "11 tech leaders share their best advice for developers in the age of AI agents",
+   "topic": "practices",
+   "url": "https://thenewstack.io/developer-advice-ai-agents/"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "4c652b4198480763",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Brex is testing OpenAI's Daybreak in application security, where a human decides on each AI-proposed fix.",
+    "Brex reports fewer false alarms, so experienced engineers can spend more time on complex investigations."
+   ],
+   "published": "2026-12-16T00:00:00Z",
+   "score": 2,
+   "source": "openai",
+   "source_name": "OpenAI",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "topic": "tools",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+  },
+  {
+   "added": "2026-12-16T12:19:11Z",
+   "also": [],
+   "id": "dcbcf816f65e5dc4",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "В Claude Code появился голосовой режим в бете: в веб-версии и десктопном приложении, для локальных и облачных сессий. Доступен на тарифах Pro, Max, Ultra и Team.",
+    "Можно голосом ставить задачи и слушать ответы агента в той же сессии. Ранее команда /voice только диктовала запросы, а ответы оставались текстом.",
+    "Разрешения на действия, утверждение планов и ответы на уточняющие вопросы по-прежнему делаются вручную."
+   ],
+   "published": "2026-12-16T11:29:00Z",
+   "score": 5,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Anthropic запустила полноценный голосовой режим в Claude Code",
+   "topic": "claude-code",
+   "url": "https://devby.io/news/anthropic-zapustila-polnotsennyi-golosovoi-rezhim-v-claude-code"
+  },
+  {
+   "added": "2026-12-16T12:19:11Z",
+   "also": [],
+   "id": "85d5718d7d1e8a9c",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "VentureBeat повторно протестировало 11 моделей на исправлении ошибок в закрытой Python-кодовой базе из 8443 строк: по 3 попытки на каждое из пяти типов ошибок.",
+    "GPT-6.3 Astra и Gemini 4 Neon решили по 12 из 15 задач. Стоимость одного успешного исправления: $1,64 у Astra и $3,37 у Gemini 4 Neon, хотя токены Astra дороже в 2,7 раза.",
+    "Более дешевые модели обходятся дороже из-за многократного чтения кодовой базы и длинных цепочек рассуждений. DeepSeek V4.1 Flash решила 8 задач из 15."
+   ],
+   "published": "2026-12-16T07:55:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Какие ИИ-модели выгоднее использовать для кодинга? Тест 11 моделей дал неожиданные результаты",
+   "topic": "models",
+   "url": "https://devby.io/news/kakie-ii-modeli-vygodnee-ispolzovat-dlya-kodinga-test-11-modelei-dal-neozhidannye-rezultaty"
+  },
+  {
+   "added": "2026-12-16T12:19:11Z",
+   "also": [],
+   "id": "58024cff4fcaefc4",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Внутренние агенты Anthropic (около 43 тысяч одновременно при 5300 сотрудниках) сами построили бюрократию: для каждой простой команды создавались скрипт, план, пробный запуск и отчет.",
+    "За один день агенты запросили разрешение у другого агента 61 435 раз. В марте 1% агентов работали в командах из 10 и более агентов, в октябре уже 72%."
+   ],
+   "published": "2026-12-16T07:05:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Всё как у людей: ИИ-агенты в Anthropic развели бюрократию и стали имитировать бурную деятельность",
+   "topic": "agents",
+   "url": "https://devby.io/news/vsyo-kak-u-ludei-ii-agenty-v-anthropic-razveli-burokratiu-i-stali-imitirovat-burnuu-deyatelnost"
+  },
+  {
+   "added": "2026-12-16T12:19:11Z",
+   "also": [],
+   "id": "dd76bba28eed38f9",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Meta выпустила десктопное приложение Muse для Windows, доступное в Microsoft Store (x64 и Arm64, Windows 10 версии 19041 и новее).",
+    "С разрешения пользователя агент ищет, читает и редактирует файлы, запускает приложения, вводит текст и делает скриншоты. Для задач используются модель Muse Spark и облачная виртуальная машина.",
+    "Перед отправкой сообщений, передачей данных и тратой денег агент запрашивает подтверждение."
+   ],
+   "published": "2026-12-16T10:21:00Z",
+   "score": 3,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Meta выпустила ИИ-агента Muse для Windows — он может управлять компьютером",
+   "topic": "agents",
+   "url": "https://devby.io/news/meta-vypustila-ii-agenta-muse-dlya-windows-on-mozhet-upravlyat-komputerom"
+  },
+  {
+   "added": "2026-12-16T12:19:11Z",
+   "also": [],
+   "id": "bab42aca1526c7eb",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Deutsche Telekom встроила живой перевод в телефонные звонки: функция работает на уровне сети и не требует отдельного приложения или телефона.",
+    "Сервис построен на моделях OpenAI через API, часть разработки сделана с помощью Codex. Запущен в декабре 2026 года как Magenta AI Assistant."
+   ],
+   "published": "2026-12-16T00:00:00Z",
+   "score": 3,
+   "source": "openai",
+   "source_name": "OpenAI",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "topic": "models",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+  },
+  {
+   "added": "2026-12-16T12:19:11Z",
+   "also": [],
+   "id": "8929de08e238cd1a",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Автор обнаружил, что Go-SDK от Anthropic и OpenAI добавляют около 75 МБ к бинарнику простого проекта, которому нужны только базовые вызовы API.",
+    "Dead-code elimination в Go не срабатывает из-за runtime-рефлексии, которую используют SDK, и из-за ограничений линкера."
+   ],
+   "published": "2026-12-15T16:19:24Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "topic": "tools",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/"
+  }
+ ],
+ "updated": "2026-12-19T10:40:53Z",
+ "version": 1
+}

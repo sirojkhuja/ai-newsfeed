@@ -1,0 +1,70 @@
+{
+ "cost_usd": 0.0031,
+ "dropped": [
+  {
+   "reason": "Workplace opinion about AI-generated messages; no tool or technique news",
+   "source": "dev.by",
+   "title": "«Если ты это не писал, почему я должен это читать?»: айтишников достал ИИ-мусор от коллег",
+   "url": "https://devby.io/news/esli-ty-eto-ne-pisal-pochemu-ya-dolzhen-eto-chitat-aitishnikov-dostal-ii-musor-ot-kolleg"
+  },
+  {
+   "reason": "Student career trend and hiring; not practitioner news",
+   "source": "dev.by",
+   "title": "После вайб-кодинга — вайб-скулинг: студенты забивают на учёбу ради карьеры в ИИ",
+   "url": "https://devby.io/news/posle-vaib-kodinga-vaib-skuling-studenty-zabivaut-na-uchebu-radi-karery-v-ii"
+  },
+  {
+   "reason": "Personal interview anecdote; no tool or technique news",
+   "source": "dev.by",
+   "title": "«Как будто я голый». На собесе заставили шарить экран и советоваться с ИИ — было неловко",
+   "url": "https://devby.io/news/kak-budto-ya-golyi"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2288,
+ "generated": "2026-12-19T10:40:53Z",
+ "hour": "2026-12-19T10:00Z",
+ "kept": [
+  {
+   "added": "2026-12-19T10:40:53Z",
+   "also": [],
+   "id": "6ec7d4fe59984e00",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI's GPT-Live-1.2 extends full-duplex audio to video. Its frontend sees, listens and speaks, and hands requests to a backend reasoning model, but has no direct tool access.",
+    "The new speech_eagerness setting controls how readily the model intervenes. The API lets you use OpenAI-managed delegation through Responses or connect an existing agent harness.",
+    "Google's Gemini Live models and Thinking Machines' Inkling Interaction (limited API access) are covered in the same comparison."
+   ],
+   "published": "2026-12-19T06:17:33Z",
+   "score": 3,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+   "topic": "models",
+   "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+  },
+  {
+   "added": "2026-12-19T10:40:53Z",
+   "also": [],
+   "id": "0aac0c93d4c43cad",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Three bugs were found in the grammar of Rattle, Anthropic's new Rust-like language released as a research preview with the AnTT proof assistant.",
+    "The parser is formally verified against the grammar, but the grammar rejects some valid programs. Examples: a hint attribute before a char literal breaks a match, and a supertrait named spec breaks a trait declaration."
+   ],
+   "published": "2026-12-18T23:17:24Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "topic": "anthropic",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+  }
+ ],
+ "merged": [],
+ "new": 5,
+ "skipped_unjudged": 0
+}

@@ -1,0 +1,583 @@
+{
+ "cost_usd": 0.0203,
+ "dropped": [
+  {
+   "reason": "Threat report on misuse of Claude in a Russian recruitment operation",
+   "source": "Anthropic",
+   "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
+   "reason": "Policy proposal on embedded evaluators; regulation, not practitioner news",
+   "source": "Anthropic",
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+  },
+  {
+   "reason": "General Datasette secrets manager; not AI-specific",
+   "source": "Simon Willison",
+   "title": "datasette-secrets 0.3a1",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
+  },
+  {
+   "reason": "Essay on delegating judgement to AI; opinion without practical content",
+   "source": "OpenAI",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble"
+  },
+  {
+   "reason": "General opinion on open-weight model economics; no practical content",
+   "source": "The New Stack",
+   "title": "Why open AI matters",
+   "url": "https://thenewstack.io/why-open-ai-matters/"
+  },
+  {
+   "reason": "Opinion on cloud ops agents and platform ownership; little developer-actionable content",
+   "source": "The New Stack",
+   "title": "Ops agents have arrived. The operating model hasn’t.",
+   "url": "https://thenewstack.io/multicloud-ai-ops-agents/"
+  },
+  {
+   "reason": "Personal opinion on learning; no concrete practitioner takeaway",
+   "source": "Simon Willison",
+   "title": "Ask HN: How do I stop getting dumber",
+   "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/"
+  },
+  {
+   "reason": "Robotics demo post; excerpt has no substantive details",
+   "source": "Hugging Face",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+  },
+  {
+   "reason": "Commentary on AI interpretability and safety; not practitioner news",
+   "source": "dev.by",
+   "title": "«Мы не знаем»: глава Anthropic признал, что никто до конца не понимает, как работает ИИ",
+   "url": "https://devby.io/news/my-ne-znaem-glava-anthropic-priznal-chto-nikto-do-kontsa-ne-ponimaet-kak-rabotaet-ii"
+  },
+  {
+   "reason": "Tabular ML research with no developer-facing tool or workflow",
+   "source": "Hugging Face",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
+  },
+  {
+   "reason": "Private-market investment and IPO finance story",
+   "source": "dev.by",
+   "title": "Богатые зарабатывают на ИИ-стартапах ещё до IPO. Почему обычные инвесторы остаются за бортом",
+   "url": "https://devby.io/news/bogatye-zarabatyvaut-na-ii-startapah-eschyo-do-ipo-pochemu-obychnye-investory-ostautsya-za-bortom"
+  },
+  {
+   "reason": "Database migration case study with no AI angle",
+   "source": "The New Stack",
+   "title": "200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB",
+   "url": "https://thenewstack.io/tiket-postgres-scylladb-migration/"
+  },
+  {
+   "reason": "Personal reflection on abandoned side projects; no concrete takeaway",
+   "source": "dev.by",
+   "title": "10 падпісчыкаў і адключаная падпіска. Што стала з маімі праектамі на Claude і што я аўтаматызаваў замест іх",
+   "url": "https://devby.io/news/10-padpischykau-i-adkluchanaya-padpiska-shto-stala-z-maimi-praektami-na-claude-i-shto-ya-autamatyzavau-zamest-ih-1797340803"
+  },
+  {
+   "reason": "Personal reflection on vibe-coding side projects; no concrete takeaway",
+   "source": "dev.by",
+   "title": "Я перестал играть в вайб-кодинг. Почему мои пет-проекты на Claude умерли, а рабочие — нет",
+   "url": "https://devby.io/news/videcoding-stop"
+  },
+  {
+   "reason": "Vendor executive interviews on enterprise context; no concrete developer change",
+   "source": "The New Stack",
+   "title": "“It’s never just SAP”: what SAP’s own executives really think about AI agent context",
+   "url": "https://thenewstack.io/sap-agents-business-context/"
+  },
+  {
+   "reason": "Sponsored ebook promoting a managed file transfer vendor",
+   "source": "The New Stack",
+   "title": "Your company automated file transfers, so why are you still bothering someone on vacation?",
+   "url": "https://thenewstack.io/ai-file-transfer-troubleshooting/"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 3096,
+ "generated": "2026-12-16T01:03:46Z",
+ "hour": "2026-12-16T01:00Z",
+ "kept": [
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "31c5a99a1a50824d",
+   "kind": "release",
+   "lang": null,
+   "points": [
+    "`UserPromptSubmit` hooks now receive the images and documents attached to a prompt, with a file path for each image.",
+    "Set `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP` so `claude -p` restores a damaged config file from backup instead of exiting."
+   ],
+   "published": "2026-12-15T20:07:02Z",
+   "release": {
+    "changed": [
+     "`claude -p` now leaves `!` shell lines in skills with piped arguments to Claude; pass trusted arguments in the prompt.",
+     "Auto memory in `MEMORY.md` is no longer followed as exact instructions; put strict rules in `CLAUDE.md`.",
+     "On Opus 5.5, `/code-review` now hides minor findings; add `--include-nits` to see them."
+    ],
+    "enterprise_count": 15,
+    "fixes": [
+     "Auto mode no longer blocks steps of a plan you approved in the terminal.",
+     "Background commands and agents you stopped no longer restart after you reopen the session.",
+     "Rewinding code after a session resumed post-compaction no longer restores the wrong text."
+    ],
+    "new": [
+     "`UserPromptSubmit` hooks now receive the images and documents attached to a prompt, with a file path for each image.",
+     "Set `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP` so `claude -p` restores a damaged config file from backup instead of exiting.",
+     "Auto mode's prompt can now allow commands with pipes or `&&` for the rest of the session, not just once.",
+     "In fullscreen, Shift+Left at an empty prompt starts text selection, and Ctrl+] opens the link under the cursor."
+    ],
+    "other_count": 78,
+    "versions": [
+     "2.1.348"
+    ]
+   },
+   "score": 5,
+   "source": "claude-code",
+   "source_name": "Claude Code",
+   "title": "Claude Code 2.1.348",
+   "topic": "claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "54640eda3720078d",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Harbor is a framework for running isolated agent evals, from sandboxed tasks to verifiers that decide pass or fail.",
+    "The episode covers catching agents that game the eval and turning reviewer feedback into rubrics.",
+    "Harbor Hub, with a live task walkthrough, is now open to everyone."
+   ],
+   "published": "2026-12-15T21:51:03Z",
+   "score": 4,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+   "topic": "practices",
+   "url": "https://latent.space/p/harbor/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "4748c421f257ce2c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Nvidia released Nemotron 3.5 Decision, an open 8B-parameter decision model that scores candidate answers in a token or two instead of generating text.",
+    "Its fast mode reads the context once for several questions, while its accurate mode reads it once per question, which suits tool-call checks inside agent loops."
+   ],
+   "published": "2026-12-15T16:20:57Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Nvidia’s new Nemotron decision model gives AI agents two modes to choose from",
+   "topic": "models",
+   "url": "https://thenewstack.io/nvidia-nemotron-decision-model/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "6e73b954a0288892",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Cognition added Devin Outcomes, which gives its persistent Devin Bots measurable goals and a budget to work within.",
+    "It builds on hierarchical budgets that track Devin spending by department, project and engineer."
+   ],
+   "published": "2026-12-15T16:13:54Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "“The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets",
+   "topic": "agents",
+   "url": "https://thenewstack.io/cognition-devin-outcomes-budgets/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "44a8e6faadc1ed7b",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Incident.io reported 3.4 times as many pull requests to production in September, and incidents per 1,000 pull requests fell 60%, while total incidents still rose.",
+    "The author argues post-merge staging tests were built for slower change rates and no longer keep up with agent-written changes."
+   ],
+   "published": "2026-12-15T15:30:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Fewer bugs per change, more incidents: the math of agentic development",
+   "topic": "practices",
+   "url": "https://thenewstack.io/agentic-development-incident-math/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "25185007032923fc",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Hex 4.0, now in public beta, rebuilds its analytics platform around code-defined projects stored in Git.",
+    "Agents can modify a dbt semantic model and open a pull request using standard developer workflows."
+   ],
+   "published": "2026-12-16T00:00:40Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Why AWS and Hex are betting on DuckDB as AI agents drive up query costs",
+   "topic": "tools",
+   "url": "https://thenewstack.io/hex-duckdb-agentic-analytics/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [
+    {
+     "source_name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+    }
+   ],
+   "id": "4ff0dc14799fdb3f",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Fly.io released Sprites 2.0, an upgraded sandboxing product for running code in isolated environments.",
+    "Simon Willison's new datasette-agent-sandbox-sprites plugin uses it as the code sandbox for Datasette Agent, for tasks SQL cannot express."
+   ],
+   "published": "2026-12-15T23:54:07Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "961541ced54596da",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Blitzy used AI agents to rewrite the Linux Bluetooth stack BlueZ from C to Rust; 4,339 tests passed and 27 were ignored.",
+    "Its project documentation still estimates about 120 hours of work on hardware integration testing and performance benchmarking.",
+    "Its approach builds a knowledge graph where each relationship cites a repository, commit, file and line of code."
+   ],
+   "published": "2026-12-15T22:21:04Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done",
+   "topic": "practices",
+   "url": "https://thenewstack.io/ai-agents-rust-migration/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "f7260244aaea0c30",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Nebius argues open-weight models should be chosen by measuring accuracy, tokens per second per user, and cost per completed task.",
+    "Open models are cheaper per token, but a weaker model that loops can cost more per task."
+   ],
+   "published": "2026-12-15T21:26:23Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Nebius says model selection should be treated as a measurement problem",
+   "topic": "practices",
+   "url": "https://thenewstack.io/open-model-inference-economics/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "9aa71203f4abf884",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "GitHub Noodles is a browser-based workspace for requirements, decisions and prototypes, linked to the eventual code, for humans and coding agents.",
+    "It is an invitation-only technical preview with a waitlist."
+   ],
+   "published": "2026-12-15T19:30:23Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "GitHub cooks up Noodles, a shared workspace for developers and their coding agents",
+   "topic": "tools",
+   "url": "https://thenewstack.io/github-noodles-coding-agents/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "b52570dd8d641900",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Groundcover Investigations is now generally available, with an AI moderator that coordinates incident investigations across its UI, Slack and MCP-connected coding agents.",
+    "It aims to stop several engineers' agents from repeating the same investigation work."
+   ],
+   "published": "2026-12-15T18:45:41Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Groundcover wants to make debugging production issues a multiplayer experience",
+   "topic": "tools",
+   "url": "https://thenewstack.io/groundcover-ai-agents-observability/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "c699ef2f7f456b9e",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Factory's Workstreams replaces one-shot Missions with a persistent, model-agnostic harness where agents share memory across services.",
+    "A goal-based orchestrator decides how to split and merge work during execution instead of following a fixed structure."
+   ],
+   "published": "2026-12-15T18:00:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Factory’s mobile app has no human owner — a fleet of AI agents runs it instead",
+   "topic": "agents",
+   "url": "https://thenewstack.io/factory-workstreams-coding-agents/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "2ec4fe86c1d0b755",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Exact is an open-source language and framework built by Charlie Cheever, mostly solo, in three months.",
+    "The project claims native-level performance across web, mobile and desktop, and includes its own JavaScript engine; these are the project's claims."
+   ],
+   "published": "2026-12-15T17:37:25Z",
+   "score": 3,
+   "source": "pragmatic",
+   "source_name": "The Pragmatic Engineer",
+   "title": "One dev, a new language, three months: the story of Exact",
+   "topic": "tools",
+   "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "66e7b70f03124102",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "GitHub Copilot Fusion chooses which models to call and when, using a cascade where a cheaper model drafts and a second model checks.",
+    "On Terminal-Bench 4.1, the authors report 41% less estimated energy per attempt and 58% lower cost than Opus 5.5 Max with Claude Code."
+   ],
+   "published": "2026-12-15T16:00:00Z",
+   "score": 3,
+   "source": "github-blog",
+   "source_name": "GitHub Blog",
+   "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+   "topic": "tools",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "1dae706f2d8fa438",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "The article describes deriving context at ingest time, for example with template mining that strips variables from log messages.",
+    "The goal is to cut the orientation turns agents spend learning a dataset, since each extra turn resends and costs more context."
+   ],
+   "published": "2026-12-15T15:30:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "How much are you paying your agents to relearn your logs?",
+   "topic": "practices",
+   "url": "https://thenewstack.io/agent-log-template-mining/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "bedfa8202d0759e2",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Notes from a Thoughtworks retreat report that the strongest agent ROI so far comes from extracting data from unstructured documents with computational tools first, then adding inferential layers.",
+    "Guardrails are adding latency to chatbots, with some agent-backed responses taking around ten seconds."
+   ],
+   "published": "2026-12-15T14:29:00Z",
+   "score": 3,
+   "source": "fowler",
+   "source_name": "Martin Fowler",
+   "title": "Fragments: December 15",
+   "topic": "practices",
+   "url": "https://martinfowler.com/fragments/2026-12-15.html"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "96b659e7dd3802f1",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "LocalStack for SaaS Applications is in public beta, with emulators for Stripe, Slack, Plaid, Xero, Resend and Logo.dev.",
+    "It lets developers and coding agents test integrations locally instead of calling live application APIs."
+   ],
+   "published": "2026-12-15T13:30:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "AI coding agents keep hammering live APIs; LocalStack has a local fix",
+   "topic": "tools",
+   "url": "https://thenewstack.io/localstack-saas-application-emulators/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "cc4c4d38c43b9ae0",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "datasette-agent-sandbox 0.1a0 adds sandbox tools and a provider interface for Datasette Agent.",
+    "Only the Sprites backend uses it so far."
+   ],
+   "published": "2026-12-15T22:50:58Z",
+   "score": 2,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "datasette-agent-sandbox 0.1a0",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "0eed3d618a97cbf6",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "NVIDIA's Kumo-Labs published a tabular language prediction model on Hugging Face that brings tabular in-context learning to LLMs."
+   ],
+   "published": "2026-12-15T18:00:53Z",
+   "score": 2,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "topic": "models",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "4474ad40f1555cd4",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI reports a model that adapts exploit payloads to live heap state achieved code execution in every trial where a conventional exploit failed, against an NGINX HTTP/2 flaw.",
+    "The authors suggest defenders reassess exploitability when prioritizing fixes."
+   ],
+   "published": "2026-12-15T18:00:00Z",
+   "score": 2,
+   "source": "openai",
+   "source_name": "OpenAI",
+   "title": "Dynamic Weird Machine Programming",
+   "topic": "research",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "2f96322a804c7426",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Stitched AI search stacks with separate vector and keyword services add sync, latency and governance costs as data changes.",
+    "The article argues for hybrid search within one system to reduce integration work."
+   ],
+   "published": "2026-12-15T16:55:39Z",
+   "score": 2,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "The stitched-together AI search pilot is dead. Here’s what comes next.",
+   "topic": "tools",
+   "url": "https://thenewstack.io/elasticsearch-hybrid-vector-search/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "6f7015630fb1dda0",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Checkmarx argues that lower-severity flaws can chain into serious exploits, so fixing one medium issue can remove many paths at once.",
+    "Prioritization should weigh actual production exposure and business impact over raw severity scores."
+   ],
+   "published": "2026-12-15T16:38:07Z",
+   "score": 2,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Why Checkmarx says the most severe vulnerability may not be the first to fix",
+   "topic": "practices",
+   "url": "https://thenewstack.io/checkmarx-ai-vulnerability-prioritization/"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "3509d58d1def87bc",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Engineers at the startup Spara report that praising agents and explaining which results work well seems to improve output, especially on complex tasks.",
+    "The author says Claude's answers became more direct and less sycophantic, but the effect is anecdotal and not measured."
+   ],
+   "published": "2026-12-15T12:15:00Z",
+   "score": 2,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "«Я люблю тебя». Разрабы стали признаваться ИИ-агентам в любви. Говорят, так они лучше работают",
+   "topic": "practices",
+   "url": "https://devby.io/news/ya-lublu-tebya-razraby-stali-priznavatsya-ii-agentam-v-lubvi-govoryat-tak-oni-luchshe-rabotaut"
+  },
+  {
+   "added": "2026-12-16T01:03:46Z",
+   "also": [],
+   "id": "95583259f240e385",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Wispr released Canto-2, a speech-to-text model that uses a user's dictionary of names and terms only when they are actually spoken.",
+    "Wispr reports its own Hindi test results, which are not yet on the official Hugging Face leaderboard."
+   ],
+   "published": "2026-12-15T12:00:00Z",
+   "score": 2,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Why Wispr taught its AI the difference between “Carrie” and “carry”",
+   "topic": "models",
+   "url": "https://thenewstack.io/wispr-canto-speech-recognition/"
+  }
+ ],
+ "merged": [
+  {
+   "into": "4ff0dc14799fdb3f",
+   "source": "Simon Willison",
+   "title": "datasette-agent-sandbox-sprites 0.1a0"
+  }
+ ],
+ "new": 41,
+ "skipped_unjudged": 11
+}

@@ -1,0 +1,55 @@
+{
+ "cost_usd": 0.0018,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "TimeoutError: The read operation timed out",
+   "source": "hn"
+  }
+ ],
+ "fetched": 3083,
+ "generated": "2026-12-14T07:45:06Z",
+ "hour": "2026-12-14T07:00Z",
+ "kept": [
+  {
+   "added": "2026-12-14T07:45:06Z",
+   "also": [],
+   "id": "dcc27e5ec751b187",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "The shot-scraper CLI has a new video command that records a sequence of browser actions.",
+    "Actions are described in a YAML file that an agent can write after reading the command's --help output."
+   ],
+   "published": "2026-12-13T23:45:15Z",
+   "score": 4,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+  },
+  {
+   "added": "2026-12-14T07:45:06Z",
+   "also": [],
+   "id": "ee9a46c1cdcaac1c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI's GPT-6.3 Astra, generally available for about two days, is being tested on 2D and 3D animation.",
+    "The author found it made reference images with its image tool and then assembled the animation with code, since OpenAI retired Sora this year."
+   ],
+   "published": "2026-12-13T22:16:51Z",
+   "score": 2,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "topic": "models",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+  }
+ ],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 1
+}
