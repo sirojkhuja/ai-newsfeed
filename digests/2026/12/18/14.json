@@ -1,0 +1,174 @@
+{
+ "cost_usd": 0.0055,
+ "dropped": [
+  {
+   "reason": "Theoretical crypto research and account ban story; no developer takeaway.",
+   "source": "dev.by",
+   "title": "Математик с помощью ChatGPT нашёл новый способ атаки на криптографию. OpenAI забанила его аккаунт",
+   "url": "https://devby.io/news/matematik-s-pomoschu-chatgpt-nashel-novyi-sposob-ataki-na-kriptografiu-openai-zabanila-ego-akkaunt"
+  },
+  {
+   "reason": "Personal career and workplace culture essay; not about AI tools.",
+   "source": "dev.by",
+   "title": "«За ошибку на проде меня не наказали». Чем работа программиста в Нидерландах отличается от Беларуси",
+   "url": "https://devby.io/news/netherlands"
+  },
+  {
+   "reason": "Job hunting and hiring complaints; not practitioner AI news.",
+   "source": "dev.by",
+   "title": "«Зря переехал». Компания передумала — так можно? Собрали жалобы",
+   "url": "https://devby.io/news/pre-offery"
+  },
+  {
+   "reason": "HR platform layoff service; not AI or developer tooling.",
+   "source": "dev.by",
+   "title": "«Увольнения как услуга»: HR-платформа Deel запустила сервис для увольнения сотрудников и взбесила интернет",
+   "url": "https://devby.io/news/uvolneniya-kak-usluga-hr-platforma-deel-zapustila-servis-dlya-uvolneniya-sotrudnikov-i-vzbesila-internet"
+  },
+  {
+   "reason": "Password manager browser vulnerability; security news without AI angle.",
+   "source": "dev.by",
+   "title": "Дыра в 1Password раскрывала личные данные сайтам. Её до конца не закрыли",
+   "url": "https://devby.io/news/dyra-v-1password-raskryvala-lichnye-dannye-saitam-eyo-do-kontsa-ne-zakryli"
+  },
+  {
+   "reason": "Opinion quote about designers; no concrete practical content.",
+   "source": "Simon Willison",
+   "title": "Quoting Hang Xu",
+   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
+  },
+  {
+   "reason": "Mainly grant funding and biology research; duplicate of a shown story.",
+   "source": "Hacker News",
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures"
+  },
+  {
+   "reason": "Opinion call condemning a company; no practical content.",
+   "source": "Hacker News",
+   "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2281,
+ "generated": "2026-12-18T14:57:59Z",
+ "hour": "2026-12-18T14:00Z",
+ "kept": [
+  {
+   "added": "2026-12-18T14:57:59Z",
+   "also": [],
+   "id": "f39ef552d21e644f",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Mistral представила две открытые модели: Nano (95 млрд параметров) и Flash 5 (422 млрд параметров).",
+    "Nano запускается на одном ускорителе H100, а Flash 5 рассчитана на агентное программирование и требует восемь H100 или эквивалент.",
+    "Цена API: Nano — $0,105 за миллион входных токенов и $0,30 за миллион выходных; Flash 5 стоит вдвое дороже."
+   ],
+   "published": "2026-12-18T12:15:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Mistral выпустила сразу две модели с открытыми весами и бросила вызов DeepSeek",
+   "topic": "models",
+   "url": "https://devby.io/news/mistral-vypustila-srazu-dve-modeli-s-otkrytymi-vesami-i-brosila-vyzov-deepseek"
+  },
+  {
+   "added": "2026-12-18T14:57:59Z",
+   "also": [],
+   "id": "cd67d157db7cff57",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Perplexity выпустила Perplexity for Engineering: агент для программирования с приложением для macOS и CLI для macOS и Linux, доступный подписчикам Pro и Max.",
+    "Можно переключать модели разных разработчиков внутри одной задачи без потери контекста, а агенты продолжают работу после закрытия ноутбука.",
+    "По данным Artificial Analysis Coding Agent Index, сервис набрал 60,2 балла против 58,5 у Claude Code и 53,5 у Codex."
+   ],
+   "published": "2026-12-18T10:03:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Perplexity выпустила конкурента Claude Code и Codex: можно менять ИИ-модели прямо во время кодинга",
+   "topic": "agents",
+   "url": "https://devby.io/news/perplexity-vypustila-konkurenta-claude-code-i-codex-mozhno-menyat-ii-modeli-pryamo-vo-vremya-kodinga"
+  },
+  {
+   "added": "2026-12-18T14:57:59Z",
+   "also": [],
+   "id": "99f2b6af95f30316",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Anthropic добавила в десктопное приложение Claude функцию Quick Write: диктовка в любом приложении или на сайте при зажатой клавише.",
+    "Claude также редактирует продиктованный текст, сокращает выделенное и составляет ответы; функция доступна в бета-версии, в том числе на бесплатном тарифе.",
+    "Поддержка диктовки выросла с 23 до 60 языков, голосового общения — с 15 до 50; голосовой ввод не работает в терминалах."
+   ],
+   "published": "2026-12-18T08:13:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Claude научился писать под диктовку и переводить разговоры — в том числе на беларусском",
+   "topic": "anthropic",
+   "url": "https://devby.io/news/claude-nauchilsya-pisat-pod-diktovku-v-prilozheniyah-i-perevodit-razgovory-v-realnom-vremeni"
+  },
+  {
+   "added": "2026-12-18T14:57:59Z",
+   "also": [],
+   "id": "e73420fba4ba7636",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "llm-openai-via-codex 0.1a1 is a plugin for the LLM CLI that accesses OpenAI models through an existing Codex/ChatGPT session.",
+    "Usage is billed to the existing subscription, and the plugin was fixed for compatibility with the latest LLM releases."
+   ],
+   "published": "2026-12-18T07:10:13Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "llm-openai-via-codex 0.1a1",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+  },
+  {
+   "added": "2026-12-18T14:57:59Z",
+   "also": [],
+   "id": "2bce7c1a02278a90",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Hugging Face presents a single LoRA adapter for Qwen4 aimed at agentic coding across reasoning levels."
+   ],
+   "published": "2026-12-18T00:00:00Z",
+   "score": 3,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "topic": "models",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+  },
+  {
+   "added": "2026-12-18T14:57:59Z",
+   "also": [],
+   "id": "251786841d957022",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Пользователи публикуют ролики, где GPT-6.3 Astra якобы читает по губам, угадывает пароли и восстанавливает скрытый текст.",
+    "The Verge воспроизвёл только восстановление рукописного текста по движениям ручки, и то лишь при высоком уровне вычислительных усилий.",
+    "Чтение по губам и подбор PIN-кодов не подтвердились."
+   ],
+   "published": "2026-12-18T11:28:00Z",
+   "score": 2,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "В соцсетях GPT-6.3 Astra уже читает по губам и угадывает пароли. Что из этого правда?",
+   "topic": "models",
+   "url": "https://devby.io/news/v-sotssetyah-gpt-63-astra-uzhe-chitaet-po-gubam-i-ugadyvaet-paroli-chto-iz-etogo-pravda"
+  }
+ ],
+ "merged": [],
+ "new": 14,
+ "skipped_unjudged": 0
+}

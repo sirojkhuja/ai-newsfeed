@@ -1,0 +1,89 @@
+{
+ "cost_usd": 0.0031,
+ "dropped": [
+  {
+   "reason": "Datasette Lite web component release; no AI angle.",
+   "source": "Simon Willison",
+   "title": "The Web Component (Datasette Advent Day 20)",
+   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+  },
+  {
+   "reason": "Anti-Anthropic crawler blocklist; advocacy, no practitioner workflow.",
+   "source": "Hacker News",
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic"
+  },
+  {
+   "reason": "Boycott advocacy with no practitioner content.",
+   "source": "Hacker News",
+   "title": "Cancel Claude and Keep AI Research Open",
+   "url": "https://dumpclaude.com/"
+  },
+  {
+   "reason": "Only a JavaScript-disabled X page; no article content.",
+   "source": "Hacker News",
+   "title": "Why Anthropic is in panic now",
+   "url": "https://twitter.com/AryehDubois/status/2134304218479788331"
+  },
+  {
+   "reason": "License excluding Anthropic; policy-driven, not a practitioner tool.",
+   "source": "Hacker News",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc"
+  },
+  {
+   "reason": "Only a JavaScript-disabled X page; no article content.",
+   "source": "Hacker News",
+   "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+   "url": "https://twitter.com/Jwestrob/status/2133940936669581496"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2288,
+ "generated": "2026-12-20T23:26:43Z",
+ "hour": "2026-12-20T23:00Z",
+ "kept": [
+  {
+   "added": "2026-12-20T23:26:43Z",
+   "also": [],
+   "id": "d7a4698cd9d74888",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A survey of tech and security executives found nearly half give AI agents the same or broader permissions than the employees they assist.",
+    "More than half lack at least one basic control to audit or stop agents.",
+    "The proposed checklist covers identifying the acting agent, tracing the human authority behind it, explaining authorization, reconstructing actions, and revoking access."
+   ],
+   "published": "2026-12-20T19:30:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
+   "topic": "agents",
+   "url": "https://thenewstack.io/ory-ai-agent-permissions/"
+  },
+  {
+   "added": "2026-12-20T23:26:43Z",
+   "also": [],
+   "id": "7bbd39d1de256f50",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "The author compares Anthropic's API cost per task against other models at similar capability, using the Artificial Analysis Intelligence Index.",
+    "The post argues that at fixed capability the price gap is large enough to affect model choice for benchmarks and applications.",
+    "Pricing and model lineups change often, so the comparison is a snapshot."
+   ],
+   "published": "2026-12-19T22:47:07Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Don't pay Claude API rates",
+   "topic": "models",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+  }
+ ],
+ "merged": [],
+ "new": 8,
+ "skipped_unjudged": 0
+}

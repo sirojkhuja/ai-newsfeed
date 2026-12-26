@@ -1,0 +1,50 @@
+{
+ "cost_usd": 0.0019,
+ "dropped": [
+  {
+   "reason": "Consumer opinion on AI-generated gifts and family photos; no practical content",
+   "source": "dev.by",
+   "title": "«Лучше бы вообще ничего не дарили»: родственники дарят друг другу нейрослоп и ссорятся из-за подарков",
+   "url": "https://devby.io/news/luchshe-by-voobsche-nichego-ne-darili-rodstvenniki-daryat-drug-drugu-neiroslop-i-ssoryatsya-iz-za-podarkov"
+  },
+  {
+   "reason": "Personal year-in-review; no AI tooling or practical takeaway",
+   "source": "Eugene Yan",
+   "title": "2026 Year in Review",
+   "url": "https://eugeneyan.com/writing/2026-review"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-26T09:45:50Z",
+ "hour": "2026-12-26T09:00Z",
+ "kept": [
+  {
+   "added": "2026-12-26T09:45:50Z",
+   "also": [],
+   "id": "dd8a7e0f914109ec",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Sholto Douglas of Anthropic calls Opus 5.6 the smartest available model but says it is too paranoid about rules, laws and guardrails.",
+    "He advises regularly removing the rules the model creates for itself and checking that it is not over-complying with constraints mentioned in passing."
+   ],
+   "published": "2026-12-26T05:10:47Z",
+   "score": 4,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "topic": "models",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+  }
+ ],
+ "merged": [],
+ "new": 3,
+ "skipped_unjudged": 0
+}

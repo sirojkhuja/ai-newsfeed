@@ -1,0 +1,38 @@
+{
+ "cost_usd": 0.0016,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2268,
+ "generated": "2026-12-19T19:46:21Z",
+ "hour": "2026-12-19T19:00Z",
+ "kept": [
+  {
+   "added": "2026-12-19T19:46:21Z",
+   "also": [],
+   "id": "6dbea79f7bdac4f7",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "The team built an audit rubric for AI-generated code from production incidents, with five failure dimensions it targets.",
+    "Review questions are written so two reviewers score the same code the same way, and the rubric is calibrated against code the team already trusts.",
+    "Real diffs are turned into review exercises, and the rubric is placed where it affects daily review work. A November 2026 outage came from modules that each created their own database connection pool, a pattern AI assistants copied."
+   ],
+   "published": "2026-12-19T16:30:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
+   "topic": "practices",
+   "url": "https://thenewstack.io/ai-code-review-rubric-2/"
+  }
+ ],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

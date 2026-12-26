@@ -1,0 +1,87 @@
+{
+ "cost_usd": 0.0031,
+ "dropped": [
+  {
+   "reason": "Linguistic study of emoticons; no practical AI or developer takeaway",
+   "source": "dev.by",
+   "title": ":) или :-)? Учёные выяснили, как воспринимают смайлики носители английского и других языков",
+   "url": "https://devby.io/news/ili-uchyonye-vyyasnili-kak-vosprinimaut-smailiki-nositeli-angliiskogo-i-drugih-yazykov"
+  },
+  {
+   "reason": "Social commentary on using AI for personal relationships; not practitioner news",
+   "source": "dev.by",
+   "title": "Люди всё чаще перекладывают на ИИ решение проблем в личной жизни. Иногда это разрушает отношения",
+   "url": "https://devby.io/news/ludi-vsyo-chasche-perekladyvaut-na-ii-reshenie-problem-v-lichnoi-zhizni-inogda-eto-razrushaet-otnosheniya"
+  },
+  {
+   "reason": "Holiday advent calendar with partner links; no AI or developer content",
+   "source": "dev.by",
+   "title": "Адвент-календарь Adviser 2026 — день 1. Побудьте этот вечер вместе, даже если вас разделяют границы",
+   "url": "https://devby.io/news/advent-kalendar-2026-adviser-2026-12-13"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 3102,
+ "generated": "2026-12-13T17:28:45Z",
+ "hour": "2026-12-13T17:00Z",
+ "kept": [
+  {
+   "added": "2026-12-13T17:28:45Z",
+   "also": [],
+   "id": "a845b1f04ef85592",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Kane CLI (TestMu AI) runs browser tests written in plain English: it opens a real Chrome, performs the steps, and reports whether they worked.",
+    "Install with npm (needs Node.js 18+ and Chrome installed separately) or with Homebrew on macOS/Linux, which also installs Chrome. Then run `kane-cli login`."
+   ],
+   "published": "2026-12-13T15:30:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "I’m running browser tests from my terminal in natural language",
+   "topic": "tools",
+   "url": "https://thenewstack.io/natural-language-browser-testing/"
+  },
+  {
+   "added": "2026-12-13T17:28:45Z",
+   "also": [],
+   "id": "9d7fe46554c1085c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A tutorial on zero-shot forecasting with Chronos-2 inside InfluxDB 3, using a scheduled Processing Engine plugin to ingest hourly ERCOT demand from the EIA API.",
+    "Chronos-2 returns probabilistic forecasts from recent history with no per-series training, so one model can serve many series."
+   ],
+   "published": "2026-12-13T14:30:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Build a zero-shot time series forecast with Chronos-2 and InfluxDB 3",
+   "topic": "practices",
+   "url": "https://thenewstack.io/zero-shot-forecast-chronos-influxdb/"
+  },
+  {
+   "added": "2026-12-13T17:28:45Z",
+   "also": [],
+   "id": "edc8c6642e9cd5ec",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Armin Ronacher argues agents are now building programming languages, and that Rust suits agentic work because the type system and borrow checker catch more errors before the program runs.",
+    "He cites Anthropic moving its API server from Python to Rust, and notes Rust's slow compiles and large disk use are becoming a problem for high-concurrency agent workloads."
+   ],
+   "published": "2026-12-13T00:00:00Z",
+   "score": 3,
+   "source": "ronacher",
+   "source_name": "Armin Ronacher",
+   "title": "A Language For Nobody",
+   "topic": "practices",
+   "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/"
+  }
+ ],
+ "merged": [],
+ "new": 6,
+ "skipped_unjudged": 0
+}

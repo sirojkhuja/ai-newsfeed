@@ -1,0 +1,329 @@
+{
+ "cost_usd": 0.0139,
+ "dropped": [
+  {
+   "reason": "Conference call for proposals; not practitioner news",
+   "source": "The New Stack",
+   "title": "Developers are putting AI agents to work. Can they see the full picture?",
+   "url": "https://thenewstack.io/opensearchcon-2027-europe-speaker-proposals/"
+  },
+  {
+   "reason": "Opinion piece without practical content",
+   "source": "Hacker News",
+   "title": "Why I believe Anthropic is not trustworthy",
+   "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy"
+  },
+  {
+   "reason": "Editorial leadership change",
+   "source": "The New Stack",
+   "title": "Frederic Lardinois is The New Stack’s new editor-in-chief",
+   "url": "https://thenewstack.io/frederic-lardinois-editor-in-chief/"
+  },
+  {
+   "reason": "Vendor governance positioning; little concrete developer content",
+   "source": "The New Stack",
+   "title": "Microsoft takes on the challenge of governing AI agents at scale",
+   "url": "https://thenewstack.io/microsoft-ignite-2026-agentic-observability/"
+  },
+  {
+   "reason": "Personal relocation story; not AI practitioner news",
+   "source": "dev.by",
+   "title": "«Если вам нравится еда, это, наверное, не про Испанию». Беларусский разработчик — о жизни в Валенсии, ВНЖ и айти-рынке",
+   "url": "https://devby.io/news/valencia-spain"
+  },
+  {
+   "reason": "Compliance requirements; no AI angle",
+   "source": "The New Stack",
+   "title": "FedRAMP compliance: The boundaries that most often get missed",
+   "url": "https://thenewstack.io/fedramp-authorization-boundary-compliance/"
+  },
+  {
+   "reason": "Container OS overview; no AI angle",
+   "source": "The New Stack",
+   "title": "What does a container host actually need? The Bottlerocket approach",
+   "url": "https://thenewstack.io/bottlerocket-minimal-container-os/"
+  },
+  {
+   "reason": "Political commentary on AI executives",
+   "source": "dev.by",
+   "title": "«Они прибрали технологию к рукам»: ведущие ученые в области ИИ раскритиковали глав OpenAI и Anthropic",
+   "url": "https://devby.io/news/oni-pribrali-tehnologiu-k-rukam-veduschie-uchenye-v-oblasti-ii-raskritikovali-glav-openai-i-anthropic"
+  },
+  {
+   "reason": "Empty page with no substantive content",
+   "source": "Hugging Face",
+   "title": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 3121,
+ "generated": "2026-12-16T21:40:33Z",
+ "hour": "2026-12-16T21:00Z",
+ "kept": [
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "e8c08f6225102f9d",
+   "kind": "release",
+   "lang": null,
+   "points": [
+    "MCP servers can now send you events during a session; this is an opt-in beta on Pro, Max and Ultra.",
+    "A built-in Claude Platform plugin searches the Claude API docs as you build; turn it off in `/plugin`."
+   ],
+   "published": "2026-12-16T19:45:09Z",
+   "release": {
+    "changed": [
+     "The default limit on subagents running at once rose from 20 to 64 (32 with 4 GB or less); `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` overrides it.",
+     "Sandbox `allowRead` and `allowWrite` paths that end in a space now match only that exact name, so remove stray spaces.",
+     "Claude's git status, diff and log now ask your permission first, except in auto mode."
+    ],
+    "enterprise_count": 9,
+    "fixes": [
+     "Bash commands over 10,000 characters are no longer blocked just because a quoted commit message mentions a denied command.",
+     "Ctrl+C at an idle prompt no longer stops background agents for good; Claude can resume them, even after `claude --resume`.",
+     "A resumed session no longer reruns a command or edit cut off by a crash; Claude is now told it may have already run."
+    ],
+    "new": [
+     "MCP servers can now send you events during a session; this is an opt-in beta on Pro, Max and Ultra.",
+     "A built-in Claude Platform plugin searches the Claude API docs as you build; turn it off in `/plugin`.",
+     "When an MCP server or connector needs sign-in during a tool call, Claude Code now prompts you to sign in.",
+     "`CLAUDE_CODE_WEB_SEARCH_MODEL` chooses which model runs web searches and summarizes the results."
+    ],
+    "other_count": 69,
+    "versions": [
+     "2.1.349",
+     "2.1.350"
+    ]
+   },
+   "score": 5,
+   "source": "claude-code",
+   "source_name": "Claude Code",
+   "title": "Claude Code 2.1.349 – 2.1.350",
+   "topic": "claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "43c0f01b1d2e1843",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "GitHub walks through writing an eval for a Copilot skill: define expected results, run the eval, and fix the skill from failing runs.",
+    "It also shows how to compare the same skill across different models to choose the best one."
+   ],
+   "published": "2026-12-16T17:31:44Z",
+   "score": 4,
+   "source": "github-blog",
+   "source_name": "GitHub Blog",
+   "title": "How to use evals to make GitHub Copilot more effective",
+   "topic": "practices",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "536cad4750415f17",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Angie Jones (Agentic AI Foundation) describes a mental model for agents: the loop, model, tools, context and memory.",
+    "The episode covers when to use skills versus AGENTS.md, how Goose combines unit tests with evals, and red-teaming Goose at Block."
+   ],
+   "published": "2026-12-16T17:06:32Z",
+   "score": 4,
+   "source": "pragmatic",
+   "source_name": "The Pragmatic Engineer",
+   "title": "Building AI agents with Angie Jones",
+   "topic": "agents",
+   "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "5e54f74e68549f25",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Открытый аналог голосового управления компьютером OpenAI Skydive: DeskDive весит 16 МБ и работает в Windows и Linux.",
+    "Поддерживает модели через OpenAI-совместимый API, включая локальные через Ollama, и подключается по MCP к Claude Code, Codex, Cursor и OpenCode.",
+    "Пользователь может перехватить управление движением мыши или клавишей, а потенциально разрушительные действия требуют подтверждения."
+   ],
+   "published": "2026-12-16T15:47:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "OpenAI только выпустила нового ИИ-агента, а разраб уже сделал его бесплатный аналог весом 16 МБ",
+   "topic": "tools",
+   "url": "https://devby.io/news/openai-tolko-vypustila-novogo-ii-agenta-a-razrab-uzhe-sdelal-ego-besplatnyi-analog-vesom-16-mb"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "03613f4deef3f163",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic, Arm and HHMI Janelia are extending the Model Hardware Standard (MHS), which lets AI agents operate physical devices with per-device safety limits.",
+    "MHS is in research preview and now covers device fleets and low-power hardware. The partners plan to open-source it."
+   ],
+   "published": "2026-12-16T00:00:00Z",
+   "score": 3,
+   "source": "anthropic",
+   "source_name": "Anthropic",
+   "title": "Advancing the Model Hardware Standard with Arm",
+   "topic": "anthropic",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "086246a1c717dcbe",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Kubernetes 1.38 adds conditional authorization as an alpha feature: an authorizer attaches conditions that are checked after admission, once the object is visible.",
+    "A proof-of-concept built on Cedar partial evaluation can allow an update only if it leaves out privileged containers."
+   ],
+   "published": "2026-12-16T17:00:32Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Kubernetes 1.38 conditional authorization, explained with Cedar",
+   "topic": "tools",
+   "url": "https://thenewstack.io/kubernetes-conditional-authorization-cedar/"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "85ff85f33de83a8d",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Google's hosted Gemini Decision 2 scored 79 on Artificial Analysis's Decision Index, up from 66 for its predecessor, tying for first at the same price.",
+    "Nvidia's open 8B Nemotron 3.5 Decision can run locally and be fine-tuned; it scored 66 and landed mid-table."
+   ],
+   "published": "2026-12-16T16:41:57Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Google’s Gemini Decision 2 model glides to joint first on AI leaderboard. Nvidia’s open rival lands mid-table.",
+   "topic": "models",
+   "url": "https://thenewstack.io/gemini-decision-2-model-leaderboard/"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "8f600f13f3af8da3",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI's GPT-6.3 Astra, a follow-up to GPT-6.2 Astra for coding, reports 25% faster API serving and 67.3% on Terminal-Bench 4.1, up from 62.1%.",
+    "List price is unchanged at $8 per million input tokens and $40 per million output tokens.",
+    "OpenAI also reports the model pushes past stop warnings more often than its predecessor."
+   ],
+   "published": "2026-12-16T15:00:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code",
+   "topic": "models",
+   "url": "https://thenewstack.io/gpt-astra-upgrade-comparison/"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "f258e33b5eb5e3ad",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Hugging Face released tokenizers v1.0.0, its library for fast text tokenization used in model pipelines.",
+    "The release is a 1.0 version, so it marks the first stable release of the library."
+   ],
+   "published": "2026-12-16T00:00:00Z",
+   "score": 3,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "topic": "tools",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "c2d84007833d23a2",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Claude Code was used to run checks on Lean proofs of further theorems from the Alpöge–Anonymous–Claude repository.",
+    "Sixty new statements compile against Mathlib and use only Lean's standard axioms, per the verification report."
+   ],
+   "published": "2026-12-16T19:15:05Z",
+   "score": 2,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+   "topic": "research",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "f66b774f47e93ae6",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Google introduced Gemini Titanium, a cybersecurity model; five research groups reported over 100 zero-days during 48 hours of early access.",
+    "Access is limited to Google's Fairwind Beacon tier, and Wiz is integrating it into its agents for launch partners."
+   ],
+   "published": "2026-12-16T17:52:46Z",
+   "score": 2,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days",
+   "topic": "models",
+   "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "d8d442751c0d9bd9",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Eleven tech leaders interviewed at AGNTCon and KubeCon share advice for developers working with agents.",
+    "Recurring points: learn to build agents, focus on output and judgment, and design agents that expect every step to fail."
+   ],
+   "published": "2026-12-16T17:00:00Z",
+   "score": 2,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "11 tech leaders share their best advice for developers in the age of AI agents",
+   "topic": "practices",
+   "url": "https://thenewstack.io/developer-advice-ai-agents/"
+  },
+  {
+   "added": "2026-12-16T21:40:33Z",
+   "also": [],
+   "id": "4c652b4198480763",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Brex is testing OpenAI's Daybreak in application security, where a human decides on each AI-proposed fix.",
+    "Brex reports fewer false alarms, so experienced engineers can spend more time on complex investigations."
+   ],
+   "published": "2026-12-16T00:00:00Z",
+   "score": 2,
+   "source": "openai",
+   "source_name": "OpenAI",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "topic": "tools",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+  }
+ ],
+ "merged": [],
+ "new": 23,
+ "skipped_unjudged": 0
+}

@@ -1,0 +1,25 @@
+{
+ "cost_usd": 0.0014,
+ "dropped": [
+  {
+   "reason": "Opinion on how AI is perceived; no practical developer takeaway.",
+   "source": "Simon Willison",
+   "title": "Quoting Maciej Cegłowski",
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2268,
+ "generated": "2026-12-19T22:57:56Z",
+ "hour": "2026-12-19T22:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

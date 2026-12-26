@@ -1,0 +1,86 @@
+{
+ "cost_usd": 0.0029,
+ "dropped": [
+  {
+   "reason": "Opinion on the literary industry and AI-written writing; no practical content",
+   "source": "Simon Willison",
+   "title": "Quoting Gilad Edelman",
+   "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+  },
+  {
+   "reason": "Playful geography demo built with a model; no practical developer takeaway",
+   "source": "Simon Willison",
+   "title": "UK mountains in the Grand Canyon",
+   "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
+  },
+  {
+   "reason": "Datasette collaborative markdown plugin; not about AI",
+   "source": "Simon Willison",
+   "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
+  },
+  {
+   "reason": "Regex enrichment plugin release; AI angle is only a minor mention",
+   "source": "Simon Willison",
+   "title": "datasette-enrichments-re2 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/"
+  },
+  {
+   "reason": "re2 WebAssembly packaging release; not about AI",
+   "source": "Simon Willison",
+   "title": "re2-pyodide v1.1.20261208",
+   "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 3105,
+ "generated": "2026-12-18T01:27:04Z",
+ "hour": "2026-12-18T01:00Z",
+ "kept": [
+  {
+   "added": "2026-12-18T01:27:04Z",
+   "also": [],
+   "id": "91706a6749a50cd6",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "GitHub Copilot Fusion now picks the model, or combination of models, for each task at the effort level you choose.",
+    "Software factories built with the Copilot SDK (public preview) let agents run team checks and reviews around the clock, with computer use in cloud sessions for running and testing apps.",
+    "GPT-6.3 Astra is generally available in Copilot, and Adaptive and Max review effort for code review is now generally available."
+   ],
+   "published": "2026-12-17T23:34:10Z",
+   "score": 4,
+   "source": "github-blog",
+   "source_name": "GitHub Blog",
+   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "topic": "tools",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+  },
+  {
+   "added": "2026-12-18T01:27:04Z",
+   "also": [],
+   "id": "59f1bf3e6f68d026",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A Hugging Face post by NVIDIA on fine-tuning Nemotron 3.5 to decide model handoffs in agent workflows."
+   ],
+   "published": "2026-12-17T22:51:03Z",
+   "score": 3,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "topic": "models",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+  }
+ ],
+ "merged": [],
+ "new": 7,
+ "skipped_unjudged": 0
+}

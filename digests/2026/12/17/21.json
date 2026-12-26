@@ -1,0 +1,191 @@
+{
+ "cost_usd": 0.0109,
+ "dropped": [
+  {
+   "reason": "Data compliance policy opinion; not practitioner AI tooling",
+   "source": "The New Stack",
+   "title": "How enterprises can close the data compliance gap in the age of AI",
+   "url": "https://thenewstack.io/data-masking-compliance-exceptions/"
+  },
+  {
+   "reason": "Vendor interview about SIEM log storage; no practitioner tooling",
+   "source": "The New Stack",
+   "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
+   "url": "https://thenewstack.io/hydrolix-searchable-security-data/"
+  },
+  {
+   "reason": "Newsletter on outages and lobbying; not AI practitioner news",
+   "source": "The Pragmatic Engineer",
+   "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+   "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go"
+  },
+  {
+   "reason": "Election report and political misuse policy; excluded topic",
+   "source": "OpenAI",
+   "title": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 3105,
+ "generated": "2026-12-17T21:09:16Z",
+ "hour": "2026-12-17T21:00Z",
+ "kept": [
+  {
+   "added": "2026-12-17T21:09:16Z",
+   "also": [],
+   "id": "320a6dba163a802f",
+   "kind": "release",
+   "lang": null,
+   "points": [
+    "`/code-review --stack` reviews a branch plus the branches it's stacked on in one run, grouped by branch.",
+    "`/fast` now works on Opus 5.5 and the newest Fable, falling back to normal speed if refused."
+   ],
+   "published": "2026-12-17T18:35:15Z",
+   "release": {
+    "changed": [
+     "Proxy rules need to match `/v1/messages` paths now for Pro and Max; from January 5, 2027, all paid plans need it.",
+     "PostToolUse hooks now see an empty success for long commands moved to the background; hooks that expect output may need a change.",
+     "`/code-review` in `claude -p` and VS Code hides minor findings on Opus 5.5 and Fable; `--include-nits` shows them."
+    ],
+    "enterprise_count": 23,
+    "fixes": [
+     "`claude -p` could return only the last part of Claude's answer, or nothing; this is fixed.",
+     "Removing a worktree used to delete files in a folder mounted inside it on Linux and WSL.",
+     "Pressing Esc after a command or edit started could make Claude redo the work; fixed."
+    ],
+    "new": [
+     "`/code-review --stack` reviews a branch plus the branches it's stacked on in one run, grouped by branch.",
+     "`/fast` now works on Opus 5.5 and the newest Fable, falling back to normal speed if refused.",
+     "Settings can now deny or ask on one parameter of an MCP tool, like `mcp__github__create_pull_request(repo:acme*)`.",
+     "`/diff` has tabs for every repo in your session, including ones added with `/add-dir`."
+    ],
+    "other_count": 83,
+    "versions": [
+     "2.1.352"
+    ]
+   },
+   "score": 5,
+   "source": "claude-code",
+   "source_name": "Claude Code",
+   "title": "Claude Code 2.1.352",
+   "topic": "claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
+  },
+  {
+   "added": "2026-12-17T21:09:16Z",
+   "also": [],
+   "id": "20e02f70e79a0e7a",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenCode 2.6.0 replaces its Electron desktop shell with a native Rust app that embeds Ghostty's terminal engine. The browser engine loads only when the integrated browser is enabled.",
+    "Its auto-compaction threshold for Claude sessions drops from 850,000 to 367,200 tokens, following Anthropic's cut of Claude Code's working context to 400,000."
+   ],
+   "published": "2026-12-17T21:07:15Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster",
+   "topic": "tools",
+   "url": "https://thenewstack.io/opencode-rust-desktop-rewrite/"
+  },
+  {
+   "added": "2026-12-17T21:09:16Z",
+   "also": [],
+   "id": "038f18022bbb6529",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Letta's experimental harness gives four workers separate context windows, Git branches and a shared memory repository.",
+    "A swarm mixing Claude Opus 5.5 and Gemini 4 Carbon sped vLLM decoding by 11.5% in six hours, versus 7.7% all-Claude and 3.7% for one Opus agent."
+   ],
+   "published": "2026-12-17T19:27:54Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Claude and Gemini worked better together — Letta’s agent swarm shows why",
+   "topic": "research",
+   "url": "https://thenewstack.io/letta-multi-model-swarm/"
+  },
+  {
+   "added": "2026-12-17T21:09:16Z",
+   "also": [],
+   "id": "4f346fcb2e1911dd",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Meta's Muse Realtime Voice is now available through the Meta Model API, LiveKit and Pipecat.",
+    "The model hands complex work to a Muse model or a developer's own agent in the background, and keeps talking while it runs. It scores 87 on Artificial Analysis' Speech-to-Speech Index."
+   ],
+   "published": "2026-12-17T18:00:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Meta makes the voice model that powers Muse available to developers",
+   "topic": "models",
+   "url": "https://thenewstack.io/meta-muse-realtime-voice/"
+  },
+  {
+   "added": "2026-12-17T21:09:16Z",
+   "also": [],
+   "id": "826ff95d406e8277",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Ai2 published a Hugging Face post on adding segmentation and text-free pointing to vLLM for Molmo 3."
+   ],
+   "published": "2026-12-17T19:24:18Z",
+   "score": 2,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "topic": "models",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+  },
+  {
+   "added": "2026-12-17T21:09:16Z",
+   "also": [],
+   "id": "f4110be563fa6a85",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "IBM Granite published Granite Switch 4.1.2, a method for augmenting frontier models."
+   ],
+   "published": "2026-12-17T17:52:43Z",
+   "score": 2,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "topic": "models",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+  },
+  {
+   "added": "2026-12-17T21:09:16Z",
+   "also": [],
+   "id": "c1bf91a2e2fa0d72",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Elastic's nightshift AI SRE agent triages alerts and uses a knowledge graph of the user's systems to investigate problems.",
+    "The agent runs on the reinforcement learning engine of Deductive AI, which Elastic acquired in 2026."
+   ],
+   "published": "2026-12-17T16:30:00Z",
+   "score": 2,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Why Elastic gives its AI a self-learning map before it investigates an alert",
+   "topic": "tools",
+   "url": "https://thenewstack.io/elastic-ai-sre-alerts/"
+  }
+ ],
+ "merged": [],
+ "new": 11,
+ "skipped_unjudged": 0
+}

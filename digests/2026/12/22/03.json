@@ -1,0 +1,84 @@
+{
+ "cost_usd": 0.004,
+ "dropped": [
+  {
+   "reason": "Company policy on restricting internal model use; not a usable tool change",
+   "source": "Anthropic",
+   "title": "Piloting a speed limit on AI self-improvement",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+  },
+  {
+   "reason": "Opinion on whether to learn coding; little practical content",
+   "source": "Sebastian Raschka",
+   "title": "Is It Still Worth Learning to Code in the Age of AI?",
+   "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2273,
+ "generated": "2026-12-22T03:51:38Z",
+ "hour": "2026-12-22T03:00Z",
+ "kept": [
+  {
+   "added": "2026-12-22T03:51:38Z",
+   "also": [],
+   "id": "2a8327019bf9a378",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Loading Qwen4 on a DGX Spark used about 12 GB more RAM than the author expected from the earlier Qwen3.6 model of the same 35B-A3B size, before any prompt was entered.",
+    "The episode also covers looped transformers and an estimate of the gap between open-weight and proprietary LLMs."
+   ],
+   "published": "2026-12-21T22:53:28Z",
+   "score": 3,
+   "source": "raschka",
+   "source_name": "Sebastian Raschka",
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "topic": "models",
+   "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3"
+  },
+  {
+   "added": "2026-12-22T03:51:38Z",
+   "also": [],
+   "id": "1c9692f315920718",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Hebbia reports that GPT-6.3 Astra completes certain financial analyses in about five steps, down from nine for earlier OpenAI models.",
+    "It applies a definition from one document, such as a loan's leverage definition, to figures in another, and its answers cite the source passages."
+   ],
+   "published": "2026-12-21T00:00:00Z",
+   "score": 3,
+   "source": "openai",
+   "source_name": "OpenAI",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "topic": "models",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+  }
+ ],
+ "merged": [
+  {
+   "into": "8d9465a7de6266fc",
+   "source": "Latent Space",
+   "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy"
+  },
+  {
+   "into": "8d9465a7de6266fc",
+   "source": "Simon Willison",
+   "title": "Quoting Artificial Analysis"
+  },
+  {
+   "into": "8d9465a7de6266fc",
+   "source": "Simon Willison",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
+  }
+ ],
+ "new": 7,
+ "skipped_unjudged": 0
+}

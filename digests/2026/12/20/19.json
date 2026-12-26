@@ -1,0 +1,55 @@
+{
+ "cost_usd": 0.0018,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2268,
+ "generated": "2026-12-20T19:16:08Z",
+ "hour": "2026-12-20T19:00Z",
+ "kept": [
+  {
+   "added": "2026-12-20T19:16:08Z",
+   "also": [],
+   "id": "297e76e557ec1b84",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Bun 1.5 makes ahead-of-time compilation of JavaScript and TypeScript to native machine code a stable feature.",
+    "According to the article, the same compiler cut Claude Code's memory use by about 40% without rewriting Claude Code."
+   ],
+   "published": "2026-12-20T14:58:30Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
+   "topic": "tools",
+   "url": "https://thenewstack.io/bun-javascript-aot-compiler/"
+  },
+  {
+   "added": "2026-12-20T19:16:08Z",
+   "also": [],
+   "id": "2353f164962cf12c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "1Password is extending its enterprise password manager to cover AI agents, not only humans and tools.",
+    "The proposed model is just-in-time, task-scoped access for agents, replacing standing access that stays open after a task finishes."
+   ],
+   "published": "2026-12-20T18:00:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Your AI agent finished the job. Why does it still have access?",
+   "topic": "agents",
+   "url": "https://thenewstack.io/1password-agents-standing-access/"
+  }
+ ],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 0
+}

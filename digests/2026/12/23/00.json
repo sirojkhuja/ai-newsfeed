@@ -1,0 +1,87 @@
+{
+ "cost_usd": 0.003,
+ "dropped": [
+  {
+   "reason": "Datasette SQLite export plugin release; no AI angle.",
+   "source": "Simon Willison",
+   "title": "datasette-export-database 0.3a3",
+   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+  },
+  {
+   "reason": "Starlette gzip compatibility library; no AI angle.",
+   "source": "Simon Willison",
+   "title": "asgi-gzip 0.4",
+   "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/"
+  },
+  {
+   "reason": "Cryptography working notes; no AI or developer tooling angle.",
+   "source": "Hacker News",
+   "title": "Anthropic's Crypto-Notes",
+   "url": "https://github.com/anthropics/crypto-notes"
+  },
+  {
+   "reason": "Opinion on Anthropic trust and IPO; no practical content.",
+   "source": "Hacker News",
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "url": "https://news.ycombinator.com/item?id=51010557"
+  },
+  {
+   "reason": "Deleted social post about an executive joining a company; not practitioner news.",
+   "source": "Hacker News",
+   "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
+   "url": "https://twitter.com/alexmichael/status/2135050860703129608"
+  },
+  {
+   "reason": "Internal safety governance process; no developer-usable takeaway.",
+   "source": "OpenAI",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2296,
+ "generated": "2026-12-23T00:24:24Z",
+ "hour": "2026-12-23T00:00Z",
+ "kept": [
+  {
+   "added": "2026-12-23T00:24:24Z",
+   "also": [],
+   "id": "8301f0fa3472cc29",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "llm-anthropic 0.32 is released. It is a plugin that gives the LLM command-line tool and Python library access to Anthropic's Claude models."
+   ],
+   "published": "2026-12-22T23:53:09Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "llm-anthropic 0.32",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
+  },
+  {
+   "added": "2026-12-23T00:24:24Z",
+   "also": [],
+   "id": "7ffa6156e45100d8",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Simon Willison's research note covers the risks of fetching user-supplied URLs from a web application: SSRF, oversized responses, tarpit URLs and DNS rebinding.",
+    "It evaluates safehttpx, a Python library recently reworked on top of httpx2 by Gradio, as a ready-made defense.",
+    "The evaluation was produced with Codex and GPT-6.3 Astra."
+   ],
+   "published": "2026-12-21T04:55:00Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "Fetching and streaming user-provided URLs with safehttpx",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/"
+  }
+ ],
+ "merged": [],
+ "new": 8,
+ "skipped_unjudged": 0
+}

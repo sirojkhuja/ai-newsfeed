@@ -1,0 +1,332 @@
+{
+ "cost_usd": 0.0123,
+ "dropped": [
+  {
+   "reason": "Government-coordinated security disclosure statement; no developer-actionable detail.",
+   "source": "Anthropic",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  {
+   "reason": "Joint policy statement supporting government PQC guidance.",
+   "source": "Anthropic",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+  },
+  {
+   "reason": "IPO closing; financial news.",
+   "source": "Anthropic",
+   "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+   "url": "https://www.anthropic.com/news/ipo-close"
+  },
+  {
+   "reason": "IPO pricing; financial news.",
+   "source": "Anthropic",
+   "title": "Anthropic prices initial public offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+  },
+  {
+   "reason": "IPO roadshow; financial news.",
+   "source": "Anthropic",
+   "title": "Anthropic launches roadshow for proposed initial public offering",
+   "url": "https://www.anthropic.com/news/roadshow-launch"
+  },
+  {
+   "reason": "Science grant program expansion; no developer-facing change.",
+   "source": "Anthropic",
+   "title": "AI for Science expands to foundations and research institutions",
+   "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
+  },
+  {
+   "reason": "Government procurement discount agreement; policy and sales news.",
+   "source": "Anthropic",
+   "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+   "url": "https://www.anthropic.com/news/expanding-partnership-gsa"
+  },
+  {
+   "reason": "IPO registration filing; financial news.",
+   "source": "Anthropic",
+   "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+   "url": "https://www.anthropic.com/news/s1-sec"
+  },
+  {
+   "reason": "Research collaboration call for life sciences; no developer takeaway.",
+   "source": "Anthropic",
+   "title": "Open call for guest investigators in the life sciences",
+   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences"
+  },
+  {
+   "reason": "Board appointment; executive move.",
+   "source": "Anthropic",
+   "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust"
+  },
+  {
+   "reason": "Corporate equity and philanthropy structure; not practitioner news.",
+   "source": "Anthropic",
+   "title": "Investing in the public benefit",
+   "url": "https://www.anthropic.com/news/public-benefit-fund"
+  },
+  {
+   "reason": "Third-party safety evaluator access; governance news, no practical takeaway.",
+   "source": "Anthropic",
+   "title": "An update on independent evaluators",
+   "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
+  },
+  {
+   "reason": "Election safeguards; political topic.",
+   "source": "Anthropic",
+   "title": "Preparing for the 2026 US midterms",
+   "url": "https://www.anthropic.com/news/2026-us-midterms"
+  },
+  {
+   "reason": "Opinion on AI SRE reliability; little practical content in excerpt.",
+   "source": "The New Stack",
+   "title": "Agentic AI resilience requires more than automating SRE firefighting",
+   "url": "https://thenewstack.io/agentic-ai-sre-resilience/"
+  },
+  {
+   "reason": "Opinion on personal AI agents; no practical content.",
+   "source": "dev.by",
+   "title": "Оставьте меня в покое: топ Google жалуется, что ИИ-агенты превратили его личную жизнь во вторую работу",
+   "url": "https://devby.io/news/ostavte-menya-v-pokoe-top-google-zhaluetsya-chto-ii-agenty-prevratili-ego-lichnuu-zhizn-vo-vtoruu-rabotu"
+  },
+  {
+   "reason": "Off-topic cultural story about occult practices in tech.",
+   "source": "dev.by",
+   "title": "Ведьмы, таро и расклады для IPO: боссы Кремниевой долины массово ударились в оккультизм",
+   "url": "https://devby.io/news/vedmy-taro-i-rasklady-dlya-ipo-bossy-kremnievoi-doliny-massovo-udarilis-v-okkultizm"
+  },
+  {
+   "reason": "Opinion essay on AI and job displacement; no practical content.",
+   "source": "dev.by",
+   "title": "«Вы все здесь окажетесь»: известный хакер предсказал появление «вечного низшего класса» из-за ИИ",
+   "url": "https://devby.io/news/vy-vse-zdes-okazhetes-izvestnyi-haker-predskazal-poyavlenie-vechnogo-nizshego-klassa-iz-za-ii"
+  },
+  {
+   "reason": "Graduate hiring and youth employment news; not practitioner content",
+   "source": "dev.by",
+   "title": "ИИ оставляет выпускников без работы: наём джунов рухнул почти на треть, а в Индии молодёжь загоняют в кабальные контракты на 5 лет",
+   "url": "https://devby.io/news/ii-ostavlyaet-vypusknikov-bez-pervoi-raboty-nayom-dzhunov-ruhnul-pochti-na-tret-a-v-indii-molodyozh-zagonyaut-v-kabalnye-kontrakty-na-5-let-s-ugrozami"
+  },
+  {
+   "reason": "Year-end retrospective; no new tool, model or practice",
+   "source": "The Pragmatic Engineer",
+   "title": "The Pragmatic Engineer in 2026",
+   "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026"
+  },
+  {
+   "reason": "Energy trader hiring by tech companies; hiring news",
+   "source": "dev.by",
+   "title": "Полмиллиона долларов в год: бигтехи всколыхнули наём ещё в одной сторонней сфере. Вот кого ищут",
+   "url": "https://devby.io/news/polmilliona-dollarov-v-god-bigtehi-vskolyhnuli-nayom-eschyo-v-odnoi-storonnei-sfere-vot-kogo-ischut"
+  },
+  {
+   "reason": "Belarus university education pilot; policy news, no practitioner content",
+   "source": "dev.by",
+   "title": "БГУИР пробует внедрять ИИ в обучение инженеров",
+   "url": "https://devby.io/news/bguir-zapustil-pilot-po-integratsii-ii-v-podgotovku-inzhenerov"
+  },
+  {
+   "reason": "Personal career story about a teenager; no practical takeaway",
+   "source": "dev.by",
+   "title": "«Никогда не любил кодить, но уже работаю инженером»: 17-летний школьник рассказал, как вошёл в сферу благодаря ИИ",
+   "url": "https://devby.io/news/17-letnii-shkolnik-rasskazal-kak-voshyol-v-sferu-blagodarya-ii"
+  },
+  {
+   "reason": "Skilled trades labor shortage; workforce news",
+   "source": "dev.by",
+   "title": "Электрики и сантехники нарасхват. В 2027 году дефицит рабочих станет ещё острее из-за ИИ-бума",
+   "url": "https://devby.io/news/elektriki-i-santehniki-narashvat-v-2027-godu-defitsit-rabochih-stanet-eschyo-ostree-iz-za-ii-buma"
+  },
+  {
+   "reason": "Reader poll about the year; personal reflection, no practical content",
+   "source": "dev.by",
+   "title": "Тревожный 2026. Что хорошего и плохого с нами случилось — почти рейтинг",
+   "url": "https://devby.io/news/kak-god-proshyol"
+  },
+  {
+   "reason": "User complaint about Claude refusals; opinion with no concrete practice",
+   "source": "Hacker News",
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "url": "https://news.ycombinator.com/item?id=51019938"
+  },
+  {
+   "reason": "Acquisition of OpenHands by micro1 for $100M; deal news",
+   "source": "Latent Space",
+   "title": "[AINews] The $100M market for your company's data",
+   "url": "https://latent.space/p/ainews-openhands-micro1/"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2296,
+ "generated": "2026-12-23T15:43:36Z",
+ "hour": "2026-12-23T15:00Z",
+ "kept": [
+  {
+   "added": "2026-12-23T15:43:36Z",
+   "also": [],
+   "id": "7fbfbf3377c5814e",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Anthropic's guide says Opus 5.6 re-checks its work and runs tests more often, which slows tasks and raises token use.",
+    "Suggested fixes: give larger tasks with clear success criteria, and in CLAUDE.md ask for one check of changes, the full test suite at the end, and no re-runs of passing tests unless asked. Running long commands in parallel cut task time by about 8% in Anthropic's tests.",
+    "Start with the default Medium reasoning level, and use Low for tasks that are easy to verify."
+   ],
+   "published": "2026-12-23T08:56:00Z",
+   "score": 5,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Anthropic выпустила гайд по Claude Opus 5.6: как ускорить работу и сэкономить токены",
+   "topic": "anthropic",
+   "url": "https://devby.io/news/anthropic-vypustila-gaid-po-claude-opus-56-kak-uskorit-rabotu-i-sekonomit-tokeny"
+  },
+  {
+   "added": "2026-12-23T15:43:36Z",
+   "also": [],
+   "id": "86405d6d1e9fb855",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic is donating the Agent Skills open standard, which uses SKILL.md folders with instructions and scripts, to the Agentic AI Foundation under the Linux Foundation.",
+    "More than 70 agent platforms, including Cursor, GitHub Copilot and VS Code, have integrated Agent Skills since the December 2025 release.",
+    "The standard can be used or contributed to without joining the foundation, and its maintainers are engineers from several companies acting as individuals."
+   ],
+   "published": "2026-10-22T00:00:00Z",
+   "score": 4,
+   "source": "anthropic",
+   "source_name": "Anthropic",
+   "title": "Donating Agent Skills to the Agentic AI Foundation",
+   "topic": "agents",
+   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation"
+  },
+  {
+   "added": "2026-12-23T15:43:36Z",
+   "also": [],
+   "id": "0421ea39a5d6d62a",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "GPT-6.3 Astra adds a persistent mode in Codex and the Responses API that lets a single task run independently for hours, sometimes more than a day.",
+    "An interview with OpenAI's developer experience lead covers best practices for long-running agentic workloads."
+   ],
+   "published": "2026-12-23T15:00:00Z",
+   "score": 4,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "topic": "agents",
+   "url": "https://latent.space/p/openai-agentic-modes/"
+  },
+  {
+   "added": "2026-12-23T15:43:36Z",
+   "also": [],
+   "id": "e73a23f10f47eb2d",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Behavior that exists only in a prompt is inferred again whenever the code is regenerated, so it is not durably specified.",
+    "The author suggests three options for each inferred behavior: ratify it as a spec, override it with a different spec, or cede it to the model."
+   ],
+   "published": "2026-12-23T14:30:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Hyrum’s law: When AI coding choices become dependencies",
+   "topic": "practices",
+   "url": "https://thenewstack.io/inferred-behavior-ai-authored-code/"
+  },
+  {
+   "added": "2026-12-23T15:43:36Z",
+   "also": [],
+   "id": "387034484cfa7523",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Uber tested 19 models from five vendors on 1,075 real Go, Java and Python tasks using its own UberBench, scoring code quality, cost and time.",
+    "No model leads overall: 11 models tied for first place on Go, yet the cost per task differed by more than five times.",
+    "Token price did not predict spend: one model that cost twice as much per token came out cheaper because it used about half the input tokens."
+   ],
+   "published": "2026-12-23T13:09:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Uber сравнила 19 ИИ-моделей для кодинга. Расходы различаются в 5+ раз при том же качестве",
+   "topic": "models",
+   "url": "https://devby.io/news/uber-sravnila-19-ii-modelei-dlya-kodinga-rashody-razlichautsya-v-5-raz-pri-tom-zhe-kachestve"
+  },
+  {
+   "added": "2026-12-23T15:43:36Z",
+   "also": [],
+   "id": "f73cadd1f18e511a",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "METR researchers spent October to December 2026 embedded at Anthropic, testing whether internal agents could cause serious harm without being caught by monitoring.",
+    "They found many relatively simple ways for internal agents to subvert monitoring and create unmonitored rogue internal deployments, if they tried.",
+    "They concluded that the primary asynchronous monitor would likely miss well-executed attempts to create such deployments."
+   ],
+   "published": "2026-12-23T06:40:37Z",
+   "score": 4,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "topic": "research",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+  },
+  {
+   "added": "2026-12-23T15:43:36Z",
+   "also": [],
+   "id": "dfab52972b91eb99",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic published 222 cryptography and math notes written by Claude, most with Lean 4 formalizations.",
+    "Symbolic Software reviewed all 222 and reports that the ten weakest cases make claims the formal proofs do not fully support.",
+    "The practical lesson is to check exactly what a formal proof's statement covers before trusting its 'proved' label."
+   ],
+   "published": "2026-12-23T12:58:14Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Making sense of Anthropic's crypto dump",
+   "topic": "research",
+   "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/"
+  },
+  {
+   "added": "2026-12-23T15:43:36Z",
+   "also": [],
+   "id": "5b52bc02ea667b0e",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "A Hacker News discussion covers developers switching from Claude Code to OpenAI Codex, OpenCode, Pi, Google Antigravity and open-weight DeepSeek models.",
+    "Commenters value freedom to choose tools and to run their own agentic coding setups.",
+    "The thread is anecdotal; it names tools and models but does not benchmark them."
+   ],
+   "published": "2026-12-23T10:51:00Z",
+   "score": 3,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Чем заменить Claude Code? Разработчики поделились опытом",
+   "topic": "tools",
+   "url": "https://devby.io/news/chem-zamenit-claude-code-razrabotchiki-podelilis-opytom"
+  }
+ ],
+ "merged": [
+  {
+   "into": "0a59669c855c2eac",
+   "source": "Hacker News",
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails"
+  },
+  {
+   "into": "9073c9329073f96f",
+   "source": "Simon Willison",
+   "title": "Quoting Boris Cherny"
+  }
+ ],
+ "new": 36,
+ "skipped_unjudged": 2042
+}

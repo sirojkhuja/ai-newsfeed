@@ -1,0 +1,75 @@
+{
+ "cost_usd": 0.0027,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2278,
+ "generated": "2026-12-24T22:46:28Z",
+ "hour": "2026-12-24T22:00Z",
+ "kept": [
+  {
+   "added": "2026-12-24T22:46:28Z",
+   "also": [],
+   "id": "e7f2b2968bc16be6",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Letta's FrontierMemory v1.2 benchmark: Kimi K3.1 Pro passed 3 of 45 trials on its own, and 35 of 45 when Claude Opus 5.6 generated its memories from the same transcripts.",
+    "Memories were produced by a 'dreaming' process (Letta Dream) with up to six hours per model, so the quality of the memory generator drives results as much as the solver."
+   ],
+   "published": "2026-12-24T20:17:09Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+   "topic": "research",
+   "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/"
+  },
+  {
+   "added": "2026-12-24T22:46:28Z",
+   "also": [],
+   "id": "a32d39abb7d49c7c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Greptile's CEO describes how to score AI code reviewers: precision, recall at lower reasoning cost, and whether a second agent catches the first agent's mistakes.",
+    "Greptile v6 is out; it reports that its $1 Base review caught 69.8% of severe and critical bugs on its Validation Bench.",
+    "Grep Loop feeds review comments back into coding agents, which fix the code and trigger a re-check."
+   ],
+   "published": "2026-12-24T19:22:22Z",
+   "score": 4,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "topic": "practices",
+   "url": "https://latent.space/p/greptile/"
+  },
+  {
+   "added": "2026-12-24T22:46:28Z",
+   "also": [],
+   "id": "da11a449eda9719e",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Neutrino-2 is a quantized build of Inkling-2-Mini, a 26.4B-parameter looped reasoning model, cut from 19.5GB to 4.8GB.",
+    "Average score across nine benchmarks is 86.97% against 88.01% for the original; GPQA Diamond falls from 85.61% to 78.79%.",
+    "On a 16GB M5 MacBook Air it decodes at 44.4 tokens/s baseline, reaching 102.1 tokens/s on structured output."
+   ],
+   "published": "2026-12-24T19:09:02Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
+   "topic": "models",
+   "url": "https://thenewstack.io/fermion-neutrino-2-local/"
+  }
+ ],
+ "merged": [],
+ "new": 3,
+ "skipped_unjudged": 0
+}

@@ -1,0 +1,22 @@
+{
+ "cost_usd": 0.0,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  },
+  {
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "source": "karpathy-yt"
+  }
+ ],
+ "fetched": 2253,
+ "generated": "2026-12-20T07:57:33Z",
+ "hour": "2026-12-20T07:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 0,
+ "skipped_unjudged": 0
+}

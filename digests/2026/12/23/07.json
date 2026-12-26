@@ -1,0 +1,69 @@
+{
+ "cost_usd": 0.0029,
+ "dropped": [
+  {
+   "reason": "Political/moderation story about a ban; the text is only a JavaScript-disabled page",
+   "source": "Hacker News",
+   "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
+   "url": "https://twitter.com/VaibhavLab/status/2134883562709303615"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "source": "karpathy-yt"
+  }
+ ],
+ "fetched": 2281,
+ "generated": "2026-12-23T07:09:24Z",
+ "hour": "2026-12-23T07:00Z",
+ "kept": [
+  {
+   "added": "2026-12-23T07:09:24Z",
+   "also": [],
+   "id": "521a7ef8dcb3e331",
+   "kind": "release",
+   "lang": null,
+   "points": [],
+   "published": "2026-12-23T03:05:04Z",
+   "release": {
+    "changed": [],
+    "enterprise_count": 0,
+    "fixes": [],
+    "new": [],
+    "other_count": 1,
+    "versions": [
+     "2.1.357"
+    ]
+   },
+   "score": 5,
+   "source": "claude-code",
+   "source_name": "Claude Code",
+   "title": "Claude Code 2.1.357",
+   "topic": "claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
+  },
+  {
+   "added": "2026-12-23T07:09:24Z",
+   "also": [],
+   "id": "90ff7074645577bb",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Alex Garcia uses OpenTelemetry traces in Datasette to find a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.",
+    "The video introduces three plugins: datasette-otel-viewer for local trace debugging, datasette-otel-otlp-exporter for OTLP endpoints, and datasette-otel-file-exporter for JSON or Parquet output, locally or in S3."
+   ],
+   "published": "2026-12-22T23:58:27Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
+  }
+ ],
+ "merged": [],
+ "new": 3,
+ "skipped_unjudged": 0
+}

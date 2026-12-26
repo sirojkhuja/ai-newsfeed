@@ -1,0 +1,94 @@
+{
+ "cost_usd": 0.0036,
+ "dropped": [
+  {
+   "reason": "Belarus QR-code payment regulation; not AI or software practice",
+   "source": "dev.by",
+   "title": "Всю беларусскую торговлю обязали внедрить оплату по QR-кодам",
+   "url": "https://devby.io/news/vsu-belarusskuu-torgovlu-obyazali-vnedrit-oplatu-po-qr-kodam-voobsche-vsu"
+  },
+  {
+   "reason": "Limited-access creative preview for select partners; not usable by developers",
+   "source": "OpenAI",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2277,
+ "generated": "2026-12-23T21:16:09Z",
+ "hour": "2026-12-23T21:00Z",
+ "kept": [
+  {
+   "added": "2026-12-23T21:16:09Z",
+   "also": [],
+   "id": "7a362efa5b00403c",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Boris Cherny, head of Claude Code, said on Lex Fridman's podcast that Claude has written all of Claude Code's code for about a year.",
+    "Code review and merge decisions are fully automated; support work (bugs, speed, reliability) is not yet fully automated, and new features are not yet automated.",
+    "Cherny said he stopped reading code about six months ago, and that humans still stay in critical areas."
+   ],
+   "published": "2026-12-23T17:47:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Создатель Claude Code: «не читал» код полгода, Claude уже год пишет 100% кода для Claude Code, а хакатоны выигрывают врачи и плотники",
+   "topic": "claude-code",
+   "url": "https://devby.io/news/sozdatel-claude-code-ne-chital-kod-polgoda"
+  },
+  {
+   "added": "2026-12-23T21:16:09Z",
+   "also": [],
+   "id": "615631346570d96e",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic launched Claude Opus 5.6 on December 21, citing more careful self-checking, more problems found with more false alarms, better image reading, and similar or lower cost per task than Opus 5.5.",
+    "In hands-on API tests at default settings, Opus 5.6 scored 54 of 71 on a NetworkX bug-fixing task against 49 for Opus 5.5, fully fixing 13 of 21 bugs versus 11.",
+    "Neither model fixed all bugs, and neither broke previously working code."
+   ],
+   "published": "2026-12-23T17:00:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
+   "topic": "models",
+   "url": "https://thenewstack.io/claude-opus-5-6-tested/"
+  },
+  {
+   "added": "2026-12-23T21:16:09Z",
+   "also": [],
+   "id": "2f67dd18915b221b",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "McKinsey's token volume rose about 30 times from January to September, and its AI bills about six times, according to the Financial Times.",
+    "The firm added a per-employee spending dashboard, suggests cheaper models for simple tasks and shorter prompts, and built a token optimizer that stops models from rereading content and looping."
+   ],
+   "published": "2026-12-23T15:50:00Z",
+   "score": 2,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Астанавитесь: финдиректор McKinsey обзванивает сотрудников, которые транжирят токены — с начала года расход вырос в 30 раз",
+   "topic": "practices",
+   "url": "https://devby.io/news/findir-mckinsey-obzvanivaet-sotrudnikov-kotorye-tranzhiryat-tokeny-s-nachala-goda-rashod-vyros-v-30-raz"
+  }
+ ],
+ "merged": [
+  {
+   "into": "f73cadd1f18e511a",
+   "source": "The New Stack",
+   "title": "Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test"
+  }
+ ],
+ "new": 6,
+ "skipped_unjudged": 0
+}

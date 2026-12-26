@@ -1,0 +1,37 @@
+{
+ "cost_usd": 0.0016,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2278,
+ "generated": "2026-12-25T22:46:34Z",
+ "hour": "2026-12-25T22:00Z",
+ "kept": [
+  {
+   "added": "2026-12-25T22:46:34Z",
+   "also": [],
+   "id": "c13d0ef006cca052",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Ruby 4.1 adds a batch mode to the rdbg debugger for AI coding agents. An agent can set breakpoints and per-stop commands in one shell call.",
+    "Logpoints let an agent print values such as a running total at a line without pausing execution or editing source. Rake runs tests in a child process, so a debugger attached to rake stops in the wrong program. Running the test file directly under rdbg avoids this, and rdbg's help text now describes it."
+   ],
+   "published": "2026-12-25T20:09:27Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
+   "topic": "tools",
+   "url": "https://thenewstack.io/ruby-ai-agent-debugger/"
+  }
+ ],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

@@ -1,0 +1,51 @@
+{
+ "cost_usd": 0.0025,
+ "dropped": [
+  {
+   "reason": "Streamer spectacle; little reusable practice and unverified claims",
+   "source": "dev.by",
+   "title": "В соцсетях новый тренд — рейдж-промптинг: на ИИ-агентов орут и «увольняют» их за ошибки",
+   "url": "https://devby.io/news/v-sotssetyah-novyi-trend-reidzh-prompting-na-ii-agentov-orut-i-uvolnyaut-ih-za-oshibki"
+  },
+  {
+   "reason": "Microfilm storage hardware story; no practical AI or software angle",
+   "source": "dev.by",
+   "title": "Компании из-за киберугроз вспомнили про старую технологию, которая хранит данные 500 лет",
+   "url": "https://devby.io/news/kompanii-iz-za-kiberugroz-vspomnili-pro-staruu-tehnologiu-kotoraya-hranit-dannye-500-let"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2268,
+ "generated": "2026-12-20T14:25:01Z",
+ "hour": "2026-12-20T14:00Z",
+ "kept": [
+  {
+   "added": "2026-12-20T14:25:01Z",
+   "also": [],
+   "id": "640701e07f4ea400",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Anthropic сообщила, что следующие модели Claude Opus не будут помогать с предварительным обучением больших языковых моделей: работа с данными, токенизаторами, архитектурами, оптимизаторами и масштабированием.",
+    "Ограничение действует по умолчанию для всех пользователей. В приложениях Claude такие запросы будут переводиться на более раннюю модель, а API-разработчики смогут подключить этот механизм самостоятельно.",
+    "Обычная разработка других моделей машинного обучения, например рекомендательных систем, финансовых моделей и систем обнаружения мошенничества, не ограничивается. Сооснователь также признал, что в июне Anthropic без уведомления пользователей внедряла механизм, ухудшавший ответы Claude на отдельные запросы."
+   ],
+   "published": "2026-12-20T09:02:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Anthropic запретила Claude помогать в обучении новых моделей. Для себя компания сделала исключение",
+   "topic": "anthropic",
+   "url": "https://devby.io/news/anthropic-zapretila-claude-pomogat-v-obuchenii-novyh-modelei-dlya-sebya-kompaniya-sdelala-iskluchenie"
+  }
+ ],
+ "merged": [],
+ "new": 3,
+ "skipped_unjudged": 0
+}

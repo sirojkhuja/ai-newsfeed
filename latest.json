@@ -1,0 +1,346 @@
+{
+ "items": [
+  {
+   "added": "2026-12-26T20:48:00Z",
+   "also": [],
+   "id": "fd1532bd72bed68c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic released Claude Opus 5.6 and Sonnet 5.6. Opus 5.6 (max) scores 65 on the Artificial Analysis Intelligence Index, now the top score, and leads on Terminal-Bench, FrontierCode-AA and AutomationBench-AA coding and automation evals.",
+    "Opus 5.6 (xhigh) matches Claude Fable 5.2 (max) at about 10% of its cost per task ($3.35 vs $32.63). List prices are unchanged; the savings come from fewer tokens per task.",
+    "On agentic knowledge work (AA-Briefcase), both new models score below their predecessors, Opus 5.5 and Sonnet 5.5."
+   ],
+   "published": "2026-12-26T01:55:21Z",
+   "score": 5,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "topic": "anthropic",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "added": "2026-12-26T16:16:30Z",
+   "also": [],
+   "id": "8c0905a306500b8a",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Perplexity's coding agents traced a Safari slowdown to an open-source scrolling component that rewrote styles on every render. Reusing the same object in the component fixed it.",
+    "In a 30-turn test with the fix and related React changes, median time between WebKit frames dropped 89%, from 119 ms to 13 ms.",
+    "The company reports 3.7x more merged pull requests over six months and a 55% lower revert rate. Its agents keep per-agent workspaces for recurring investigations."
+   ],
+   "published": "2026-12-26T15:00:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
+   "topic": "agents",
+   "url": "https://thenewstack.io/perplexity-agents-faster-sessions/"
+  },
+  {
+   "added": "2026-12-26T16:16:30Z",
+   "also": [],
+   "id": "e1d75e375dd75427",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A new Datasette plugin version that renders JSON arrays of numbers as inline sparkline charts."
+   ],
+   "published": "2026-12-25T08:57:27Z",
+   "score": 2,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "datasette-sparklines 0.1",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/"
+  },
+  {
+   "added": "2026-12-26T09:45:50Z",
+   "also": [],
+   "id": "dd8a7e0f914109ec",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Sholto Douglas of Anthropic calls Opus 5.6 the smartest available model but says it is too paranoid about rules, laws and guardrails.",
+    "He advises regularly removing the rules the model creates for itself and checking that it is not over-complying with constraints mentioned in passing."
+   ],
+   "published": "2026-12-26T05:10:47Z",
+   "score": 4,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "topic": "models",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+  },
+  {
+   "added": "2026-12-25T22:46:34Z",
+   "also": [],
+   "id": "c13d0ef006cca052",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Ruby 4.1 adds a batch mode to the rdbg debugger for AI coding agents. An agent can set breakpoints and per-stop commands in one shell call.",
+    "Logpoints let an agent print values such as a running total at a line without pausing execution or editing source. Rake runs tests in a child process, so a debugger attached to rake stops in the wrong program. Running the test file directly under rdbg avoids this, and rdbg's help text now describes it."
+   ],
+   "published": "2026-12-25T20:09:27Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
+   "topic": "tools",
+   "url": "https://thenewstack.io/ruby-ai-agent-debugger/"
+  },
+  {
+   "added": "2026-12-25T17:40:07Z",
+   "also": [],
+   "id": "480531be33c7dda3",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Pi Roam is a new multiplayer coding agent from Earendil, the team behind the open-source Pi harness. It lets several developers work on the same projects and files in real time, with invite links and four permission levels: Viewer, Participant, Editor and Admin.",
+    "Almost every component, including the coding app, is a plugin, and the agent can write new plugins on request."
+   ],
+   "published": "2026-12-25T16:16:42Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
+   "topic": "tools",
+   "url": "https://thenewstack.io/pi-roam-agent-multiplayer/"
+  },
+  {
+   "added": "2026-12-25T17:40:07Z",
+   "also": [],
+   "id": "ed83923066fc78e7",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Simon Willison walks through his full process for building and releasing a Datasette plugin. It covers the datasette-plugin cookiecutter template, GitHub Actions, and Claude Code.",
+    "The example, datasette-sparklines, renders JSON arrays of numbers as inline charts and is published on PyPI."
+   ],
+   "published": "2026-12-25T11:31:54Z",
+   "score": 4,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "topic": "practices",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+  },
+  {
+   "added": "2026-12-25T10:17:31Z",
+   "also": [],
+   "id": "48af5c76d4091d5e",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "До 4 января у платных подписок Pro, Max, Ultra, Team и Enterprise примерно вдвое больше использования Claude без доплаты.",
+    "Пятичасовые и недельные лимиты расходуются вдвое медленнее. Акция распространяется и на Claude Code."
+   ],
+   "published": "2026-12-25T09:15:00Z",
+   "score": 5,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "«Один из самых жестоких рождественских подарков»: Anthropic удвоила лимиты Claude, теперь разрабы не спят сутками",
+   "topic": "anthropic",
+   "url": "https://devby.io/news/odin-iz-samyh-zhestokih-rozhdestvenskih-podarkov-anthropic-udvoila-limity-claude-teper-razraby-ne-spyat-sutkami"
+  },
+  {
+   "added": "2026-12-24T22:46:28Z",
+   "also": [],
+   "id": "e7f2b2968bc16be6",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Letta's FrontierMemory v1.2 benchmark: Kimi K3.1 Pro passed 3 of 45 trials on its own, and 35 of 45 when Claude Opus 5.6 generated its memories from the same transcripts.",
+    "Memories were produced by a 'dreaming' process (Letta Dream) with up to six hours per model, so the quality of the memory generator drives results as much as the solver."
+   ],
+   "published": "2026-12-24T20:17:09Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+   "topic": "research",
+   "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/"
+  },
+  {
+   "added": "2026-12-24T22:46:28Z",
+   "also": [],
+   "id": "a32d39abb7d49c7c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Greptile's CEO describes how to score AI code reviewers: precision, recall at lower reasoning cost, and whether a second agent catches the first agent's mistakes.",
+    "Greptile v6 is out; it reports that its $1 Base review caught 69.8% of severe and critical bugs on its Validation Bench.",
+    "Grep Loop feeds review comments back into coding agents, which fix the code and trigger a re-check."
+   ],
+   "published": "2026-12-24T19:22:22Z",
+   "score": 4,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "topic": "practices",
+   "url": "https://latent.space/p/greptile/"
+  },
+  {
+   "added": "2026-12-24T22:46:28Z",
+   "also": [],
+   "id": "da11a449eda9719e",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Neutrino-2 is a quantized build of Inkling-2-Mini, a 26.4B-parameter looped reasoning model, cut from 19.5GB to 4.8GB.",
+    "Average score across nine benchmarks is 86.97% against 88.01% for the original; GPQA Diamond falls from 85.61% to 78.79%.",
+    "On a 16GB M5 MacBook Air it decodes at 44.4 tokens/s baseline, reaching 102.1 tokens/s on structured output."
+   ],
+   "published": "2026-12-24T19:09:02Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
+   "topic": "models",
+   "url": "https://thenewstack.io/fermion-neutrino-2-local/"
+  },
+  {
+   "added": "2026-12-24T17:40:23Z",
+   "also": [],
+   "id": "cba8da7cafae6eca",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A user reports that a long Claude coding session on Opus 5.6 stopped responding after a cybersecurity safeguard flagged a request to harden their signup and signin flow.",
+    "The tokens already used in that session were not recovered. The case shows that safeguards can interrupt legitimate security work in agentic runs."
+   ],
+   "published": "2026-12-23T20:23:53Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Tell HN: You can't use Claude to improve your SaaS security",
+   "topic": "anthropic",
+   "url": "https://news.ycombinator.com/item?id=51028412"
+  },
+  {
+   "added": "2026-12-24T10:09:06Z",
+   "also": [],
+   "id": "e66e91e636212d0a",
+   "kind": "release",
+   "lang": null,
+   "points": [],
+   "published": "2026-12-24T03:55:01Z",
+   "release": {
+    "changed": [
+     "On Windows, auto mode now checks `rm` in Git Bash even when the target isn't spelled out, instead of asking or refusing."
+    ],
+    "enterprise_count": 0,
+    "fixes": [],
+    "new": [],
+    "other_count": 0,
+    "versions": [
+     "2.1.358"
+    ]
+   },
+   "score": 5,
+   "source": "claude-code",
+   "source_name": "Claude Code",
+   "title": "Claude Code 2.1.358",
+   "topic": "claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
+  {
+   "added": "2026-12-24T02:29:06Z",
+   "also": [],
+   "id": "0ab801a7b36f8451",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Datasette Edit is a browser-based tool for creating, modifying and cleaning SQLite database files, evolved from Datasette Lite.",
+    "File handling runs locally in the browser via WebAssembly and Pyodide, so private data is not uploaded.",
+    "Optional AI-assisted exploration and cleaning uses a Datasette Agent backend that works with an existing OpenRouter account."
+   ],
+   "published": "2026-12-23T23:55:15Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+  },
+  {
+   "added": "2026-12-24T02:29:06Z",
+   "also": [],
+   "id": "ed787b9694994ef7",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Samuel Marks, head of scalable oversight at Anthropic, says staff have largely stopped reading or writing code.",
+    "Agents write code, run experiments and launch compute jobs, escalating to other agents or humans when stuck.",
+    "Marks says inter-agent messages outnumber daily Reddit comments, which he presents as a supervision challenge."
+   ],
+   "published": "2026-12-23T20:58:30Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Anthropic's \"shadow company\" of AI agents",
+   "topic": "anthropic",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
+  },
+  {
+   "added": "2026-12-23T21:16:09Z",
+   "also": [],
+   "id": "7a362efa5b00403c",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Boris Cherny, head of Claude Code, said on Lex Fridman's podcast that Claude has written all of Claude Code's code for about a year.",
+    "Code review and merge decisions are fully automated; support work (bugs, speed, reliability) is not yet fully automated, and new features are not yet automated.",
+    "Cherny said he stopped reading code about six months ago, and that humans still stay in critical areas."
+   ],
+   "published": "2026-12-23T17:47:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Создатель Claude Code: «не читал» код полгода, Claude уже год пишет 100% кода для Claude Code, а хакатоны выигрывают врачи и плотники",
+   "topic": "claude-code",
+   "url": "https://devby.io/news/sozdatel-claude-code-ne-chital-kod-polgoda"
+  },
+  {
+   "added": "2026-12-23T21:16:09Z",
+   "also": [],
+   "id": "615631346570d96e",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic launched Claude Opus 5.6 on December 21, citing more careful self-checking, more problems found with more false alarms, better image reading, and similar or lower cost per task than Opus 5.5.",
+    "In hands-on API tests at default settings, Opus 5.6 scored 54 of 71 on a NetworkX bug-fixing task against 49 for Opus 5.5, fully fixing 13 of 21 bugs versus 11.",
+    "Neither model fixed all bugs, and neither broke previously working code."
+   ],
+   "published": "2026-12-23T17:00:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
+   "topic": "models",
+   "url": "https://thenewstack.io/claude-opus-5-6-tested/"
+  },
+  {
+   "added": "2026-12-23T21:16:09Z",
+   "also": [],
+   "id": "2f67dd18915b221b",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "McKinsey's token volume rose about 30 times from January to September, and its AI bills about six times, according to the Financial Times.",
+    "The firm added a per-employee spending dashboard, suggests cheaper models for simple tasks and shorter prompts, and built a token optimizer that stops models from rereading content and looping."
+   ],
+   "published": "2026-12-23T15:50:00Z",
+   "score": 2,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Астанавитесь: финдиректор McKinsey обзванивает сотрудников, которые транжирят токены — с начала года расход вырос в 30 раз",
+   "topic": "practices",
+   "url": "https://devby.io/news/findir-mckinsey-obzvanivaet-sotrudnikov-kotorye-tranzhiryat-tokeny-s-nachala-goda-rashod-vyros-v-30-raz"
+  }
+ ],
+ "updated": "2026-12-26T20:48:00Z",
+ "version": 1
+}

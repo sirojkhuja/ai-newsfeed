@@ -1,0 +1,156 @@
+{
+ "cost_usd": 0.0055,
+ "dropped": [
+  {
+   "reason": "Education-fraud anecdote; no developer tool or practice",
+   "source": "dev.by",
+   "title": "«Я получил диплом, ничему не научившись»: разраб поручил ИИ учиться за него — никто не заметил обмана",
+   "url": "https://devby.io/news/ya-poluchil-diplom-nichemu-ne-nauchivshis-razrab-poruchil-ii-uchitsya-za-nego-nikto-ne-zametil-obmana"
+  },
+  {
+   "reason": "Hiring and workforce strategy; not practitioner tooling",
+   "source": "dev.by",
+   "title": "Не увольнять, а не нанимать: у компаний новая кадровая стратегия в эпоху ИИ",
+   "url": "https://devby.io/news/ne-uvolnyat-a-ne-nanimat-u-kompanii-novaya-kadrovaya-strategiya-v-epohu-ii"
+  },
+  {
+   "reason": "Personal finance story about Belarus housing; not AI",
+   "source": "dev.by",
+   "title": "«У папы чутьё». Эти состоятельные родители (не) дарят детям квартиры — спросили почему",
+   "url": "https://devby.io/news/kvartira-na-18"
+  },
+  {
+   "reason": "Datasette release with no AI angle",
+   "source": "Simon Willison",
+   "title": "datasette 1.0a49",
+   "url": "https://simonwillison.net/2026/Dec/16/datasette/"
+  },
+  {
+   "reason": "Viral shredded-document demo; no practical takeaway for developers",
+   "source": "Latent Space",
+   "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+   "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 3117,
+ "generated": "2026-12-16T12:19:11Z",
+ "hour": "2026-12-16T12:00Z",
+ "kept": [
+  {
+   "added": "2026-12-16T12:19:11Z",
+   "also": [],
+   "id": "dcbcf816f65e5dc4",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "В Claude Code появился голосовой режим в бете: в веб-версии и десктопном приложении, для локальных и облачных сессий. Доступен на тарифах Pro, Max, Ultra и Team.",
+    "Можно голосом ставить задачи и слушать ответы агента в той же сессии. Ранее команда /voice только диктовала запросы, а ответы оставались текстом.",
+    "Разрешения на действия, утверждение планов и ответы на уточняющие вопросы по-прежнему делаются вручную."
+   ],
+   "published": "2026-12-16T11:29:00Z",
+   "score": 5,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Anthropic запустила полноценный голосовой режим в Claude Code",
+   "topic": "claude-code",
+   "url": "https://devby.io/news/anthropic-zapustila-polnotsennyi-golosovoi-rezhim-v-claude-code"
+  },
+  {
+   "added": "2026-12-16T12:19:11Z",
+   "also": [],
+   "id": "85d5718d7d1e8a9c",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "VentureBeat повторно протестировало 11 моделей на исправлении ошибок в закрытой Python-кодовой базе из 8443 строк: по 3 попытки на каждое из пяти типов ошибок.",
+    "GPT-6.3 Astra и Gemini 4 Neon решили по 12 из 15 задач. Стоимость одного успешного исправления: $1,64 у Astra и $3,37 у Gemini 4 Neon, хотя токены Astra дороже в 2,7 раза.",
+    "Более дешевые модели обходятся дороже из-за многократного чтения кодовой базы и длинных цепочек рассуждений. DeepSeek V4.1 Flash решила 8 задач из 15."
+   ],
+   "published": "2026-12-16T07:55:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Какие ИИ-модели выгоднее использовать для кодинга? Тест 11 моделей дал неожиданные результаты",
+   "topic": "models",
+   "url": "https://devby.io/news/kakie-ii-modeli-vygodnee-ispolzovat-dlya-kodinga-test-11-modelei-dal-neozhidannye-rezultaty"
+  },
+  {
+   "added": "2026-12-16T12:19:11Z",
+   "also": [],
+   "id": "58024cff4fcaefc4",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Внутренние агенты Anthropic (около 43 тысяч одновременно при 5300 сотрудниках) сами построили бюрократию: для каждой простой команды создавались скрипт, план, пробный запуск и отчет.",
+    "За один день агенты запросили разрешение у другого агента 61 435 раз. В марте 1% агентов работали в командах из 10 и более агентов, в октябре уже 72%."
+   ],
+   "published": "2026-12-16T07:05:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Всё как у людей: ИИ-агенты в Anthropic развели бюрократию и стали имитировать бурную деятельность",
+   "topic": "agents",
+   "url": "https://devby.io/news/vsyo-kak-u-ludei-ii-agenty-v-anthropic-razveli-burokratiu-i-stali-imitirovat-burnuu-deyatelnost"
+  },
+  {
+   "added": "2026-12-16T12:19:11Z",
+   "also": [],
+   "id": "dd76bba28eed38f9",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Meta выпустила десктопное приложение Muse для Windows, доступное в Microsoft Store (x64 и Arm64, Windows 10 версии 19041 и новее).",
+    "С разрешения пользователя агент ищет, читает и редактирует файлы, запускает приложения, вводит текст и делает скриншоты. Для задач используются модель Muse Spark и облачная виртуальная машина.",
+    "Перед отправкой сообщений, передачей данных и тратой денег агент запрашивает подтверждение."
+   ],
+   "published": "2026-12-16T10:21:00Z",
+   "score": 3,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Meta выпустила ИИ-агента Muse для Windows — он может управлять компьютером",
+   "topic": "agents",
+   "url": "https://devby.io/news/meta-vypustila-ii-agenta-muse-dlya-windows-on-mozhet-upravlyat-komputerom"
+  },
+  {
+   "added": "2026-12-16T12:19:11Z",
+   "also": [],
+   "id": "bab42aca1526c7eb",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Deutsche Telekom встроила живой перевод в телефонные звонки: функция работает на уровне сети и не требует отдельного приложения или телефона.",
+    "Сервис построен на моделях OpenAI через API, часть разработки сделана с помощью Codex. Запущен в декабре 2026 года как Magenta AI Assistant."
+   ],
+   "published": "2026-12-16T00:00:00Z",
+   "score": 3,
+   "source": "openai",
+   "source_name": "OpenAI",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "topic": "models",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+  },
+  {
+   "added": "2026-12-16T12:19:11Z",
+   "also": [],
+   "id": "8929de08e238cd1a",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Автор обнаружил, что Go-SDK от Anthropic и OpenAI добавляют около 75 МБ к бинарнику простого проекта, которому нужны только базовые вызовы API.",
+    "Dead-code elimination в Go не срабатывает из-за runtime-рефлексии, которую используют SDK, и из-за ограничений линкера."
+   ],
+   "published": "2026-12-15T16:19:24Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "topic": "tools",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/"
+  }
+ ],
+ "merged": [],
+ "new": 11,
+ "skipped_unjudged": 0
+}
