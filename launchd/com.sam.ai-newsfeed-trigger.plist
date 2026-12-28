@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Starts the ai-newsfeed hourly workflow at :07 every hour (GitHub's own schedule runs it only 3-5 times a day).
+         Install: cp to ~/Library/LaunchAgents/ and launchctl bootstrap gui/$(id -u) <that path>. -->
+    <key>Label</key>
+    <string>com.sam.ai-newsfeed-trigger</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/zsh</string>
+        <string>/Users/sirojkhuja-hiretruss/personal/ai-newsfeed/scripts/trigger.sh</string>
+    </array>
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Minute</key>
+        <integer>7</integer>
+    </dict>
+    <key>LowPriorityIO</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/Users/sirojkhuja-hiretruss/Library/Logs/ai-newsfeed-trigger.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/sirojkhuja-hiretruss/Library/Logs/ai-newsfeed-trigger.log</string>
+</dict>
+</plist>
