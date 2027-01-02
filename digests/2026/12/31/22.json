@@ -1,0 +1,25 @@
+{
+ "cost_usd": 0.0008,
+ "dropped": [
+  {
+   "reason": "Podcast year-in-review and personal origin story; little practical developer content",
+   "source": "Latent Space",
+   "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+   "url": "https://latent.space/p/2026-recap/"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-31T22:07:22Z",
+ "hour": "2026-12-31T22:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

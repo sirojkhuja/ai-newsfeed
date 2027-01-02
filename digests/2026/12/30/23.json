@@ -1,0 +1,40 @@
+{
+ "cost_usd": 0.0019,
+ "dropped": [
+  {
+   "reason": "Company and business interview about healthcare billing; no concrete developer takeaway",
+   "source": "Latent Space",
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-30T23:07:23Z",
+ "hour": "2026-12-30T23:00Z",
+ "kept": [
+  {
+   "added": "2026-12-30T23:07:23Z",
+   "also": [],
+   "id": "03613f4deef3f163",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic and Arm are extending the Model Hardware Standard (MHS), a specification that lets AI agents operate physical devices with safety limits set per device.",
+    "MHS now covers device fleets across a network and low-power hardware, such as a sensor chip that takes readings without a separate computer.",
+    "It is in research preview, and Anthropic says it is preparing to open-source the standard with Arm and HHMI Janelia."
+   ],
+   "published": "2026-12-16T00:00:00Z",
+   "score": 3,
+   "source": "anthropic",
+   "source_name": "Anthropic",
+   "title": "Advancing the Model Hardware Standard with Arm",
+   "topic": "anthropic",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  }
+ ],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 7
+}

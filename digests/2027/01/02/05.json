@@ -1,0 +1,18 @@
+{
+ "cost_usd": 0.0,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "URLError: <urlopen error timed out>",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2027-01-02T05:07:31Z",
+ "hour": "2027-01-02T05:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 0,
+ "skipped_unjudged": 0
+}

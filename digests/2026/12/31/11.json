@@ -1,0 +1,20 @@
+{
+ "cost_usd": 0.0009,
+ "dropped": [
+  {
+   "reason": "Mostly personal opinion essay on programming's decline; little practical content",
+   "source": "dev.by",
+   "title": "«С софтом покончено»: разработчик из Microsoft заявил, что навыки программирования стали бесполезными",
+   "url": "https://devby.io/news/s-softom-pokoncheno-razrabotchik-iz-microsoft-zayavil-chto-navyki-programmirovaniya-stali-bespoleznymi"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-31T11:07:16Z",
+ "hour": "2026-12-31T11:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

@@ -1,0 +1,45 @@
+{
+ "cost_usd": 0.0013,
+ "dropped": [
+  {
+   "reason": "Belarus education-admissions policy story, not practitioner AI news",
+   "source": "dev.by",
+   "title": "Стало известно, как можно будет попасть в «Академии интеллектуальных технологий» (сложно)",
+   "url": "https://devby.io/news/stalo-izvestno-kak-mozhno-budet-popast-v-akademii-intellektualnyh-tehnologii-slozhno"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "TimeoutError: The read operation timed out",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-30T18:07:22Z",
+ "hour": "2026-12-30T18:00Z",
+ "kept": [
+  {
+   "added": "2026-12-30T18:07:22Z",
+   "also": [],
+   "id": "3200d0e70995ab5b",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Telegram relicensed its TinyASR speech recognition library and model weights from GPL-3.0 to Apache 2.0, so anyone can use them in their own projects.",
+    "The change followed a developer's request for a commercial license; an earlier GPL exception had already allowed app-store distribution.",
+    "The crates.io package for Rust still serves the GPL-3.0 0.1.0 release, so Rust users get the new license only once an updated version is published."
+   ],
+   "published": "2026-12-30T17:18:12Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
+   "topic": "tools",
+   "url": "https://thenewstack.io/telegram-tinyasr-apache-license/"
+  }
+ ],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 0
+}

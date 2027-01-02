@@ -1,0 +1,510 @@
+{
+ "cost_usd": 0.0213,
+ "dropped": [
+  {
+   "reason": "Career-change personal story; no AI tool or practice",
+   "source": "dev.by",
+   "title": "«Мне прямо говорили, что это ступенька вниз». Разработчица ушла в эйчары — и считает, что их не заменит ИИ",
+   "url": "https://devby.io/news/eto-ne-stupenka-vniz"
+  },
+  {
+   "reason": "SQLite sharing over AT Protocol; no AI angle",
+   "source": "Simon Willison",
+   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+   "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/"
+  },
+  {
+   "reason": "Datasette API video; no AI angle",
+   "source": "Simon Willison",
+   "title": "The Datasette JSON API (Datasette Advent Day 8)",
+   "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
+  },
+  {
+   "reason": "GitHub CLI security setup; no AI angle",
+   "source": "GitHub Blog",
+   "title": "Secure your repository in two minutes with gh secure",
+   "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"
+  },
+  {
+   "reason": "Usage policy change; policy news",
+   "source": "Simon Willison",
+   "title": "Quoting Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+  },
+  {
+   "reason": "Mostly valuation, scale and hiring; little reusable practice",
+   "source": "The New Stack",
+   "title": "This $3 billion AI startup scaled to 200 employees without a single product manager",
+   "url": "https://thenewstack.io/serval-no-product-managers/"
+  },
+  {
+   "reason": "Political donations; politics",
+   "source": "Hacker News",
+   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380"
+  },
+  {
+   "reason": "Database cloud launch; AI angle is mostly marketing",
+   "source": "The New Stack",
+   "title": "How InfluxDB takes physical AI to the cloud — and into the future",
+   "url": "https://thenewstack.io/influxdata-ceo-evan-kaplan-interview/"
+  },
+  {
+   "reason": "Vercel dependency-patching opinion; no AI angle",
+   "source": "The New Stack",
+   "title": "Vercel CTO: The container is dying",
+   "url": "https://thenewstack.io/the-container-is-dying-says-vercels-cto-blame-the-flood-of-ai-found-cves/"
+  },
+  {
+   "reason": "Opinion and education-policy piece; no practitioner content",
+   "source": "dev.by",
+   "title": "«Моя минута человеческого мозга стоит очень дорого». Как беларуска преподаёт в американском университете во времена ИИ",
+   "url": "https://devby.io/news/moya-minuta-chelovecheskogo-mozga-stoit-ochen-dorogo"
+  },
+  {
+   "reason": "Same Belarusian-language story as item 17; not practitioner news",
+   "source": "dev.by",
+   "title": "«Мая хвіліна чалавечага мозгу каштуе вельмі шмат». Беларуска-прафесарка з Фларыды пра штучны інтэлект, студэнцкія працы і рэцэнзіі",
+   "url": "https://devby.io/news/maya-hvilina-chalavechaga-mozgu-kashtue-velmi-shmat"
+  },
+  {
+   "reason": "Settlement payment and lawsuit news, not practitioner content",
+   "source": "Hacker News",
+   "title": "Anthropic makes first payment in record £1.1B settlement",
+   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"
+  },
+  {
+   "reason": "Database product release with no AI angle",
+   "source": "The New Stack",
+   "title": "From spacecraft to factory floors: InfluxDB 3 Cloud handles the hardest time series workloads",
+   "url": "https://thenewstack.io/influxdb-3-cloud-azure/"
+  },
+  {
+   "reason": "Corporate strategy remarks about Microsoft model positioning",
+   "source": "dev.by",
+   "title": "Microsoft сознательно отстаёт от OpenAI и Anthropic. В компании объяснили почему",
+   "url": "https://devby.io/news/microsoft-soznatelno-otstayot-ot-openai-i-anthropic-v-kompanii-obyasnili-pochemu"
+  },
+  {
+   "reason": "Personal GTA-themed app story, no AI practice",
+   "source": "dev.by",
+   "title": "Бойфренд разработчицы помешался на GTA VI. Она создала приложение с миссиями в реальной жизни",
+   "url": "https://devby.io/news/boifrend-razrabotchitsy-pomeshalsya-na-gta-vi-ona-sozdala-prilozhenie-s-missiyami-v-realnoi-zhizni"
+  },
+  {
+   "reason": "Data-engine foundation governance news with no real AI angle",
+   "source": "The New Stack",
+   "title": "Google, Microsoft, and Nvidia already use Velox to speed up data processing. Now, Meta’s handing it to the Linux Foundation.",
+   "url": "https://thenewstack.io/meta-velox-linux-foundation/"
+  },
+  {
+   "reason": "Privacy concern about Apple Watch recording, not practitioner news",
+   "source": "dev.by",
+   "title": "Apple Watch подслушивают чужие разговоры. В США начали проверку",
+   "url": "https://devby.io/news/apple-watch-podslushivaut-chuzhie-razgovory-v-ssha-nachali-proverku"
+  },
+  {
+   "reason": "Cannabis business and data-center real estate story",
+   "source": "dev.by",
+   "title": "Марихуана больше не приносит много денег. Её производители делают ставку на ИИ",
+   "url": "https://devby.io/news/marihuana-bolshe-ne-prinosit-mnogo-deneg-eyo-proizvoditeli-delaut-stavku-na-ii"
+  },
+  {
+   "reason": "Job offer advice, career content",
+   "source": "dev.by",
+   "title": "«У вас три дня на ответ». Что делать, если второй оффер ещё под вопросом",
+   "url": "https://devby.io/news/u-vas-tri-dnya-na-otvet-chto-delat-esli-vtoroi-offer-eschyo-pod-voprosom-adviser-2026-12-08"
+  },
+  {
+   "reason": "Recruiting strategy of a CEO, hiring content",
+   "source": "dev.by",
+   "title": "Как нанять того, кто не хочет у вас работать? У CEO Cognition есть стратегия",
+   "url": "https://devby.io/news/kak-nanyat-togo-kto-ne-hochet-u-vas-rabotat-u-ceo-cognition-est-strategiya"
+  },
+  {
+   "reason": "Executive board change at EPAM",
+   "source": "dev.by",
+   "title": "Добкин уходит из совета директоров EPAM после 33 лет в компании",
+   "url": "https://devby.io/news/dobkin-uhodit-iz-soveta-direktorov-epam-posle-33-let-v-kompanii"
+  },
+  {
+   "reason": "Personal finance story about relocating to Canada",
+   "source": "dev.by",
+   "title": "«Продукты на уценке». Семья заморозила расходы в Канаде ради будущего. И через 2 года оно наступило",
+   "url": "https://devby.io/news/produkty-na-utsenke"
+  },
+  {
+   "reason": "Enterprise access deal announcement, not practitioner news",
+   "source": "OpenAI",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 3086,
+ "generated": "2026-12-09T05:40:07Z",
+ "hour": "2026-12-09T05:00Z",
+ "kept": [
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "3b83c62d31d233a7",
+   "kind": "release",
+   "lang": null,
+   "points": [
+    "Type on any multiple-choice option to answer in your own words; Esc moves that text to the prompt.",
+    "Plugins you install now load into open sessions on their own, with no `/reload-plugins` needed."
+   ],
+   "published": "2026-12-08T22:05:51Z",
+   "release": {
+    "changed": [
+     "Accept-edits mode now asks before every `mv`; headless and scheduled runs need an allow rule like `Bash(mv *)`.",
+     "Remote Control no longer turns on by default; it asks first. To get it back, remove `disableRemoteControl: true` from your settings.",
+     "Skills, commands and agents whose frontmatter is over 64 KB no longer load; `/status` names the file."
+    ],
+    "enterprise_count": 26,
+    "fixes": [
+     "Claude Code no longer hangs when git doesn't respond, such as on quit, resume, or with worktrees.",
+     "Pasted text is no longer lost when you paste twice in quick succession.",
+     "Auto mode no longer refuses many actions that one of your hooks had changed."
+    ],
+    "new": [
+     "Type on any multiple-choice option to answer in your own words; Esc moves that text to the prompt.",
+     "Plugins you install now load into open sessions on their own, with no `/reload-plugins` needed.",
+     "Computer use on macOS 15 or later now works in the background, so you can keep using your Mac."
+    ],
+    "other_count": 160,
+    "versions": [
+     "2.1.339",
+     "2.1.340"
+    ]
+   },
+   "score": 5,
+   "source": "claude-code",
+   "source_name": "Claude Code",
+   "title": "Claude Code 2.1.339 – 2.1.340",
+   "topic": "claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "e41e78b5aab75a5f",
+   "kind": "article",
+   "lang": null,
+   "points": [
+    "Anthropic removed over 80% of Claude Code's system prompt for Opus 5 and Fable 5 with no measurable loss on coding evals.",
+    "Claude Code 2.1.335 adds /claude-api harness-audit, which flags harness code written for older models (loop limits, sub-agents, context management, injected reminders) and proposes fixes as a diff.",
+    "Worth running on your own agent wrappers to see which workarounds still help."
+   ],
+   "published": "2026-12-08T15:49:43Z",
+   "score": 5,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests",
+   "topic": "claude-code",
+   "url": "https://thenewstack.io/anthropic-claude-harness-audit/"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "dd3a1b886cd8518b",
+   "kind": "article",
+   "lang": null,
+   "points": [
+    "Anthropic has added support for Workload Authorization Grant (WAG), an OAuth-based draft standard that lets autonomous agents authenticate with their own identities.",
+    "Each agent can be revoked on its own after an incident, without breaking other agents that share an MCP server.",
+    "The IETF is still considering the draft for adoption; the call for adoption closes on December 21."
+   ],
+   "published": "2026-12-08T22:55:44Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Anthropic wants to kill shared API keys — and give AI agents their own identities",
+   "topic": "agents",
+   "url": "https://thenewstack.io/anthropic-agent-identity-wag/"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "889eea4075189bb2",
+   "kind": "article",
+   "lang": null,
+   "points": [
+    "The article traces the software factory idea from 1976 to the 2026 Ralph loops and loop engineering used with coding agents.",
+    "It asks what a pragmatic agent-driven software factory looks like and whether teams need one.",
+    "The newsletter also promotes an event, which is not relevant to the content."
+   ],
+   "published": "2026-12-08T16:59:28Z",
+   "score": 4,
+   "source": "pragmatic",
+   "source_name": "The Pragmatic Engineer",
+   "title": "What’s a “software factory” anyway?",
+   "topic": "practices",
+   "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "33a1549b801366d3",
+   "kind": "article",
+   "lang": null,
+   "points": [
+    "Ringleader is a free Mac and Windows app that runs Claude Code, Codex and other agents side by side in isolated Linux VMs.",
+    "The VMs run on the laptop or in a company's AWS, GCP or Azure account, and API keys stay outside the VM.",
+    "Developers can check agent status from a phone browser."
+   ],
+   "published": "2026-12-08T16:36:12Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Ringleader helps you safely wrangle your AI agents from your smartphone",
+   "topic": "tools",
+   "url": "https://thenewstack.io/ringleader-ai-agent-workstations/"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "48bed20d17443b0b",
+   "kind": "article",
+   "lang": null,
+   "points": [
+    "Meta's Muse Ember 1.1 scores higher on agentic coding benchmarks than 1.0 and costs 30% less, with no extra charge for long prompts.",
+    "Pricing after December 15 is $0.07 per million input tokens and $0.35 per million output tokens; it is free until then.",
+    "It is available through the Meta Model API and several platforms, including OpenRouter and Vercel, and Meta positions it for subagents."
+   ],
+   "published": "2026-12-08T16:11:40Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Meta’s cheapest AI model just got 30% cheaper",
+   "topic": "models",
+   "url": "https://thenewstack.io/muse-ember-price-cut/"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "0c057836b23fabf4",
+   "kind": "article",
+   "lang": null,
+   "points": [
+    "The article argues that verification, not code writing, is now the bottleneck when AI coding agents produce changes.",
+    "It proposes an inner loop owned by the agent (type checks, lint, unit and targeted integration tests, browser checks) that runs on every change.",
+    "An outer CI loop runs full suites before merge, and the agent hands off to human review only after its own checks pass."
+   ],
+   "published": "2026-12-08T14:00:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "AI coding agents are forcing us to automate verification",
+   "topic": "practices",
+   "url": "https://thenewstack.io/automate-ai-agent-verification/"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "12001b3b8cecddf3",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "OpenAI, Microsoft, Nvidia and Notion propose shared formats for agent context: knowledge bases, plugins, skills, instructions and documents.",
+    "The initiative builds on MCP, AGENTS.md, Agent Skills and Agent Plugins, so a team could switch agents without retraining them on its codebase.",
+    "Chat history, agent memory and personalization data stay inside each platform."
+   ],
+   "published": "2026-12-08T07:59:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "OpenAI, Microsoft, Nvidia и Notion сделают ИИ-агентов совместимыми",
+   "topic": "agents",
+   "url": "https://devby.io/news/openai-microsoft-nvidia-i-notion-sdelaut-ii-agentov-sovmestimymi"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "ea42761fd10143af",
+   "kind": "article",
+   "lang": null,
+   "points": [
+    "Robert Wittams used Opus 5.5 to convert the Cohere Transcript 2 Nano model to ONNX and quantize it to 4 bits.",
+    "The model shrinks from 933 MB to about 290 MB and runs real-time transcription in a browser, including Mobile Safari.",
+    "A Hugging Face Spaces demo is available."
+   ],
+   "published": "2026-12-08T22:38:00Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "Earshot: speech to text that stays on your device",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "32a73805d6620782",
+   "kind": "article",
+   "lang": null,
+   "points": [
+    "OpenAI describes using Codex to coordinate its response to critical vulnerabilities across its software products.",
+    "The agent is used to assess risk and test defenses before patches are available.",
+    "The source is a short summary, so the workflow details are limited."
+   ],
+   "published": "2026-12-08T18:00:00Z",
+   "score": 3,
+   "source": "openai",
+   "source_name": "OpenAI",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "topic": "agents",
+   "url": "https://openai.com/index/vulnerability-response-with-ai"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "250573c39c7c3df8",
+   "kind": "article",
+   "lang": null,
+   "points": [
+    "Apify CEO Jan Čurn discusses how agents pay for tools per call, citing x402 and the Machine Payments Protocol.",
+    "The talk covers designing tools for agents with MCP and plain-text interfaces, and how pricing works when the cost of a job is unknown."
+   ],
+   "published": "2026-12-08T16:00:00Z",
+   "score": 3,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+   "topic": "agents",
+   "url": "https://latent.space/p/apify/"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "31f4ffaf2bed2a17",
+   "kind": "article",
+   "lang": null,
+   "points": [
+    "Google tripled rate limits on paid tiers for Gemini Decision 1 after a developer reported Tier 1 throttling stretched an eval suite from 52 seconds to 15 minutes.",
+    "Other models such as Gemini Neon and Carbon, and Antigravity, are not covered by the change."
+   ],
+   "published": "2026-12-08T15:38:52Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Google triples Gemini Decisions API rate limits",
+   "topic": "models",
+   "url": "https://thenewstack.io/gemini-decisions-limit-triples/"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "bf2cfc9bf99be018",
+   "kind": "article",
+   "lang": null,
+   "points": [
+    "Parallel, Perplexity, Exa and Epochal offer archived-web search with a date cutoff, so agents can answer time-bound questions without seeing later pages.",
+    "A grader can score answers against what actually happened, and those scores can serve as a reward signal for forecasting post-training.",
+    "Parallel's Lookback API exposes this as point-in-time search of Search and Extract results."
+   ],
+   "published": "2026-12-08T15:00:00Z",
+   "score": 3,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+   "topic": "research",
+   "url": "https://latent.space/p/time-travel/"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "7f54199f24ceec73",
+   "kind": "article",
+   "lang": null,
+   "points": [
+    "Ai2 published a blog post about SPECTER3, an embedding model for scientific search and patent retrieval.",
+    "The text available here contains only the title, so model details, benchmarks and licensing are unverified."
+   ],
+   "published": "2026-12-08T20:06:21Z",
+   "score": 2,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "topic": "models",
+   "url": "https://huggingface.co/blog/allenai/specter3"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "9e46330342238841",
+   "kind": "article",
+   "lang": null,
+   "points": [
+    "Agent work between model calls, such as tool calls and state tracking, can run on CPUs instead of GPUs.",
+    "The suggested method is to benchmark a stateless API on x86 and on Google Axion VMs, then compare latency and cost."
+   ],
+   "published": "2026-12-08T16:14:48Z",
+   "score": 2,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Which AI agent tasks need a GPU? Google Cloud and Arm make the case for Axion CPUs",
+   "topic": "practices",
+   "url": "https://thenewstack.io/google-axion-cpu-agents/"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "88d5387b9160d5d7",
+   "kind": "article",
+   "lang": null,
+   "points": [
+    "A commentary on Donald Knuth's Christmas lecture about his encounters with LLMs, ending with Claude.",
+    "Mostly a reflective account from a reader of Knuth's work, with limited concrete technique."
+   ],
+   "published": "2026-12-08T14:48:53Z",
+   "score": 2,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "topic": "practices",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "ec40965561eed537",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Личный опыт: джуниор-маркетолог в Lindy автоматизировала работу отдела с помощью около 23 специализированных ИИ-агентов в Claude Code.",
+    "Агенты берут на себя монтаж подкастов, анализ конкурентов, оценку изменений на сайте и генерацию рекламных материалов."
+   ],
+   "published": "2026-12-08T14:00:00Z",
+   "score": 2,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "«Заберите у меня Claude — и я никто»: как 23-летний джун заменила целый отдел",
+   "topic": "practices",
+   "url": "https://devby.io/news/zaberite-u-menya-claude-i-ya-nikto-kak-23-letnii-dzhun-zamenila-tselyi-otdel"
+  },
+  {
+   "added": "2026-12-09T05:40:07Z",
+   "also": [],
+   "id": "cc87b25e86111816",
+   "kind": "article",
+   "lang": null,
+   "points": [
+    "OpenAI's customer story on Perplexity says its users complete complex tasks with GPT-6 Astra and GPT-6 Sol.",
+    "Perplexity's engineers build software with Codex and Daybreak, but the excerpt does not describe the setup."
+   ],
+   "published": "2026-12-08T08:00:00Z",
+   "score": 2,
+   "source": "openai",
+   "source_name": "OpenAI",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "topic": "tools",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+  }
+ ],
+ "merged": [],
+ "new": 42,
+ "skipped_unjudged": 3033
+}

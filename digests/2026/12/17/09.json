@@ -1,0 +1,74 @@
+{
+ "cost_usd": 0.0044,
+ "dropped": [
+  {
+   "reason": "Legal and piracy news about a shadow library shutdown; not practitioner",
+   "source": "dev.by",
+   "title": "«Вероятно, это конец»: крупнейшая пиратская библиотека объявила о закрытии",
+   "url": "https://devby.io/news/veroyatno-eto-konets-krupneishaya-piratskaya-biblioteka-obyavila-o-zakrytii"
+  },
+  {
+   "reason": "Hiring market and candidate statistics; not practitioner AI news",
+   "source": "dev.by",
+   "title": "Сеньоры демпингуют. Компания раскрыла статистику мидл-вакансии с 500+ откликов за три дня",
+   "url": "https://devby.io/news/500-otklikov-za-4-dnya"
+  },
+  {
+   "reason": "Biotech company podcast; no developer-usable takeaway",
+   "source": "Latent Space",
+   "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+   "url": "https://latent.space/p/dyno/"
+  },
+  {
+   "reason": "Customer marketing story with little developer-usable detail",
+   "source": "OpenAI",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 3102,
+ "generated": "2026-12-17T09:39:07Z",
+ "hour": "2026-12-17T09:00Z",
+ "kept": [
+  {
+   "added": "2026-12-17T09:39:07Z",
+   "also": [],
+   "id": "5a93c467a1ebba04",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Исследователи из Национального университета Сингапура и ETH Zurich создали бенчмарк MemCtrl для проверки управления памятью ИИ-ассистентов.",
+    "В эксперименте ChatGPT после просьбы забыть персональные данные использовал их в новом чате в 16 из 24 полей административных форм.",
+    "Тестировались также Claude и шесть систем памяти для агентов, включая mem0, MemOS и Letta."
+   ],
+   "published": "2026-12-17T09:29:00Z",
+   "score": 3,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "«Забудь это» не работает: ChatGPT и Claude используют данные, которые обещали забыть",
+   "topic": "research",
+   "url": "https://devby.io/news/zabud-eto-ne-rabotaet-chatgpt-i-claude-ispolzuut-dannye-kotorye-obeschali-zabyt"
+  }
+ ],
+ "merged": [
+  {
+   "into": "f66b774f47e93ae6",
+   "source": "Latent Space",
+   "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity"
+  },
+  {
+   "into": "f66b774f47e93ae6",
+   "source": "dev.by",
+   "title": "Google выпустила ИИ-модель для кибербезопасности. За 48 часов она нашла 100+ уязвимостей нулевого дня"
+  }
+ ],
+ "new": 7,
+ "skipped_unjudged": 0
+}

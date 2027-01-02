@@ -1,0 +1,45 @@
+{
+ "cost_usd": 0.002,
+ "dropped": [
+  {
+   "reason": "Prediction essay with no concrete practical content.",
+   "source": "Steve Yegge",
+   "title": "Meet the Yes-No Machine",
+   "url": "https://steve-yegge.medium.com/meet-the-yes-no-machine-62c8fa57ea01?source=rss-c1ec701babb7------2"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2027-01-01T19:07:18Z",
+ "hour": "2027-01-01T19:00Z",
+ "kept": [
+  {
+   "added": "2027-01-01T19:07:18Z",
+   "also": [],
+   "id": "db803f57c7400d67",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A bug in OpenAI's Codex desktop app, introduced in June, sent raw Git diffs to OpenAI's servers even for users who had disabled analytics. The diffs included changes to untracked files.",
+    "In a test, seven fake credentials planted in an untracked file all appeared in the transmitted data, so developers should consider whether their own secrets could have left their machines.",
+    "OpenAI says it is deleting the collected data and will not keep a record of its contents, so affected users cannot check what was sent."
+   ],
+   "published": "2027-01-01T18:18:05Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer",
+   "topic": "tools",
+   "url": "https://thenewstack.io/openai-codex-analytics-bug/"
+  }
+ ],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 0
+}

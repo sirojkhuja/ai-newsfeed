@@ -1,0 +1,45 @@
+{
+ "cost_usd": 0.0022,
+ "dropped": [
+  {
+   "reason": "Novelty benchmark on sex biomechanics; no developer takeaway",
+   "source": "dev.by",
+   "title": "Какой ИИ лучше разбирается в сексе? На GitHub появился специальный бенчмарк",
+   "url": "https://devby.io/news/kakoi-ii-luchshe-razbiraetsya-v-sekse-na-github-poyavilsya-spetsialnyi-benchmark"
+  },
+  {
+   "reason": "Personal essay about layoffs and holidays; not AI news",
+   "source": "dev.by",
+   "title": "«Какое-то мракобесие на рынке. Разве в 2027 станет лучше?» Почему айтишница не будет отмечать Новый год",
+   "url": "https://devby.io/news/tvoritsya-kakoe-to-mrakobesie-razve-v-2027-stanet-luchshe-pochemu-qa-ne-hochet-otmechat-novyi-god-1797598587"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2298,
+ "generated": "2026-12-25T10:17:31Z",
+ "hour": "2026-12-25T10:00Z",
+ "kept": [
+  {
+   "added": "2026-12-25T10:17:31Z",
+   "also": [],
+   "id": "48af5c76d4091d5e",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "До 4 января у платных подписок Pro, Max, Ultra, Team и Enterprise примерно вдвое больше использования Claude без доплаты.",
+    "Пятичасовые и недельные лимиты расходуются вдвое медленнее. Акция распространяется и на Claude Code."
+   ],
+   "published": "2026-12-25T09:15:00Z",
+   "score": 5,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "«Один из самых жестоких рождественских подарков»: Anthropic удвоила лимиты Claude, теперь разрабы не спят сутками",
+   "topic": "anthropic",
+   "url": "https://devby.io/news/odin-iz-samyh-zhestokih-rozhdestvenskih-podarkov-anthropic-udvoila-limity-claude-teper-razraby-ne-spyat-sutkami"
+  }
+ ],
+ "merged": [],
+ "new": 3,
+ "skipped_unjudged": 0
+}

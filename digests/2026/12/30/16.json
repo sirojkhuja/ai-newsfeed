@@ -1,0 +1,83 @@
+{
+ "cost_usd": 0.0019,
+ "dropped": [
+  {
+   "reason": "Geopolitics and space news about Starlink; no AI or software content",
+   "source": "dev.by",
+   "title": "Кремль угрожал Starlink за помощь Украине. Между тем Маск собрался строить аналог для Луны",
+   "url": "https://devby.io/news/kreml-ugrozhal-starlink-za-pomosch-ukraine-mezhdu-tem-mask-sobralsya-stroit-analog-dlya-luny"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-30T16:07:39Z",
+ "hour": "2026-12-30T16:00Z",
+ "kept": [
+  {
+   "added": "2026-12-30T16:07:39Z",
+   "also": [],
+   "id": "edee93f30c089247",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "GitHub's most-read 2026 posts cover the Copilot SDK for adding tool-using agents to your own app.",
+    "GitHub Agentic Workflows runs a coding agent in GitHub Actions for recurring jobs such as issue triage and docs upkeep.",
+    "Posts describe agentic memory shared across Copilot coding agent, CLI and code review, and Rubber Duck, where a model from another family reviews the first model's work."
+   ],
+   "published": "2026-12-30T16:00:00Z",
+   "score": 4,
+   "source": "github-blog",
+   "source_name": "GitHub Blog",
+   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+   "topic": "agents",
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+  },
+  {
+   "added": "2026-12-30T16:07:39Z",
+   "also": [],
+   "id": "f53b2d8db94d92da",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Open-weight models rose sharply on Vercel's AI Gateway, from 7% to 62% of token volume in the reported period.",
+    "Meta's Muse Glimmer 1.5 runs on a 32GB Mac and is compared with Claude Haiku 5.5 by Meta's own benchmarks.",
+    "A 26B reasoning model was reportedly shrunk to 4.8GB, small enough for a basic MacBook Air."
+   ],
+   "published": "2026-12-30T16:00:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "In 2027, more AI will run on your laptop",
+   "topic": "models",
+   "url": "https://thenewstack.io/ai-models-predictions-2027/"
+  },
+  {
+   "added": "2026-12-30T16:07:39Z",
+   "also": [],
+   "id": "1f2f7e4fefb5aa93",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "The article argues the key 2027 question is how much agent-produced work teams can safely accept without a human reading every change.",
+    "It cites a working paper estimating agent adoption raised commits by 240% but releases by only 30%.",
+    "It warns that agents can write tests that confirm their own wrong assumptions, so review and verification need to be designed in."
+   ],
+   "published": "2026-12-30T15:30:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Why the most successful software factories in 2027 will be dim",
+   "topic": "practices",
+   "url": "https://thenewstack.io/dim-software-factories-2027/"
+  }
+ ],
+ "merged": [],
+ "new": 4,
+ "skipped_unjudged": 0
+}

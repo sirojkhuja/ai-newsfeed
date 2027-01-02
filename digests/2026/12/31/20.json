@@ -1,0 +1,18 @@
+{
+ "cost_usd": 0.0,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-31T20:07:17Z",
+ "hour": "2026-12-31T20:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 0,
+ "skipped_unjudged": 0
+}

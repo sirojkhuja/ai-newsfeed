@@ -1,0 +1,277 @@
+{
+ "cost_usd": 0.0095,
+ "dropped": [
+  {
+   "reason": "Executive strategy interview; no practical tool or technique.",
+   "source": "The New Stack",
+   "title": "Why JetBrains is betting on a future beyond the IDE",
+   "url": "https://thenewstack.io/jetbrains-ai-technical-debt/"
+  },
+  {
+   "reason": "Business and ROI interviews; no practical technique.",
+   "source": "The New Stack",
+   "title": "Tokens, trust and ROI: Business lessons from 11 tech leaders on AI",
+   "url": "https://thenewstack.io/tokens-trust-roi-ai/"
+  },
+  {
+   "reason": "Static code analysis guide with no AI angle.",
+   "source": "GitHub Blog",
+   "title": "Adding custom CodeQL queries to Code Scanning",
+   "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+  },
+  {
+   "reason": "Consumer complaints about Duolingo's AI changes; no developer content.",
+   "source": "dev.by",
+   "title": "600 дней учил итальянский и не могу связать двух слов: пользователей Duolingo бесит внедрение ИИ",
+   "url": "https://devby.io/news/600-dnei-uchil-italyanskii-i-ne-mogu-svyazat-dvuh-slov-polzovatelei-duolingo-besit-vnedrenie-ii"
+  },
+  {
+   "reason": "Marketing plugin for ChatGPT; aimed at marketers, not developers.",
+   "source": "OpenAI",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2284,
+ "generated": "2026-12-18T19:42:47Z",
+ "hour": "2026-12-18T19:00Z",
+ "kept": [
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "d9bda5b795b431bc",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "METR had four open source maintainers review 296 AI-generated pull requests; about half were rejected despite passing SWE-bench Verified.",
+    "The article recommends measuring how often each model's code is merged and what it costs, using your own repositories.",
+    "Review rounds, time spent on revisions and adherence to team standards are proposed as the metrics to track."
+   ],
+   "published": "2026-12-18T18:00:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "How to choose the best coding LLM for your team",
+   "topic": "practices",
+   "url": "https://thenewstack.io/choose-best-coding-llm/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "0d6596e9ff6ce57d",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Google launched Gemini Helium at $1.50 per million input and $7.50 per million output tokens, with a 1M-token context window, the same as Hydrogen.",
+    "Google says Helium reaches Hydrogen's best intelligence score with more than 40% fewer output tokens at default thinking.",
+    "It adds back a minimal thinking level for routing and labeling jobs, and is positioned as a sub-agent model under a larger planner model."
+   ],
+   "published": "2026-12-18T16:53:08Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Google’s Gemini Helium arrives 5 weeks after Hydrogen: same price, better benchmarks, fewer tokens",
+   "topic": "models",
+   "url": "https://thenewstack.io/google-gemini-helium-model/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "5f03231128f5608e",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "DeepSeek-V4.1-Flash-1214 replaced 1017 on the DeepSeek API; 1017 remains available as open weights from hosting companies.",
+    "The author wrote new tests on SQLGlot code and ran 1214, 1017 and Haiku 5.5 on them, comparing scores, tokens, cost and time.",
+    "1017 ran through OpenRouter on Fireworks, so its cost and time are not directly comparable with the other two."
+   ],
+   "published": "2026-12-18T16:30:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost",
+   "topic": "models",
+   "url": "https://thenewstack.io/deepseek-v4-1-flash-1214-vs-claude-haiku-5-5/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "c9345b2a966765c4",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI launched GPT-6.3 Astra less than three weeks after GPT-6.2 Astra and says it beats Fable 5.2 on Terminal-Bench 4.1 at about one-tenth of the cost per task.",
+    "The author reused three tests: a 14-stage release pipeline with safeguards, rebuilding eight features under house rules, and fixing 13 bugs in SQLGlot.",
+    "On the release pipeline test, GPT-6.3 Astra scored 87."
+   ],
+   "published": "2026-12-18T15:37:15Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost",
+   "topic": "models",
+   "url": "https://thenewstack.io/gpt-6-3-astra-vs-claude-fable-5-2/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [
+    {
+     "source_name": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    }
+   ],
+   "id": "16a7f88c432703a2",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI released GPT-Live-1.2 with full-duplex audio and video over one WebRTC connection.",
+    "A speech_eagerness parameter controls how quickly the model interjects during a conversation.",
+    "Interrupting the voice model does not stop a backend task, so the application must decide whether to cancel it."
+   ],
+   "published": "2026-12-18T18:10:53Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
+   "topic": "models",
+   "url": "https://thenewstack.io/openai-gpt-live-video/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "b060433a3bc04a57",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Databricks open-sourced an initial implementation of Unity Ontology, a governed context layer formerly called Genie Ontology.",
+    "Genie is connected to product usage data and Slack, and correlates business data with conversations to draft follow-ups."
+   ],
+   "published": "2026-12-18T17:59:00Z",
+   "score": 3,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+   "topic": "tools",
+   "url": "https://latent.space/p/databricks-unity-ontology/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [
+    {
+     "source_name": "OpenAI",
+     "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    }
+   ],
+   "id": "a02d95410808f71d",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI's Intelligent UI lets ChatGPT compose interactive interfaces for each answer, instead of using prebuilt components or slow HTML.",
+    "The article covers the limits of Markdown and HTML for responses and the engineering tradeoffs behind the new response format."
+   ],
+   "published": "2026-12-18T17:00:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI",
+   "topic": "tools",
+   "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "5a77f8cdd42ca010",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Rattle is a Rust-like, dependently typed language where functions carry requires and ensures contracts that are proved over its MIR.",
+    "The compiler lowers MIR to x86 Linux through backends that must prove they preserve program semantics; the frontend is trusted.",
+    "The repository states it is a research preview, not maintained, not accepting contributions, and not security audited."
+   ],
+   "published": "2026-12-18T16:15:01Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Anthropic's Rattle Language",
+   "topic": "research",
+   "url": "https://github.com/anthropics/rattle"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "d31d51b5c60cc32a",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Aiven's AI bill more than doubled over one summer while the price per token fell, because agents ran frontier models for routine work.",
+    "The approach keeps research and planning on frontier models and moves tasks such as reading files and running tests to open-weight models.",
+    "A harder case is a job that looks routine at first but becomes complex quickly."
+   ],
+   "published": "2026-12-18T16:11:27Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "How Aiven’s heaviest AI users cut their spending by 80%",
+   "topic": "practices",
+   "url": "https://thenewstack.io/aiven-ai-token-costs-open-weight-models/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "c367851d429143ec",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "AI costs split into tokens and inference requests, GPU consumption, and surrounding work such as embeddings, retrieval and orchestration.",
+    "A runaway retry loop can multiply token use, and provider reports cannot show which app or agent caused it without tags."
+   ],
+   "published": "2026-12-18T16:00:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Cost observability is the missing link between your AI pipeline and your CFO",
+   "topic": "practices",
+   "url": "https://thenewstack.io/ai-cost-observability-cfo/"
+  },
+  {
+   "added": "2026-12-18T19:42:47Z",
+   "also": [],
+   "id": "8fff96b7d4825e00",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Atlassian describes how Jira connects specs and team decisions to Claude Code, Codex and Cursor, and how Teamwork Graph selects context for one issue.",
+    "The episode cites DX data showing AI's share of merged code reached 70% in October, and asks how much of that code survived.",
+    "It also covers code review costs and which change types can skip human review."
+   ],
+   "published": "2026-12-18T15:00:00Z",
+   "score": 3,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+   "topic": "practices",
+   "url": "https://latent.space/p/atlassian/"
+  }
+ ],
+ "merged": [
+  {
+   "into": "cd67d157db7cff57",
+   "source": "The New Stack",
+   "title": "Perplexity’s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark"
+  },
+  {
+   "into": "a02d95410808f71d",
+   "source": "OpenAI",
+   "title": "How we built Intelligent UI in ChatGPT"
+  },
+  {
+   "into": "16a7f88c432703a2",
+   "source": "OpenAI",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video"
+  }
+ ],
+ "new": 19,
+ "skipped_unjudged": 0
+}

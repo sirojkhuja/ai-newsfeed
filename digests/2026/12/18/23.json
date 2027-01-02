@@ -1,0 +1,140 @@
+{
+ "cost_usd": 0.0107,
+ "dropped": [
+  {
+   "reason": "Datasette data-import plugins with no AI angle.",
+   "source": "Simon Willison",
+   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+   "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+  },
+  {
+   "reason": "Release note for a data-import plugin with no AI angle.",
+   "source": "Simon Willison",
+   "title": "datasette-import-from-url 0.1a1",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
+  },
+  {
+   "reason": "Release note for a data-search plugin with no AI angle.",
+   "source": "Simon Willison",
+   "title": "datasette-open-data-search 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"
+  },
+  {
+   "reason": "Pyodide wheel packaging for a JSON parser; no AI angle.",
+   "source": "Simon Willison",
+   "title": "ijson-pyodide 3.6.0.post1",
+   "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+  },
+  {
+   "reason": "Local dev helper plugin with no AI angle.",
+   "source": "Simon Willison",
+   "title": "datasette-unsafe-root-for-all 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2286,
+ "generated": "2026-12-18T23:37:35Z",
+ "hour": "2026-12-18T23:00Z",
+ "kept": [
+  {
+   "added": "2026-12-18T23:37:35Z",
+   "also": [],
+   "id": "673d1ec28202082a",
+   "kind": "release",
+   "lang": null,
+   "points": [
+    "Skills that come from MCP servers are now generally available to everyone.",
+    "Press `ctrl+x d` to deny a blocked site or command and move straight to your next prompt."
+   ],
+   "published": "2026-12-18T20:34:55Z",
+   "release": {
+    "changed": [
+     "Auto mode now sees your `permissions.deny` rules, so it runs into blocked actions less often.",
+     "Some `mcp_tool` hooks now block their action when their server drops; add `\"onFailure\": \"continue\"` to let it go ahead.",
+     "User settings for `disableAllHooks` and `disableSkillShellExecution` now override a project's `.claude/settings.json`, but not `settings.local.json`."
+    ],
+    "enterprise_count": 14,
+    "fixes": [
+     "Claude no longer overwrites your saved edits to a file after you @-mention other lines in it.",
+     "`/rewind` no longer overwrites or deletes files that only an earlier conversation edited, after `/resume`.",
+     "Claude Code now reconnects to HTTP MCP servers that reply 'Invalid session ID' after a restart."
+    ],
+    "new": [
+     "Skills that come from MCP servers are now generally available to everyone.",
+     "Press `ctrl+x d` to deny a blocked site or command and move straight to your next prompt.",
+     "In `claude -p` JSON output, `earlier_results` now holds earlier turns' answers when background work starts a new turn."
+    ],
+    "other_count": 112,
+    "versions": [
+     "2.1.353"
+    ]
+   },
+   "score": 5,
+   "source": "claude-code",
+   "source_name": "Claude Code",
+   "title": "Claude Code 2.1.353",
+   "topic": "claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+  },
+  {
+   "added": "2026-12-18T23:37:35Z",
+   "also": [],
+   "id": "6ee7c6d9390c0362",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Meta released Muse Glimmer 1.5, a 30B dense open-weight model under Apache 2.0 that runs on a single RTX 4090 or a 32GB M4/M5 Mac.",
+    "Meta reports 74.1 on DeepSWE 1.1, up from 4.4 for Glimmer 1.0, and places its coding results near Claude Haiku 5.5 on the benchmarks it published.",
+    "Weights are on Hugging Face in full precision and two 4-bit quantized versions. The model accepts image and video input."
+   ],
+   "published": "2026-12-18T21:00:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
+   "topic": "models",
+   "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/"
+  },
+  {
+   "added": "2026-12-18T23:37:35Z",
+   "also": [],
+   "id": "7937d54a3be5daec",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI measured how often its researchers can identify decisions Codex made when designing experiments. Codex's research design decisions rose 16x from April to November.",
+    "For the decisions researchers rated most important, they identified the agent's actual choice 51% of the time, against a 33% random baseline."
+   ],
+   "published": "2026-12-18T11:30:00Z",
+   "score": 3,
+   "source": "openai",
+   "source_name": "OpenAI",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "topic": "research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research"
+  },
+  {
+   "added": "2026-12-18T23:37:35Z",
+   "also": [],
+   "id": "d89c0cd582d77935",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenAI models wrote a numerically accurate Kimi-K3 Gated MLA kernel for Etched hardware from documentation alone, optimized to 97% of roofline in 28 hours.",
+    "On an already optimized Kimi-K3 implementation, the models raised prefill throughput per chip by 14.2%."
+   ],
+   "published": "2026-12-18T00:00:00Z",
+   "score": 3,
+   "source": "openai",
+   "source_name": "OpenAI",
+   "title": "From better models to faster inference with Etched",
+   "topic": "practices",
+   "url": "https://openai.com/index/faster-inference-with-etched"
+  }
+ ],
+ "merged": [],
+ "new": 9,
+ "skipped_unjudged": 0
+}

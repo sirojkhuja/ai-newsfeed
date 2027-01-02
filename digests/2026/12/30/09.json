@@ -1,0 +1,25 @@
+{
+ "cost_usd": 0.0015,
+ "dropped": [
+  {
+   "reason": "Security breach news about Google's Gemini code theft; no developer-usable tool or practice",
+   "source": "dev.by",
+   "title": "Хакер украл исходный код двух ИИ-моделей Gemini. Такого раньше не было",
+   "url": "https://devby.io/news/haker-ukral-ishodnyi-kod-dvuh-ii-modelei-gemini-takogo-ranshe-ne-bylo"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-30T09:07:29Z",
+ "hour": "2026-12-30T09:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

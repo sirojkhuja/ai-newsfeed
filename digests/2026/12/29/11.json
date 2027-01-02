@@ -1,0 +1,38 @@
+{
+ "cost_usd": 0.001,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-29T11:07:22Z",
+ "hour": "2026-12-29T11:00Z",
+ "kept": [
+  {
+   "added": "2026-12-29T11:07:22Z",
+   "also": [],
+   "id": "78a95a6e23d4ef34",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "OpenAI добавила в Codex Cloud интерактивный предпросмотр iPhone- и iPad-приложений: агент пишет код и показывает работающую версию рядом с чатом, без Mac и Xcode.",
+    "Предпросмотр работает в браузере и поддерживает только часть SwiftUI. Для сборки, подписи и установки нативного приложения по-прежнему нужен Mac с Xcode.",
+    "Функция доступна подписчикам ChatGPT Plus, Pro и Business с доступом к Codex Cloud."
+   ],
+   "published": "2026-12-29T10:15:00Z",
+   "score": 3,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Codex научился создавать и тестировать iOS-приложения прямо на iPhone",
+   "topic": "tools",
+   "url": "https://devby.io/news/codex-nauchilsya-sozdavat-i-testirovat-ios-prilozheniya-pryamo-na-iphone"
+  }
+ ],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

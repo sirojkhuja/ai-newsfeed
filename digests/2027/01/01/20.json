@@ -1,0 +1,25 @@
+{
+ "cost_usd": 0.0007,
+ "dropped": [
+  {
+   "reason": "Personal retrospective on 2019 advice; no AI tool or practice",
+   "source": "dev.by",
+   "title": "«Бери недвигу». Дали советы самим себе в 2019-й — проверьте, есть актуальные",
+   "url": "https://devby.io/news/sovety-iz-2019"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2027-01-01T20:07:17Z",
+ "hour": "2027-01-01T20:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

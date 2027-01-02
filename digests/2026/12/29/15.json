@@ -1,0 +1,45 @@
+{
+ "cost_usd": 0.002,
+ "dropped": [
+  {
+   "reason": "Stolen AI account black market; security news without practical takeaway",
+   "source": "dev.by",
+   "title": "«Хочется просто закрыть компанию»: взрывной рост цен на ИИ породил чёрный рынок краденых аккаунтов",
+   "url": "https://devby.io/news/hochetsya-prosto-zakryt-kompaniu-vzryvnoi-rost-tsen-na-ii-porodil-chyornyi-rynok-kradenyh-akkauntov"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "TimeoutError: The read operation timed out",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-29T15:07:47Z",
+ "hour": "2026-12-29T15:00Z",
+ "kept": [
+  {
+   "added": "2026-12-29T15:07:47Z",
+   "also": [],
+   "id": "b864ae93b06b17c0",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Microsoft Research Asia представила SMAT: команда ИИ-агентов для программирования работает без центрального оркестратора. Агенты сами назначают задачи, подключают или отключают коллег и правят общий контекст.",
+    "На бенчмарке ProgramBench команды SMAT в среднем прошли 73,05% скрытых тестов против 64,14% у фиксированной команды из 32 агентов, при этом стоили примерно на 43% дешевле.",
+    "Похожие результаты, по данным статьи, получены на SWE-sweep и Terminal-Bench 4.1."
+   ],
+   "published": "2026-12-29T14:53:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Microsoft: ИИ-агенты работают лучше и почти вдвое дешевле, если из команды убрать «начальника»",
+   "topic": "agents",
+   "url": "https://devby.io/news/microsoft-ii-agenty-rabotaut-luchshe-i-pochti-vdvoe-deshevle-esli-iz-komandy-ubrat-nachalnika"
+  }
+ ],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 0
+}

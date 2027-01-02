@@ -1,0 +1,50 @@
+{
+ "cost_usd": 0.0021,
+ "dropped": [
+  {
+   "reason": "Research-integrity story about suspicious papers; no developer takeaway",
+   "source": "dev.by",
+   "title": "ИИ нашёл сотни научных статей, в которых применялся генератор случайных чисел",
+   "url": "https://devby.io/news/ii-nashel-sotni-nauchnyh-statei-v-kotoryh-primenyalsya-generator-sluchainyh-chisel"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-29T13:07:28Z",
+ "hour": "2026-12-29T13:00Z",
+ "kept": [
+  {
+   "added": "2026-12-29T13:07:28Z",
+   "also": [],
+   "id": "ecbf5626ec6b219f",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Джеймс Пейн, фрилансер и бывший главный инженер Checkatrade, говорит, что перестал смотреть в код: он выпускает продукты через Claude Code и проверяет, работает ли результат.",
+    "Компании строят «программные фабрики», где агенты ведут задачу от текстового описания до релиза, а люди вмешиваются только в рискованных случаях."
+   ],
+   "published": "2026-12-29T12:55:00Z",
+   "score": 3,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "«Больше не смотрю в код»: в 2026 году ИИ-агенты изменили программирование. Вот что ждёт в 2027-м",
+   "topic": "practices",
+   "url": "https://devby.io/news/v-2026-godu-ii-agenty-izmenili-programmirovanie-vot-chto-zhdyot-v-2027-m"
+  }
+ ],
+ "merged": [
+  {
+   "into": "b5370b29243f86e2",
+   "source": "Hacker News",
+   "title": "Anthropic removes Claude feature that silently scanned your devices"
+  },
+  {
+   "into": "b5370b29243f86e2",
+   "source": "Hacker News",
+   "title": "Anthropic under fire for hoovering up metadata on Claude users"
+  }
+ ],
+ "new": 4,
+ "skipped_unjudged": 0
+}

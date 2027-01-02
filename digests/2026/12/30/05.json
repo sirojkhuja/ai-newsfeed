@@ -1,0 +1,20 @@
+{
+ "cost_usd": 0.0016,
+ "dropped": [
+  {
+   "reason": "Career survey of IT employers; no practitioner AI content.",
+   "source": "dev.by",
+   "title": "«Когда-то мне было хорошо в EPAM». Где (не) хотят работать в 2027",
+   "url": "https://devby.io/news/fantazii-aitishnikov-o-rabote-i-ne-tolko"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-30T05:07:22Z",
+ "hour": "2026-12-30T05:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

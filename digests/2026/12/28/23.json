@@ -1,0 +1,38 @@
+{
+ "cost_usd": 0.0011,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-28T23:07:23Z",
+ "hour": "2026-12-28T23:00Z",
+ "kept": [
+  {
+   "added": "2026-12-28T23:07:23Z",
+   "also": [],
+   "id": "b21333ec0de91609",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Boris Cherny, creator of Claude Code, had Claude review the project's bug history and write CI checks meant to prevent past bugs and regressions.",
+    "The checks favor simple mechanisms such as type checks and lint rules, which run on every pull request in the existing CI pipeline without extra inference cost.",
+    "On the Claude Code codebase, Claude reached roughly 30–40% prevention after an overnight run, short of the 90% target."
+   ],
+   "published": "2026-12-28T22:18:29Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
+   "topic": "practices",
+   "url": "https://thenewstack.io/claude-generated-ci-checks/"
+  }
+ ],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

@@ -1,0 +1,25 @@
+{
+ "cost_usd": 0.0008,
+ "dropped": [
+  {
+   "reason": "Criminal fraud case about a Tesla dealer; not AI, not practitioner news",
+   "source": "dev.by",
+   "title": "Беларуса, который продавал Tesla в Москве, арестовали там за мошенничество",
+   "url": "https://devby.io/news/belarusa-kotoryi-prodaval-tesla-v-moskve-arestovali-tam-za-moshennichestvo"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-30T20:07:21Z",
+ "hour": "2026-12-30T20:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

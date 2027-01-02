@@ -1,0 +1,18 @@
+{
+ "cost_usd": 0.0,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "source": "karpathy-yt"
+  }
+ ],
+ "fetched": 2284,
+ "generated": "2027-01-01T07:07:21Z",
+ "hour": "2027-01-01T07:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 0,
+ "skipped_unjudged": 0
+}

@@ -1,0 +1,44 @@
+{
+ "cost_usd": 0.0019,
+ "dropped": [
+  {
+   "reason": "Podcast of forward-looking predictions; opinion without concrete practical takeaway",
+   "source": "Sebastian Raschka",
+   "title": "My AI Predictions for 2027",
+   "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "source": "karpathy-yt"
+  }
+ ],
+ "fetched": 2284,
+ "generated": "2027-01-02T06:07:18Z",
+ "hour": "2027-01-02T06:00Z",
+ "kept": [
+  {
+   "added": "2027-01-02T06:07:18Z",
+   "also": [],
+   "id": "1e81f7a864f175c4",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic will block Claude from assisting with pretraining research on its next Opus model, and has changed how publicly released models are trained to slow their LLM R&D gains.",
+    "Research on non-LLM models such as fraud or recommendation systems is not targeted, but blocks may hit some LLM-training work. Blocks are visible, and users can continue blocked work on an earlier Claude model."
+   ],
+   "published": "2026-12-18T00:00:00Z",
+   "score": 3,
+   "source": "anthropic",
+   "source_name": "Anthropic",
+   "title": "Expanding our safeguards on AI research",
+   "topic": "anthropic",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  }
+ ],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 2
+}

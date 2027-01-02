@@ -1,0 +1,36 @@
+{
+ "cost_usd": 0.0016,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "source": "karpathy-yt"
+  }
+ ],
+ "fetched": 2284,
+ "generated": "2026-12-31T04:07:27Z",
+ "hour": "2026-12-31T04:00Z",
+ "kept": [
+  {
+   "added": "2026-12-31T04:07:27Z",
+   "also": [],
+   "id": "e65bed38376c0f4b",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic reportedly replaced a component described as spyware, Umber Finch, with one called Glistening Summit."
+   ],
+   "published": "2026-12-31T01:14:32Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "topic": "anthropic",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+  }
+ ],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

@@ -1,0 +1,33 @@
+{
+ "cost_usd": 0.0015,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2027-01-02T02:07:36Z",
+ "hour": "2027-01-02T02:00Z",
+ "kept": [
+  {
+   "added": "2027-01-02T02:07:36Z",
+   "also": [],
+   "id": "ca07ed9e350d65ff",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Simon Willison's annual review of 2026 LLM trends argues that agents, defined as tools running in a loop toward a goal, became the most important LLM capability.",
+    "The post covers agent swarms, multi-agent collaboration, rogue agents, and a large change in how software is written, with about 95% of code at some teams now AI-generated.",
+    "It also notes that open-weight models trail the frontier by roughly 3-6 months and that individual subscription plans are a bargain."
+   ],
+   "published": "2027-01-01T23:58:18Z",
+   "score": 4,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "topic": "agents",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+  }
+ ],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

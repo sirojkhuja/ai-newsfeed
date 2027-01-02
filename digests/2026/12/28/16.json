@@ -1,0 +1,20 @@
+{
+ "cost_usd": 0.0007,
+ "dropped": [
+  {
+   "reason": "Hiring and salary story about AI-safety talent; no practitioner content",
+   "source": "dev.by",
+   "title": "В ИИ-безопасности платят под $700 тысяч в год. Но людей всё равно не хватает",
+   "url": "https://devby.io/news/v-ii-bezopasnosti-platyat-pod-700-tysyach-v-god-no-ludei-vsyo-ravno-ne-hvataet"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-28T16:31:58Z",
+ "hour": "2026-12-28T16:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 1
+}

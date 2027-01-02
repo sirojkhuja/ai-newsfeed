@@ -1,0 +1,39 @@
+{
+ "cost_usd": 0.0011,
+ "dropped": [
+  {
+   "reason": "Political media outreach program; no practitioner content",
+   "source": "Hacker News",
+   "title": "Anthropic is building a program to get right wing medias on board",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-30T19:07:25Z",
+ "hour": "2026-12-30T19:00Z",
+ "kept": [
+  {
+   "added": "2026-12-30T19:07:25Z",
+   "also": [],
+   "id": "5998c93a595b856c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic released Claude Opus 5.6 and Sonnet 5.6 with new conservative safeguards in fields such as biology and mathematics. The company also blocked the models from helping pretrain new AI models.",
+    "Mathematicians quoted in the article say the math safeguards make Opus 5.6 unusable for much of their research."
+   ],
+   "published": "2026-12-30T12:10:02Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Claude is refusing to do a ton of math now",
+   "topic": "models",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+  }
+ ],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 0
+}

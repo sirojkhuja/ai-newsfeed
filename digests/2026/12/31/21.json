@@ -1,0 +1,37 @@
+{
+ "cost_usd": 0.0016,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "TimeoutError: The read operation timed out",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-31T21:07:20Z",
+ "hour": "2026-12-31T21:00Z",
+ "kept": [
+  {
+   "added": "2026-12-31T21:07:20Z",
+   "also": [],
+   "id": "14e67aa12b7b532c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Google is doubling API prices for Gemini 3.8 Flash and 3.6 Flash, with input priced at $1.50 per million tokens. The introductory rates were stated to expire at the end of the year.",
+    "Context caching keeps its 90% discount on standard input, so cached reuse becomes relatively cheaper. The Batch API keeps its 50% discount."
+   ],
+   "published": "2026-12-31T20:54:19Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
+   "topic": "models",
+   "url": "https://thenewstack.io/gemini-flash-price-doubles/"
+  }
+ ],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

@@ -1,0 +1,148 @@
+{
+ "cost_usd": 0.0047,
+ "dropped": [
+  {
+   "reason": "Google search login gate; not AI or developer tooling",
+   "source": "dev.by",
+   "title": "Google начала требовать вход в аккаунт для просмотра результатов поиска",
+   "url": "https://devby.io/news/google-nachala-trebovat-vhod-v-akkaunt-dlya-prosmotra-rezultatov-poiska"
+  },
+  {
+   "reason": "Observability vendor and outage story with no AI angle",
+   "source": "The New Stack",
+   "title": "When you can see everything, why is an outage so hard to explain?",
+   "url": "https://thenewstack.io/elastic-metrics-cloud-outages/"
+  },
+  {
+   "reason": "Lawsuit testimony and safety-policy dispute, not practitioner news",
+   "source": "dev.by",
+   "title": "OpenAI и Anthropic подгоняли правила безопасности под свои бизнес-интересы: экс-сотрудники заговорили в суде",
+   "url": "https://devby.io/news/openai-i-anthropic-podgonyali-pravila-bezopasnosti-pod-svoi-biznes-interesy-eks-sotrudniki-zagovorili-v-sude"
+  },
+  {
+   "reason": "Slide and video production technique, marginal for software developers",
+   "source": "Martin Fowler",
+   "title": "Owning the story and outsourcing visuals to AI",
+   "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html"
+  },
+  {
+   "reason": "Azure outage postmortem with no AI angle",
+   "source": "dev.by",
+   "title": "Не туда нажала: Microsoft призналась, что сама устроила масштабный 11-часовой сбой",
+   "url": "https://devby.io/news/ne-tuda-nazhala-microsoft-priznalas-chto-sama-ustroila-masshtabnyi-11-chasovoi-sboi"
+  },
+  {
+   "reason": "One-off social media demo of document reconstruction, no developer takeaway",
+   "source": "dev.by",
+   "title": "GPT-6.3 Astra собрала порезанные в шредере документы Эпштейна, с которыми не справилось ФБР",
+   "url": "https://devby.io/news/gpt-63-astra-sobrala-porezannye-v-shredere-dokumenty-epshteina-s-kotorymi-ne-spravilos-fbr"
+  },
+  {
+   "reason": "Layoffs and job-market story",
+   "source": "dev.by",
+   "title": "«Что-то внутри ломается». Как живут айтишники, которых уволили на фоне ИИ-бума",
+   "url": "https://devby.io/news/chto-to-vnutri-lomaetsya-kak-zhivut-aitishniki-kotoryh-uvolili-na-fone-ii-buma"
+  },
+  {
+   "reason": "Internal corporate AI budget policy, not practitioner tooling",
+   "source": "dev.by",
+   "title": "Meta начинает экономить на ИИ: всех поделят на 5 категорий со своими лимитами токенов",
+   "url": "https://devby.io/news/meta-nachinaet-ekonomit-na-ii-vseh-podelyat-na-5-kategorii-so-svoimi-limitami-tokenov"
+  },
+  {
+   "reason": "Directory of third-party evaluators, mostly policy context",
+   "source": "Hugging Face",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 3104,
+ "generated": "2026-12-17T16:29:03Z",
+ "hour": "2026-12-17T16:00Z",
+ "kept": [
+  {
+   "added": "2026-12-17T16:29:03Z",
+   "also": [],
+   "id": "e5a779891157d71a",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "LangChain's team describes running their own internal agents and how Open SWE became the generalist agent Robin.",
+    "They suggest one generalist agent works when a person is present, while separate agents with their own instructions and permissions suit unattended work.",
+    "The discussion also covers deciding whether a correction belongs in memory or in a skill."
+   ],
+   "published": "2026-12-17T14:07:52Z",
+   "score": 4,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+   "topic": "agents",
+   "url": "https://latent.space/p/langchain-agents/"
+  },
+  {
+   "added": "2026-12-17T16:29:03Z",
+   "also": [],
+   "id": "1ac17e5a29e6c465",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A review of public AI benchmarks finds impossible tasks, grader errors and saturation, and shows scores shifting widely with unstated requirements or repeated runs.",
+    "Examples include a Terminal-Bench score moving from 63% to 89% and a LiveMCPBench score swinging from 58% to 77%.",
+    "Useful for judging which benchmark numbers to trust when choosing models or building your own evals."
+   ],
+   "published": "2026-12-17T08:00:00Z",
+   "score": 4,
+   "source": "hamel",
+   "source_name": "Hamel Husain",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "topic": "research",
+   "url": "https://hamel.dev/blog/posts/benchmarks/"
+  },
+  {
+   "added": "2026-12-17T16:29:03Z",
+   "also": [],
+   "id": "606349267fad2b65",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Latent Space reviews 2026 AI development trends, where agent harnesses such as Claude Code and Codex took over much of the background coding work.",
+    "Engineers' focus shifted toward planning, code review and evals, and some teams ran multiple agents at once in software factories.",
+    "Companies began reining in AI costs in the second half of the year while net spend per engineer kept rising."
+   ],
+   "published": "2026-12-17T15:00:00Z",
+   "score": 3,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "Top 5 AI Software Development Trends of 2026",
+   "topic": "practices",
+   "url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+  },
+  {
+   "added": "2026-12-17T16:29:03Z",
+   "also": [],
+   "id": "824bc9422260b81c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Hugging Face presents SmolSwarm, a method for teaching models to collaborate through self-distillation."
+   ],
+   "published": "2026-12-17T00:00:00Z",
+   "score": 2,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "topic": "research",
+   "url": "https://huggingface.co/blog/smolswarm"
+  }
+ ],
+ "merged": [],
+ "new": 13,
+ "skipped_unjudged": 0
+}

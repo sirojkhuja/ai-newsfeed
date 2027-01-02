@@ -1,0 +1,20 @@
+{
+ "cost_usd": 0.0008,
+ "dropped": [
+  {
+   "reason": "Consumer genome-test product launch; not a tool developers can use",
+   "source": "dev.by",
+   "title": "Стартап Мельничека научил ИИ-ассистента по здоровью учитывать вашу ДНК",
+   "url": "https://devby.io/news/startap-melnicheka-nauchil-ii-assistenta-po-zdorovu-uchityvat-vashu-dnk"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-31T12:07:27Z",
+ "hour": "2026-12-31T12:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

@@ -1,0 +1,32 @@
+{
+ "cost_usd": 0.0019,
+ "dropped": [
+  {
+   "reason": "Commentary on a model-weights security incident; no practitioner takeaway",
+   "source": "Simon Willison",
+   "title": "Quoting Helen Toner",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+  },
+  {
+   "reason": "Executive departure, layoffs and management restructuring; not practitioner news",
+   "source": "dev.by",
+   "title": "Австралийская компания после ухода CEO решила не искать замену — будет работать ИИ",
+   "url": "https://devby.io/news/avstraliiskaya-kompaniya-posle-uhoda-ceo-reshila-ne-iskat-zamenu-budet-rabotat-ii"
+  },
+  {
+   "reason": "Banking notification service; not AI or developer news",
+   "source": "dev.by",
+   "title": "Беларусбанк анонсировал новую услугу — будет передавать вам сообщения от госорганов",
+   "url": "https://devby.io/news/belarusbank-budet-peredavat-vam-soobscheniya-ot-gosorganov"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-30T13:07:31Z",
+ "hour": "2026-12-30T13:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 3,
+ "skipped_unjudged": 0
+}

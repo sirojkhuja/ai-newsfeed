@@ -1,0 +1,32 @@
+{
+ "cost_usd": 0.0016,
+ "dropped": [
+  {
+   "reason": "Opinion essay by Microsoft CEO; no practical content for developers",
+   "source": "dev.by",
+   "title": "«Станет ли нам реально лучше?» Глава Microsoft сомневается в ИИ и призывает не романтизировать",
+   "url": "https://devby.io/news/glava-microsoft-somnevaetsya-v-ii"
+  },
+  {
+   "reason": "Community opinion thread about Anthropic's reputation; no practical content",
+   "source": "Hacker News",
+   "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+   "url": "https://news.ycombinator.com/item?id=51100230"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-29T10:07:25Z",
+ "hour": "2026-12-29T10:00Z",
+ "kept": [],
+ "merged": [
+  {
+   "into": "b5370b29243f86e2",
+   "source": "dev.by",
+   "title": "Anthropic тайно собирала данные пользователей Claude. После скандала обещала удалить"
+  }
+ ],
+ "new": 3,
+ "skipped_unjudged": 0
+}

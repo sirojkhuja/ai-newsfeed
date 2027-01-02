@@ -1,0 +1,39 @@
+{
+ "cost_usd": 0.0017,
+ "dropped": [
+  {
+   "reason": "Opinion on liability and a patent; no practical content for developers",
+   "source": "Hacker News",
+   "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+   "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-29T21:07:25Z",
+ "hour": "2026-12-29T21:00Z",
+ "kept": [
+  {
+   "added": "2026-12-29T21:07:25Z",
+   "also": [],
+   "id": "6dcb883e8d2b7d81",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Simon Willison describes a 25-day video series, where each video demos one 2026 Datasette feature. He recorded 22 and Alex Garcia made 3.",
+    "The retrospective covers his edit workflow, including using coding agents to edit video and building annotated transcripts, at about 30 minutes of work per 5 minutes of footage."
+   ],
+   "published": "2026-12-29T20:24:35Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "Datasette video advent calendar retrospective",
+   "topic": "practices",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+  }
+ ],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 0
+}

@@ -1,0 +1,51 @@
+{
+ "cost_usd": 0.002,
+ "dropped": [
+  {
+   "reason": "Threat-intelligence report on a state influence and recruitment operation; not practitioner news",
+   "source": "Anthropic",
+   "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
+   "reason": "Policy proposal on regulating independent evaluators; policy content",
+   "source": "Anthropic",
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+  },
+  {
+   "reason": "Personal opinion on hand-written versus AI-assisted coding; no practical content",
+   "source": "Simon Willison",
+   "title": "Quoting Amos Wenger",
+   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-30T02:07:27Z",
+ "hour": "2026-12-30T02:00Z",
+ "kept": [
+  {
+   "added": "2026-12-30T02:07:27Z",
+   "also": [],
+   "id": "fc18f52bc97fb6ff",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Simon Willison describes using OpenAI's Skydive to voice-control Bambu Studio on macOS.",
+    "A spoken description of a simple 3D object is modeled and sent to the printer."
+   ],
+   "published": "2026-12-30T01:28:11Z",
+   "score": 2,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "Jarvis",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+  }
+ ],
+ "merged": [],
+ "new": 4,
+ "skipped_unjudged": 11
+}

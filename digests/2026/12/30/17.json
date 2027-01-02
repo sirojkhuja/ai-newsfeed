@@ -1,0 +1,51 @@
+{
+ "cost_usd": 0.0017,
+ "dropped": [
+  {
+   "reason": "Opinion forecast about AI agents reshaping software companies; no practical content",
+   "source": "dev.by",
+   "title": "«Пора переосмыслить вообще всё»: глава Box предупреждает, что в 2027 году ИИ-агенты доломают привычную разработку софта",
+   "url": "https://devby.io/news/pora-pereosmyslit-voobsche-vsyo-glava-box-preduprezhdaet-chto-v-2027-godu-ii-agenty-dolomaut-privychnuu-razrabotku-softa"
+  },
+  {
+   "reason": "Career-luck podcast episode with sponsor reads; not practitioner AI news",
+   "source": "The Pragmatic Engineer",
+   "title": "Creating your own luck in the tech industry with swyx",
+   "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "TimeoutError: The read operation timed out",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-30T17:07:22Z",
+ "hour": "2026-12-30T17:00Z",
+ "kept": [
+  {
+   "added": "2026-12-30T17:07:22Z",
+   "also": [],
+   "id": "ccc3f01171d12229",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic's co-founder announced that Claude Opus 5.6 and later models will decline requests for research that could be used to pretrain new generative AI models, routing those tasks to Opus 5.5 instead.",
+    "Anthropic states that Claude models do not degrade responses on AI research at serving time.",
+    "The MIT + No Claude license grants MIT-equivalent permissions to everyone except Anthropic; version 1.1 renamed it MIT + No Capture and excludes AI labs by conduct rather than by name."
+   ],
+   "published": "2026-12-30T16:42:24Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic",
+   "topic": "anthropic",
+   "url": "https://thenewstack.io/no-claude-license-mitnc/"
+  }
+ ],
+ "merged": [],
+ "new": 3,
+ "skipped_unjudged": 0
+}

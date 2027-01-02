@@ -1,0 +1,33 @@
+{
+ "cost_usd": 0.0017,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-28T22:07:25Z",
+ "hour": "2026-12-28T22:00Z",
+ "kept": [
+  {
+   "added": "2026-12-28T22:07:25Z",
+   "also": [],
+   "id": "6d30b833ec75d5da",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A researcher found an encrypted module called Umber Finch in Claude Desktop that Anthropic's servers could unlock after sign-in to collect details about the computer.",
+    "An Anthropic engineer said it was a test on some accounts to catch account farms and resellers, that it did not read chats, and that it has been turned off; version 20.3155.2 removed it.",
+    "A community script checks local app records and logs to show whether the module ran, activated, or reported to the server. It makes no network requests."
+   ],
+   "published": "2026-12-28T20:36:56Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Check if Claude's trojan ran on your device",
+   "topic": "anthropic",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check"
+  }
+ ],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

@@ -1,0 +1,32 @@
+{
+ "cost_usd": 0.0023,
+ "dropped": [
+  {
+   "reason": "Personal essay about compliments; no practical AI or software content",
+   "source": "Simon Willison",
+   "title": "Quoting Ben Collins",
+   "url": "https://simonwillison.net/2027/Jan/1/ben-collins/"
+  },
+  {
+   "reason": "Opinion discussion about Anthropic's reputation; practical items already covered",
+   "source": "Hacker News",
+   "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "url": "https://news.ycombinator.com/item?id=51140488"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2027-01-01T02:07:28Z",
+ "hour": "2027-01-01T02:00Z",
+ "kept": [],
+ "merged": [
+  {
+   "into": "8b75178096b7165c",
+   "source": "Latent Space",
+   "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research"
+  }
+ ],
+ "new": 3,
+ "skipped_unjudged": 0
+}

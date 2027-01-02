@@ -1,0 +1,46 @@
+{
+ "cost_usd": 0.0016,
+ "dropped": [
+  {
+   "reason": "Trend glossary and opinion about 2026 terms; no practical content",
+   "source": "dev.by",
+   "title": "«Мясной прокси», «очки извращенца» и «слопаганда»: 12 слов, которые определили 2026-й в ИТ",
+   "url": "https://devby.io/news/12-slov-kotorye-opredelili-2026-i-v-it"
+  },
+  {
+   "reason": "Conference promotion and theme roundup; no concrete tool or practice",
+   "source": "Latent Space",
+   "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+   "url": "https://latent.space/p/ainews-gemini-4-breach/"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-30T11:07:21Z",
+ "hour": "2026-12-30T11:00Z",
+ "kept": [
+  {
+   "added": "2026-12-30T11:07:21Z",
+   "also": [],
+   "id": "1a826ddb193ebf85",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Предложено оценивать ИИ-агентов для программирования по стоимости выполненной задачи и стоимости принятого пул-реквеста.",
+    "LangChain разложил расходы на Claude Code по типам задач: около половины затрат не привело к пул-реквесту, в основном это изучение репозитория и поиск ответов.",
+    "По анализу Accenture более 9 тысяч задач, около 90% не требуют передовых моделей, а 54% запросов уходят в более дорогие модели, чем нужно. LangChain предлагает ставить более дешевые модели по умолчанию."
+   ],
+   "published": "2026-12-30T10:10:00Z",
+   "score": 4,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "90% задач не требуют топовых ИИ-моделей. Почему компании переплачивают за ИИ",
+   "topic": "practices",
+   "url": "https://devby.io/news/90-zadach-ne-trebuut-topovyh-ii-modelei-pochemu-kompanii-pereplachivaut-za-ii"
+  }
+ ],
+ "merged": [],
+ "new": 3,
+ "skipped_unjudged": 0
+}

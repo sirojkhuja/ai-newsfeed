@@ -1,0 +1,38 @@
+{
+ "cost_usd": 0.0014,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2268,
+ "generated": "2026-12-20T01:50:28Z",
+ "hour": "2026-12-20T01:00Z",
+ "kept": [
+  {
+   "added": "2026-12-20T01:50:28Z",
+   "also": [],
+   "id": "b34e890b7dde0a76",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Simon Willison describes how datasette.io and its Advent calendar are built on Datasette itself, using the Baked Data pattern.",
+    "Video transcript pages are generated with MacWhisper and Claude Code, a concrete small-scale example of AI-assisted site building.",
+    "The simonw/datasette.io repository on GitHub contains the code for reference."
+   ],
+   "published": "2026-12-19T23:56:01Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "topic": "practices",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+  }
+ ],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

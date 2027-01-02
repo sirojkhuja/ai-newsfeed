@@ -1,0 +1,38 @@
+{
+ "cost_usd": 0.001,
+ "dropped": [
+  {
+   "reason": "Accusation site about Anthropic; no practical developer content",
+   "source": "Hacker News",
+   "title": "Fraude – Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude/?lang=en"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-29T00:07:22Z",
+ "hour": "2026-12-29T00:00Z",
+ "kept": [
+  {
+   "added": "2026-12-29T00:07:22Z",
+   "also": [],
+   "id": "b5370b29243f86e2",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Claude Desktop reportedly ran system checks on users' PCs without clear notice. Developers who run the desktop app may want to review what system access it has."
+   ],
+   "published": "2026-12-28T18:51:26Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Claude Desktop ran hidden system checks on users' PCs",
+   "topic": "anthropic",
+   "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/"
+  }
+ ],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 0
+}

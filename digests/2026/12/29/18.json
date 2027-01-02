@@ -1,0 +1,51 @@
+{
+ "cost_usd": 0.0013,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-29T18:07:30Z",
+ "hour": "2026-12-29T18:00Z",
+ "kept": [
+  {
+   "added": "2026-12-29T18:07:30Z",
+   "also": [],
+   "id": "91b3eb0864a8af80",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenCode 2.7.0 lets Code Mode scripts call a curated set of internal API endpoints through fetch() without shell permission.",
+    "A new opencode_api permission governs these calls, so users who restrict shell access should add an explicit rule.",
+    "Subagents now wait for background processes such as test suites to finish before reporting back to the parent agent."
+   ],
+   "published": "2026-12-29T17:26:10Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "OpenCode 2.7 changes what AI agents can do even when shell access is blocked",
+   "topic": "tools",
+   "url": "https://thenewstack.io/opencode-code-mode-api/"
+  },
+  {
+   "added": "2026-12-29T18:07:30Z",
+   "also": [],
+   "id": "3a3a20023562be51",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Cortex team members say a homebrew AI SRE built on Opus 5.5 and Claude Code can reach roughly a B grade with existing tools.",
+    "They argue this falls short of the 90%+ alert coverage needed as code generation outpaces observability."
+   ],
+   "published": "2026-12-29T17:28:17Z",
+   "score": 2,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Should you still roll your own AI SRE?",
+   "topic": "agents",
+   "url": "https://thenewstack.io/diy-ai-sre-limits/"
+  }
+ ],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 0
+}

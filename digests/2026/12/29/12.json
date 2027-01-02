@@ -1,0 +1,64 @@
+{
+ "cost_usd": 0.0017,
+ "dropped": [
+  {
+   "reason": "Workplace burnout survey in Belarus; not AI or software",
+   "source": "dev.by",
+   "title": "«Как мы это вообще вывезли». Больше половины беларусов выгорает на работе или на нуле",
+   "url": "https://devby.io/news/kak-my-eto-voobsche-vyvezli-bolshe-poloviny-belarusov-vygoraet-na-rabote-ili-na-nule"
+  },
+  {
+   "reason": "Studio layoffs and dividends after game closure; corporate finance news",
+   "source": "dev.by",
+   "title": "В «дочке» Wargaming прошли сокращения после закрытия игры",
+   "url": "https://devby.io/news/v-dochke-wargaming-proshli-sokrascheniya-posle-zakrytiya-igry"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-29T12:07:25Z",
+ "hour": "2026-12-29T12:00Z",
+ "kept": [
+  {
+   "added": "2026-12-29T12:07:25Z",
+   "also": [],
+   "id": "aec51c99285dadaa",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Независимый разработчик рассказывает, что за год работы с ИИ-агентами перешёл к проектам, где не пишет код вручную и перестал читать сгенерированный код.",
+    "По его словам, к декабрю он делал два-три играбельных проекта в день, тратя на большинство из них не больше часа собственного времени.",
+    "Он считает, что традиционные IDE уступят место средам разработки, управляемым агентами."
+   ],
+   "published": "2026-12-29T11:45:00Z",
+   "score": 3,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "Разрабы боятся делиться проектами — их легко копирует ИИ: резонансное эссе наделало шума в ИТ",
+   "topic": "agents",
+   "url": "https://devby.io/news/razraby-boyatsya-delitsya-proektami-ih-legko-kopiruet-ii-rezonansnoe-esse-nadelalo-shuma-v-it"
+  },
+  {
+   "added": "2026-12-29T12:07:25Z",
+   "also": [],
+   "id": "87e31e4f8b7f02c8",
+   "kind": "article",
+   "lang": "ru",
+   "points": [
+    "Владелец маленького бизнеса авторских путешествий описывает, какие процессы передал ИИ: разбор чеков ботом, пересборку сайта через вайб-кодинг и проверку гипотез.",
+    "По его словам, ИИ не помог с продажами, которые идут хуже ожидаемого."
+   ],
+   "published": "2026-12-29T11:50:00Z",
+   "score": 2,
+   "source": "devby",
+   "source_name": "dev.by",
+   "title": "«Люди едут на людей». Кого на самом деле заменяет ИИ в маленьком турбизнесе",
+   "topic": "practices",
+   "url": "https://devby.io/news/ai-tourism"
+  }
+ ],
+ "merged": [],
+ "new": 4,
+ "skipped_unjudged": 0
+}

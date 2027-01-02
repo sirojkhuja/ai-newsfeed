@@ -1,0 +1,33 @@
+{
+ "cost_usd": 0.0018,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2027-01-01T23:07:18Z",
+ "hour": "2027-01-01T23:00Z",
+ "kept": [
+  {
+   "added": "2027-01-01T23:07:18Z",
+   "also": [],
+   "id": "953292800cf8febc",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic says the Claude web and desktop apps sent chat, project and artifact titles, and location data, to the fraud-prevention vendor Sift from June 2024 to December 2026.",
+    "The company says the data sharing affected users on all plans, including Claude Code on desktop, and that Sift does not need this data.",
+    "Anthropic describes the transfer as unintentional and says it should not have happened; the report also mentions recent removal of two desktop app modules that collected device information."
+   ],
+   "published": "2027-01-01T17:20:37Z",
+   "score": 4,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+   "topic": "anthropic",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  }
+ ],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

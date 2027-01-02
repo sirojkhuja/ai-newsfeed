@@ -1,0 +1,13 @@
+{
+ "cost_usd": 0.0,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2027-01-01T08:07:21Z",
+ "hour": "2027-01-01T08:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 0,
+ "skipped_unjudged": 1
+}

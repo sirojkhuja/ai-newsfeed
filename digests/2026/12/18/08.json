@@ -1,0 +1,61 @@
+{
+ "cost_usd": 0.0024,
+ "dropped": [
+  {
+   "reason": "Survey of small business in Belarus; not about AI or software tools",
+   "source": "dev.by",
+   "title": "«Ну вы же всё понимаете». Каково это — делать бизнес в Беларуси?",
+   "url": "https://devby.io/news/ip-resyorch"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "TimeoutError: The read operation timed out",
+   "source": "hn"
+  }
+ ],
+ "fetched": 3105,
+ "generated": "2026-12-18T08:05:23Z",
+ "hour": "2026-12-18T08:00Z",
+ "kept": [
+  {
+   "added": "2026-12-18T08:05:23Z",
+   "also": [],
+   "id": "e86c773126ef292a",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "The post covers Arabic speech-to-text with NVIDIA Nemotron 3.5 Transcribe and focuses on how the prompt language affects transcription results."
+   ],
+   "published": "2026-12-18T05:00:13Z",
+   "score": 3,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "topic": "models",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+  },
+  {
+   "added": "2026-12-18T08:05:23Z",
+   "also": [],
+   "id": "1222a7e2b195d983",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Anthropic's Claude Conjectures uses Claude agents to generate 2.3 million research leads from public genomic and protein data, narrowed over an 11-week campaign to 270 curated conjectures.",
+    "Agents checked literature and supporting data, and Claude and scientists ranked leads on impact, likelihood, novelty and quality. Four early examples have experimental evidence; the overall success rate is not yet known."
+   ],
+   "published": "2026-12-18T03:39:31Z",
+   "score": 3,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+   "topic": "anthropic",
+   "url": "https://latent.space/p/ainews-claude-conjectures/"
+  }
+ ],
+ "merged": [],
+ "new": 3,
+ "skipped_unjudged": 0
+}

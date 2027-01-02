@@ -1,0 +1,36 @@
+{
+ "cost_usd": 0.0007,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-31T19:07:18Z",
+ "hour": "2026-12-31T19:00Z",
+ "kept": [
+  {
+   "added": "2026-12-31T19:07:18Z",
+   "also": [],
+   "id": "5ad9c8e16bd3f669",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Hugging Face announces Agentic Resource Discovery 1.0 and Banyan, aimed at connecting AI agents to open datasets."
+   ],
+   "published": "2026-12-30T00:00:00Z",
+   "score": 2,
+   "source": "huggingface",
+   "source_name": "Hugging Face",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "topic": "tools",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery"
+  }
+ ],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

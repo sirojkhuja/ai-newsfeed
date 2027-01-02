@@ -1,0 +1,40 @@
+{
+ "cost_usd": 0.002,
+ "dropped": [
+  {
+   "reason": "Linux-in-PNG novelty; no AI or practical developer angle.",
+   "source": "dev.by",
+   "title": "Вместо тысячи слов: разраб уместил целый Linux и Doom в картинку на 4 МБ — достаточно переименовать её в html и открыть в браузере",
+   "url": "https://devby.io/news/razrab-umestil-tselyi-linux-i-doom-v-kartinku-na-4-mb-dostatochno-pereimenovat-eyo-v-html-i-otkryt-v-brauzere"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-28T19:07:26Z",
+ "hour": "2026-12-28T19:00Z",
+ "kept": [
+  {
+   "added": "2026-12-28T19:07:26Z",
+   "also": [],
+   "id": "ea947c1ad48594d7",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "OpenSSH 10.7 shipped with an unusually large number of bug fixes, and the maintainers credit contributions from the community and Anthropic's OSS Scanner.",
+    "The OSS Scanner uses Claude to scan open source code and submit vulnerability reports with suggested patches; it is free for projects that opt in.",
+    "Anthropic reports 594 enrolled projects, 85,077 submitted reports, and a median of 6.6 days for maintainers to patch reported issues."
+   ],
+   "published": "2026-12-28T18:44:24Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI",
+   "topic": "anthropic",
+   "url": "https://thenewstack.io/openssh-ai-vulnerability-scanner/"
+  }
+ ],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 0
+}

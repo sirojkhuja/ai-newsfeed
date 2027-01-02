@@ -1,0 +1,57 @@
+{
+ "cost_usd": 0.0017,
+ "dropped": [
+  {
+   "reason": "Mostly biographical interview; the AI-found OpenBSD bug is a side note",
+   "source": "GitHub Blog",
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+  },
+  {
+   "reason": "OpenAI funding, IPO and spending strategy; business news",
+   "source": "dev.by",
+   "title": "Начинаем считать деньги: руководство OpenAI сказало сотрудникам перестать транжирить вычислительные мощности",
+   "url": "https://devby.io/news/nachinaem-schitat-dengi-rukovodstvo-openai-skazalo-sotrudnikam-perestat-tranzhirit-vychislitelnye-moschnosti"
+  },
+  {
+   "reason": "Page is only a JavaScript-disabled notice; no article content",
+   "source": "Hacker News",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101"
+  },
+  {
+   "reason": "Opinion piece with no practical content; only a link and comment count",
+   "source": "Hacker News",
+   "title": "Anthropic has lost the plot",
+   "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-29T16:07:22Z",
+ "hour": "2026-12-29T16:00Z",
+ "kept": [
+  {
+   "added": "2026-12-29T16:07:22Z",
+   "also": [],
+   "id": "a8f8afa30e47604b",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Agentic tools such as Claude Code have moved developer work out of the IDE and into agent-management interfaces. Cursor made its agent console the primary view and treated the editor as a fallback, and Roo Code shifted to a cloud agent.",
+    "OpenAI's Codex desktop app (February) and Google's /swarm command in Antigravity (fall) split work across several parallel agents. Cursor also let teammates' agents communicate with each other."
+   ],
+   "published": "2026-12-29T15:30:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "What comes after the IDE?",
+   "topic": "agents",
+   "url": "https://thenewstack.io/future-ide-coding-agents/"
+  }
+ ],
+ "merged": [],
+ "new": 5,
+ "skipped_unjudged": 0
+}

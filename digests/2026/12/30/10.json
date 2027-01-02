@@ -1,0 +1,31 @@
+{
+ "cost_usd": 0.0018,
+ "dropped": [
+  {
+   "reason": "Government hiring subsidy for AI workers; labor policy, not practitioner news",
+   "source": "dev.by",
+   "title": "Южная Корея будет доплачивать компаниям по $40 тысяч за каждого нанятого молодого ИИ-специалиста, чтобы остановить безработицу",
+   "url": "https://devby.io/news/uzhnaya-koreya-budet-doplachivat-kompaniyam-po-40-tysyach-za-kazhdogo-nanyatogo-molodogo-ii-spetsialista-chtoby-ostanovit-bezrabotitsu"
+  },
+  {
+   "reason": "Executive remarks on AI and jobs; opinion without practical content",
+   "source": "dev.by",
+   "title": "«Люди такие тупые»: глава ИИ-отдела Meta заявил, что ИИ оставит людей без работы. Пришлось извиняться",
+   "url": "https://devby.io/news/ludi-takie-tupye-glava-ii-otdela-meta-zayavil-chto-ii-ostavit-ludei-bez-raboty-prishlos-izvinyatsya"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "TimeoutError: The read operation timed out",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-30T10:07:19Z",
+ "hour": "2026-12-30T10:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 0
+}

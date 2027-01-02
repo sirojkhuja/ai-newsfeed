@@ -1,0 +1,71 @@
+{
+ "cost_usd": 0.004,
+ "dropped": [
+  {
+   "reason": "HR advice on probation periods; not about AI or software",
+   "source": "dev.by",
+   "title": "Увольняете новичка в первый месяц? Скорее всего, испытательный срок провалили вы",
+   "url": "https://devby.io/news/uvolnyaete-novichka-v-pervyi-mesyats"
+  },
+  {
+   "reason": "Company policy on mandatory AI use and performance reviews; management, not practice",
+   "source": "dev.by",
+   "title": "Японская компания разрешила сотрудникам выполнять только 3 вида задач. Остальные поручили ИИ",
+   "url": "https://devby.io/news/yaponskaya-kompaniya-razreshila-sotrudnikam-vypolnyat-tolko-3-vida-zadach-ostalnye-poruchili-ii"
+  },
+  {
+   "reason": "Survey opinions of IT workers about AI; no practical content",
+   "source": "dev.by",
+   "title": "«Открываю пиво разными предметами». Что такого умеют айтишники, чего ИИ не сможет в 2027",
+   "url": "https://devby.io/news/otkryvau-pivo-raznymi-predmetami"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2278,
+ "generated": "2026-12-24T10:09:06Z",
+ "hour": "2026-12-24T10:00Z",
+ "kept": [
+  {
+   "added": "2026-12-24T10:09:06Z",
+   "also": [],
+   "id": "e66e91e636212d0a",
+   "kind": "release",
+   "lang": null,
+   "points": [],
+   "published": "2026-12-24T03:55:01Z",
+   "release": {
+    "changed": [
+     "On Windows, auto mode now checks `rm` in Git Bash even when the target isn't spelled out, instead of asking or refusing."
+    ],
+    "enterprise_count": 0,
+    "fixes": [],
+    "new": [],
+    "other_count": 0,
+    "versions": [
+     "2.1.358"
+    ]
+   },
+   "score": 5,
+   "source": "claude-code",
+   "source_name": "Claude Code",
+   "title": "Claude Code 2.1.358",
+   "topic": "claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  }
+ ],
+ "merged": [
+  {
+   "into": "f73cadd1f18e511a",
+   "source": "Latent Space",
+   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines"
+  }
+ ],
+ "new": 5,
+ "skipped_unjudged": 0
+}

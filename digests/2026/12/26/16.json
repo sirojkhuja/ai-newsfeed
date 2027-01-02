@@ -1,0 +1,68 @@
+{
+ "cost_usd": 0.0025,
+ "dropped": [
+  {
+   "reason": "Anecdote about an agent waking neighbours; no practical takeaway.",
+   "source": "dev.by",
+   "title": "«Он решил, что я умер»: Claude Code попытался спасти уснувшего разраба и позвал на помощь",
+   "url": "https://devby.io/news/on-reshil-chto-ya-umer-claude-code-popytalsya-spasti-usnuvshego-razraba-i-pozval-na-pomosch"
+  },
+  {
+   "reason": "Personal AI spending and usage anecdotes; no practical technique.",
+   "source": "dev.by",
+   "title": "Сколько тратили на ИИ в 2026 и куда его не пускали — делятся разработчик, девопс, дата-саентист, PM и QA",
+   "url": "https://devby.io/news/skolko-lichnyh-deneg-tratili-na-ii-v-2026"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-26T16:16:30Z",
+ "hour": "2026-12-26T16:00Z",
+ "kept": [
+  {
+   "added": "2026-12-26T16:16:30Z",
+   "also": [],
+   "id": "8c0905a306500b8a",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Perplexity's coding agents traced a Safari slowdown to an open-source scrolling component that rewrote styles on every render. Reusing the same object in the component fixed it.",
+    "In a 30-turn test with the fix and related React changes, median time between WebKit frames dropped 89%, from 119 ms to 13 ms.",
+    "The company reports 3.7x more merged pull requests over six months and a 55% lower revert rate. Its agents keep per-agent workspaces for recurring investigations."
+   ],
+   "published": "2026-12-26T15:00:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
+   "topic": "agents",
+   "url": "https://thenewstack.io/perplexity-agents-faster-sessions/"
+  },
+  {
+   "added": "2026-12-26T16:16:30Z",
+   "also": [],
+   "id": "e1d75e375dd75427",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A new Datasette plugin version that renders JSON arrays of numbers as inline sparkline charts."
+   ],
+   "published": "2026-12-25T08:57:27Z",
+   "score": 2,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "datasette-sparklines 0.1",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/"
+  }
+ ],
+ "merged": [],
+ "new": 4,
+ "skipped_unjudged": 0
+}

@@ -1,0 +1,46 @@
+{
+ "cost_usd": 0.0015,
+ "dropped": [
+  {
+   "reason": "Opinion about trust in Anthropic; no practical content for developers",
+   "source": "Hacker News",
+   "title": "Trust in Claude Is Eroding",
+   "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding"
+  },
+  {
+   "reason": "Roundup of Anthropic privacy and controversy stories; no practical content",
+   "source": "Hacker News",
+   "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+   "url": "https://news.ycombinator.com/item?id=51109643"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-29T22:07:23Z",
+ "hour": "2026-12-29T22:00Z",
+ "kept": [
+  {
+   "added": "2026-12-29T22:07:23Z",
+   "also": [],
+   "id": "c19e9894d10ffb40",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Kwindla Hultman Kramer of Deepgram and Daily describes a voice benchmark built on the AI Engineer World's Fair concierge.",
+    "The target is a first answer token within 1.5 seconds at the 95th percentile, which the episode says some of the most accurate models miss.",
+    "It also covers the delay before the first audio word and what happens when a call is interrupted mid-sentence."
+   ],
+   "published": "2026-12-29T21:57:06Z",
+   "score": 3,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+   "topic": "practices",
+   "url": "https://latent.space/p/dailygram/"
+  }
+ ],
+ "merged": [],
+ "new": 3,
+ "skipped_unjudged": 0
+}

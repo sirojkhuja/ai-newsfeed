@@ -1,0 +1,38 @@
+{
+ "cost_usd": 0.0015,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "TimeoutError: The read operation timed out",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2027-01-01T14:07:13Z",
+ "hour": "2027-01-01T14:00Z",
+ "kept": [
+  {
+   "added": "2027-01-01T14:07:13Z",
+   "also": [],
+   "id": "4a1db507098ede89",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Armin Ronacher argues LLMs do well on any task that can be solved through in-context learning, even when the domain is unknown to the model.",
+    "Example: a model given only a compiled binary of a new language used --help, strings and symbols to infer the syntax and standard library, then wrote working programs.",
+    "The method is reproducible: give one agent a specification to build a language, then hand its compiler to a second model and check what it can learn from the binary alone."
+   ],
+   "published": "2027-01-01T00:00:00Z",
+   "score": 4,
+   "source": "ronacher",
+   "source_name": "Armin Ronacher",
+   "title": "Agents Don’t Hallucinate",
+   "topic": "practices",
+   "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/"
+  }
+ ],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

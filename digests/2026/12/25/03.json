@@ -1,0 +1,26 @@
+{
+ "cost_usd": 0.0014,
+ "dropped": [
+  {
+   "reason": "SQLite publishing tool demo with no AI angle",
+   "source": "Simon Willison",
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+  },
+  {
+   "reason": "Customer billing dispute and refund complaint, not practitioner news",
+   "source": "Hacker News",
+   "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+   "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2298,
+ "generated": "2026-12-25T03:00:39Z",
+ "hour": "2026-12-25T03:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 0
+}

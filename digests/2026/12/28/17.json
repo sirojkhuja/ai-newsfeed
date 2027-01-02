@@ -1,0 +1,20 @@
+{
+ "cost_usd": 0.0007,
+ "dropped": [
+  {
+   "reason": "EV route planner for Belarus; no AI angle, not developer-relevant",
+   "source": "dev.by",
+   "title": "В Беларуси появился сервис для планирования поездок на электромобилях",
+   "url": "https://devby.io/news/v-belarusi-poyavilsya-servis-dlya-planirovaniya-poezdok-na-elektromobilyah"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-28T17:07:23Z",
+ "hour": "2026-12-28T17:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

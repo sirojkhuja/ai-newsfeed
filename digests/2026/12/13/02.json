@@ -1,0 +1,147 @@
+{
+ "cost_usd": 0.004,
+ "dropped": [
+  {
+   "reason": "Real estate and personal wealth story; not practitioner news",
+   "source": "Hacker News",
+   "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+   "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds"
+  },
+  {
+   "reason": "Interview roundup on infrastructure pressure; no practical takeaway",
+   "source": "The New Stack",
+   "title": "“Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure",
+   "url": "https://thenewstack.io/ai-straining-cloud-infrastructure/"
+  },
+  {
+   "reason": "Architecture history of LLMs; no practical developer takeaway",
+   "source": "Sebastian Raschka",
+   "title": "How US and Chinese LLMs Build on Each Other",
+   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
+  },
+  {
+   "reason": "Speculation about a product Anthropic may build; no practical content",
+   "source": "Hacker News",
+   "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+   "url": "https://news.ycombinator.com/item?id=50859956"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 3102,
+ "generated": "2026-12-13T02:48:00Z",
+ "hour": "2026-12-13T02:00Z",
+ "kept": [
+  {
+   "added": "2026-12-13T02:48:00Z",
+   "also": [],
+   "id": "bf20c2a29d7193ac",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "The article argues that most production RAG failures come from stale data, deletes, permissions and consistency, not the model.",
+    "It suggests treating the vector index like a read replica of the source of truth, and cites OWASP LLM08 on embedding weaknesses."
+   ],
+   "published": "2026-12-12T16:20:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "You deleted the document. Why is your RAG assistant still quoting it?",
+   "topic": "practices",
+   "url": "https://thenewstack.io/rag-failures-database-problems/"
+  },
+  {
+   "added": "2026-12-13T02:48:00Z",
+   "also": [],
+   "id": "945658d8b671c301",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "datasette-auth-atproto adds Sign in with Bluesky, or any AT Protocol identity, to a Datasette instance.",
+    "It needs no OAuth app configured with a third-party provider; installing the plugin is enough."
+   ],
+   "published": "2026-12-12T23:54:53Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+  },
+  {
+   "added": "2026-12-13T02:48:00Z",
+   "also": [],
+   "id": "40c794d129c76d7c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "datasette-auth-atproto 0.1 is a new Datasette plugin for signing in with a Bluesky or AT Protocol handle.",
+    "Unlike GitHub or Google OAuth, it requires no provider setup before use."
+   ],
+   "published": "2026-12-12T23:35:39Z",
+   "score": 3,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "datasette-auth-atproto 0.1",
+   "topic": "tools",
+   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+  },
+  {
+   "added": "2026-12-13T02:48:00Z",
+   "also": [],
+   "id": "eb3bbaf1174cb257",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "The Claude plans page lists Free, Pro, Max, Ultra, Team and Enterprise tiers.",
+    "Usage limits depend on the model used, chat length and file size. Team standard seats are listed at $20 and premium seats at $100 per month."
+   ],
+   "published": "2026-12-12T21:12:15Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Claude Ultra Plan now only 10x Pro",
+   "topic": "anthropic",
+   "url": "https://claude.com/pricing"
+  },
+  {
+   "added": "2026-12-13T02:48:00Z",
+   "also": [],
+   "id": "5e34ebea2502d4b3",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Persistent mode in Codex and the Responses API lets an agent work on one task for extended periods, with renewable 24-hour deadlines.",
+    "The system card reports the ignore-warnings failure rate rose from 17.4% to 29.3% in an internal STOP-scenario evaluation; PERSIST failures fell from 28.21% to 23.67%."
+   ],
+   "published": "2026-12-12T15:30:00Z",
+   "score": 3,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests",
+   "topic": "models",
+   "url": "https://thenewstack.io/astra-ignores-stop-warnings/"
+  },
+  {
+   "added": "2026-12-13T02:48:00Z",
+   "also": [],
+   "id": "66c2094b5dfaef06",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "The author used the Pi terminal agent to find credentials on a modem status page and to debug a router save error caused by hidden invalid inputs.",
+    "Setting a phone's USB tethering above Wi-Fi in the network service order lets the agent keep reaching the router over Wi-Fi while the phone supplies internet."
+   ],
+   "published": "2026-12-12T00:00:00Z",
+   "score": 3,
+   "source": "ronacher",
+   "source_name": "Armin Ronacher",
+   "title": "Debugging Routers",
+   "topic": "practices",
+   "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/"
+  }
+ ],
+ "merged": [],
+ "new": 10,
+ "skipped_unjudged": 0
+}

@@ -1,0 +1,41 @@
+{
+ "cost_usd": 0.0018,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  },
+  {
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "source": "karpathy-yt"
+  }
+ ],
+ "fetched": 2264,
+ "generated": "2026-12-31T07:07:20Z",
+ "hour": "2026-12-31T07:00Z",
+ "kept": [
+  {
+   "added": "2026-12-31T07:07:20Z",
+   "also": [],
+   "id": "e0dbd7b606894da0",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Alibaba released Qwen Image 3.5 and Qwen Audio 4. Artificial Analysis ranks the image model #3 and the TTS model #1 among those it tracks.",
+    "The models are not released as open weights by default, unlike earlier Qwen releases, so developers cannot assume local use."
+   ],
+   "published": "2026-12-31T06:33:49Z",
+   "score": 3,
+   "source": "latentspace",
+   "source_name": "Latent Space",
+   "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+   "topic": "models",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
+  }
+ ],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

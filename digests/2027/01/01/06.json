@@ -1,0 +1,38 @@
+{
+ "cost_usd": 0.0018,
+ "dropped": [],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "source": "karpathy-yt"
+  }
+ ],
+ "fetched": 2284,
+ "generated": "2027-01-01T06:07:21Z",
+ "hour": "2027-01-01T06:00Z",
+ "kept": [
+  {
+   "added": "2027-01-01T06:07:21Z",
+   "also": [],
+   "id": "7096ae37dff81e2c",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A preprint reports that a thin runtime layer around Pi, a minimal open-source coding agent, raised coding pass rates by 18.5 percentage points on average, without training weights.",
+    "Three low-cost models scored above unprofiled Claude Opus 5.5 on 28 tasks, but the leads over Opus were not statistically significant.",
+    "In a 14-patch code review test, accuracy rose by about 23 points on average. The gains come from adding a layer around cheap models, not from a larger model."
+   ],
+   "published": "2027-01-01T02:27:19Z",
+   "score": 4,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+   "topic": "research",
+   "url": "https://pathguided.com/reports/workhorses"
+  }
+ ],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

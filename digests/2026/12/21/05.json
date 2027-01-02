@@ -1,0 +1,50 @@
+{
+ "cost_usd": 0.003,
+ "dropped": [
+  {
+   "reason": "Opinion roundup of founders on the year; no practical AI content",
+   "source": "dev.by",
+   "title": "«Идёт цунами». Почему 2026 — переломный год, объясняют известные айтишники",
+   "url": "https://devby.io/news/eto-tsunami"
+  },
+  {
+   "reason": "Empty page: only site boilerplate, no article text",
+   "source": "Hacker News",
+   "title": "Anthropic designed Rattle to prevent ML research",
+   "url": "https://twitter.com/macintogdev/status/2134722652149358923"
+  },
+  {
+   "reason": "Empty page: only site boilerplate; backlash story without substance",
+   "source": "Hacker News",
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "url": "https://twitter.com/hanoverr56/status/2134663585133412667"
+  },
+  {
+   "reason": "Opinion on policy, auditors and law; no concrete tool to use",
+   "source": "Hacker News",
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
+  },
+  {
+   "reason": "Personal cancellation opinion; no practical content",
+   "source": "Hacker News",
+   "title": "Goodbye, Anthropic",
+   "url": "https://verne.sh/goodbye-anthropic/"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2288,
+ "generated": "2026-12-21T05:22:21Z",
+ "hour": "2026-12-21T05:00Z",
+ "kept": [],
+ "merged": [
+  {
+   "into": "640701e07f4ea400",
+   "source": "Hacker News",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models"
+  }
+ ],
+ "new": 6,
+ "skipped_unjudged": 0
+}

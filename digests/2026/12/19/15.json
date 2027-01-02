@@ -1,0 +1,70 @@
+{
+ "cost_usd": 0.0027,
+ "dropped": [
+  {
+   "reason": "Only a JavaScript-disabled notice; no article content",
+   "source": "Hacker News",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497"
+  },
+  {
+   "reason": "Lawsuit filings and safety commitments; legal and policy news",
+   "source": "Hacker News",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2288,
+ "generated": "2026-12-19T15:51:24Z",
+ "hour": "2026-12-19T15:00Z",
+ "kept": [
+  {
+   "added": "2026-12-19T15:51:24Z",
+   "also": [],
+   "id": "1bbd0841588aaf71",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "An agent answer hides a chain of runtime decisions: whether to use tools, which tables to query, and what data to combine.",
+    "Traditional dashboards count a response as success even when the answer is wrong, so they miss correctness problems.",
+    "The piece frames agent accountability around four questions: reliability, correctness, rule compliance, and whether the user was helped."
+   ],
+   "published": "2026-12-19T15:30:00Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Your agent’s answer was wrong. Every dashboard showed green.",
+   "topic": "agents",
+   "url": "https://thenewstack.io/ai-agent-observability-decisions/"
+  },
+  {
+   "added": "2026-12-19T15:51:24Z",
+   "also": [],
+   "id": "2c0895affed9b139",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A roundup of ten open LLM architecture releases from October, including Kolibri-1 (78B), Ling 3.1 Flash (560B), and Meta's Muse Spark Open (816B).",
+    "Muse Spark Open is Meta's first major open-weight release since Llama and adds a LatentMoE layer to classic GQA and sliding-window attention."
+   ],
+   "published": "2026-12-19T12:51:30Z",
+   "score": 3,
+   "source": "raschka",
+   "source_name": "Sebastian Raschka",
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "topic": "models",
+   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"
+  }
+ ],
+ "merged": [
+  {
+   "into": "5a77f8cdd42ca010",
+   "source": "The New Stack",
+   "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch"
+  }
+ ],
+ "new": 5,
+ "skipped_unjudged": 0
+}

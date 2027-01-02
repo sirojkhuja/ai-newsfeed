@@ -1,0 +1,20 @@
+{
+ "cost_usd": 0.0008,
+ "dropped": [
+  {
+   "reason": "Community mood survey of end-of-year predictions; no practical AI or tool content",
+   "source": "dev.by",
+   "title": "«Перажылi лета гарачае». Собрали прогнозы и пожелания от комьюнити — надежды мало (но есть)",
+   "url": "https://devby.io/news/nichego-ne-zhdu-chto-v-2027-m"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-31T05:07:25Z",
+ "hour": "2026-12-31T05:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

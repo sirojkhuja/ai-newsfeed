@@ -1,0 +1,20 @@
+{
+ "cost_usd": 0.0008,
+ "dropped": [
+  {
+   "reason": "Only a title and link metadata; the subject and its practical use are unclear",
+   "source": "Hacker News",
+   "title": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-30T15:07:26Z",
+ "hour": "2026-12-30T15:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

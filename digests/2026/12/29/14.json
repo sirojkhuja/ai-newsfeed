@@ -1,0 +1,25 @@
+{
+ "cost_usd": 0.0015,
+ "dropped": [
+  {
+   "reason": "Controversy over an engineer's post on AI killing; policy and opinion, no practical content",
+   "source": "dev.by",
+   "title": "Разработчик Anthropic предложил разрешить ИИ убивать людей. А потом потёр твит",
+   "url": "https://devby.io/news/razrabotchik-claude-predlozhil-razreshit-ii-ubivat-ludei-a-potom-potyor-tvit"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-29T14:07:37Z",
+ "hour": "2026-12-29T14:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

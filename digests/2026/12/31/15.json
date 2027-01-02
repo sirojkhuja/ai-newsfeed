@@ -1,0 +1,26 @@
+{
+ "cost_usd": 0.0017,
+ "dropped": [
+  {
+   "reason": "Belarus crypto bank registry; regulation and not AI-related",
+   "source": "dev.by",
+   "title": "Вот как называется первый беларусский криптобанк",
+   "url": "https://devby.io/news/vot-kak-nazyvaetsya-pervyi-belarusskii-kriptobank"
+  },
+  {
+   "reason": "Class action lawsuit over Claude Desktop data collection",
+   "source": "Hacker News",
+   "title": "Anthropic Claude Desktop Privacy Class Action",
+   "url": "https://www.hallattorneys.com/anthropic"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-31T15:07:26Z",
+ "hour": "2026-12-31T15:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 0
+}

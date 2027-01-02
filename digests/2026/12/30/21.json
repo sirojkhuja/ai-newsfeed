@@ -1,0 +1,38 @@
+{
+ "cost_usd": 0.001,
+ "dropped": [
+  {
+   "reason": "Corporate controversy about training data between companies; no practitioner takeaway",
+   "source": "Hacker News",
+   "title": "SpaceX covertly used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-30T21:15:32Z",
+ "hour": "2026-12-30T21:00Z",
+ "kept": [
+  {
+   "added": "2026-12-30T21:15:32Z",
+   "also": [],
+   "id": "0202f72958779ed8",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "A user reports that Claude 5.6 now refuses genealogy research on parental lineage and health traits, a use case agents previously handled. Workflows that depend on such lookups may fail on this model."
+   ],
+   "published": "2026-12-30T19:13:52Z",
+   "score": 3,
+   "source": "hn",
+   "source_name": "Hacker News",
+   "title": "Claude 5.6 now bans genealogical research?",
+   "topic": "anthropic",
+   "url": "https://imgur.com/a/3YQon9a"
+  }
+ ],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 0
+}

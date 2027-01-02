@@ -1,0 +1,26 @@
+{
+ "cost_usd": 0.0015,
+ "dropped": [
+  {
+   "reason": "Short opinion on model capabilities with no practical takeaway",
+   "source": "Simon Willison",
+   "title": "No more trivial problems",
+   "url": "https://simonwillison.net/2027/Jan/2/trivial/"
+  },
+  {
+   "reason": "Not about AI or software; office party survey",
+   "source": "dev.by",
+   "title": "«Пьяный джун пригласил женщину-директора». 10 воспоминаний про угар, которого больше нет",
+   "url": "https://devby.io/news/pyanyi-dzhun-priglasil-zhenschinu-direktora"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2027-01-02T09:07:20Z",
+ "hour": "2027-01-02T09:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 0
+}

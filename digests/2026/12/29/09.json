@@ -1,0 +1,20 @@
+{
+ "cost_usd": 0.0008,
+ "dropped": [
+  {
+   "reason": "Hiring criteria at Anthropic; hiring and opinion content, no practical takeaway",
+   "source": "dev.by",
+   "title": "Создатель Claude Code назвал три качества, которые ищет Anthropic — и почему кандидатам с большим эго там не место",
+   "url": "https://devby.io/news/sozdatel-claude-code-nazval-tri-kachestva-kotorye-ischet-anthropic-i-pochemu-kandidatam-s-bolshim-ego-tam-ne-mesto"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-29T09:07:23Z",
+ "hour": "2026-12-29T09:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}

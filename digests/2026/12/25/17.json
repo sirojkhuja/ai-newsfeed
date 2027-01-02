@@ -1,0 +1,69 @@
+{
+ "cost_usd": 0.0025,
+ "dropped": [
+  {
+   "reason": "Safety risk assessment update; no practical tool or workflow for developers.",
+   "source": "Anthropic",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "reason": "Creative demo image with no practical takeaway.",
+   "source": "Simon Willison",
+   "title": "Pelican brass band Christmas carols",
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
+  },
+  {
+   "reason": "Privacy policy speculation; no practical developer takeaway.",
+   "source": "Hacker News",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2298,
+ "generated": "2026-12-25T17:40:07Z",
+ "hour": "2026-12-25T17:00Z",
+ "kept": [
+  {
+   "added": "2026-12-25T17:40:07Z",
+   "also": [],
+   "id": "480531be33c7dda3",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Pi Roam is a new multiplayer coding agent from Earendil, the team behind the open-source Pi harness. It lets several developers work on the same projects and files in real time, with invite links and four permission levels: Viewer, Participant, Editor and Admin.",
+    "Almost every component, including the coding app, is a plugin, and the agent can write new plugins on request."
+   ],
+   "published": "2026-12-25T16:16:42Z",
+   "score": 4,
+   "source": "thenewstack",
+   "source_name": "The New Stack",
+   "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
+   "topic": "tools",
+   "url": "https://thenewstack.io/pi-roam-agent-multiplayer/"
+  },
+  {
+   "added": "2026-12-25T17:40:07Z",
+   "also": [],
+   "id": "ed83923066fc78e7",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Simon Willison walks through his full process for building and releasing a Datasette plugin. It covers the datasette-plugin cookiecutter template, GitHub Actions, and Claude Code.",
+    "The example, datasette-sparklines, renders JSON arrays of numbers as inline charts and is published on PyPI."
+   ],
+   "published": "2026-12-25T11:31:54Z",
+   "score": 4,
+   "source": "simonwillison",
+   "source_name": "Simon Willison",
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "topic": "practices",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+  }
+ ],
+ "merged": [],
+ "new": 5,
+ "skipped_unjudged": 9
+}

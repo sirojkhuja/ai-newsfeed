@@ -1,0 +1,45 @@
+{
+ "cost_usd": 0.0013,
+ "dropped": [
+  {
+   "reason": "Corporate access dispute and distillation allegations; no practitioner content.",
+   "source": "dev.by",
+   "title": "Anthropic лишила инженеров SpaceX и Tesla доступа к Claude: Маска поймали на тайном обучении Grok на ответах конкурента",
+   "url": "https://devby.io/news/anthropic-lishila-inzhenerov-spacex-i-tesla-dostupa-k-claude"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [
+  {
+   "error": "HTTPError: HTTP Error 502: Bad Gateway",
+   "source": "hn"
+  }
+ ],
+ "fetched": 2279,
+ "generated": "2026-12-31T13:07:21Z",
+ "hour": "2026-12-31T13:00Z",
+ "kept": [
+  {
+   "added": "2026-12-31T13:07:21Z",
+   "also": [],
+   "id": "ea2319d768610080",
+   "kind": "article",
+   "lang": "en",
+   "points": [
+    "Sebastian Raschka's yearly review of 2026 counts 98 major open-weight LLM releases, with December the busiest month.",
+    "It covers changes in LLM architectures, how the next LLMs are trained, and the return of text classifiers as decision models.",
+    "It ends with a look ahead to 2027."
+   ],
+   "published": "2026-12-31T12:06:14Z",
+   "score": 4,
+   "source": "raschka",
+   "source_name": "Sebastian Raschka",
+   "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+   "topic": "research",
+   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"
+  }
+ ],
+ "merged": [],
+ "new": 2,
+ "skipped_unjudged": 0
+}

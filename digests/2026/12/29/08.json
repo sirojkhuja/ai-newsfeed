@@ -1,0 +1,20 @@
+{
+ "cost_usd": 0.0007,
+ "dropped": [
+  {
+   "reason": "Salary survey of Belarusian IT workers; not about AI or practical tools",
+   "source": "dev.by",
+   "title": "Сколько заработали айтишники за весь 2026 (и кому дали премию к НГ)",
+   "url": "https://devby.io/news/skolko-zarabotali-za-2026"
+  }
+ ],
+ "errors": [],
+ "failed_sources": [],
+ "fetched": 2299,
+ "generated": "2026-12-29T08:33:07Z",
+ "hour": "2026-12-29T08:00Z",
+ "kept": [],
+ "merged": [],
+ "new": 1,
+ "skipped_unjudged": 0
+}
